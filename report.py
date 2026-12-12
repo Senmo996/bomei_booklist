@@ -406,7 +406,7 @@ def read_videos():
     if manifest.exists():
         for bvid in manifest.read_text(encoding="utf-8-sig").splitlines():
             directories.setdefault(bvid, data / bvid)
-    for bvid, folder in directories.items():
+    for bvid, folder in sorted(directories.items(), key=lambda pair: pair[0].casefold()):
         transcript = folder / "transcript.json"
         visual = ROOT / "visual" / (bvid + ".json")
         review = ROOT / "reviews" / (bvid + ".json")

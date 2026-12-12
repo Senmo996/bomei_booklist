@@ -129,6 +129,21 @@ def validate(video, value, aliases):
     return rows
 
 
+def ollama_extract(text, model, timeout=900):
+    with requests.Session() as session:
+        session.trust_env = False
+        response = session.post(
+            "http://127.0.0.1:11434/api/generate", timeout=(5, timeout), allow_redirects=False,
+            json={"model": model, "prompt": text, "format": SCHEMA, "stream": False,
+                  "options": {"temperature": 0, "num_ctx": 16384}},
+        )
+        response.raise_for_status()
+        generated = response.json()
+        if generated.get("done_reason") == "length" or generated.get("prompt_eval_count", 0) >= 16384:
+            raise ValueError("Ollama 上下文不足，请改用手工提取，避免遗漏书目。")
+        return json.loads(generated["response"])
+
+
 def extract(video, directory, args):
     aliases = read_json(ROOT / "aliases.json")
     review = ROOT / "reviews" / (video["bvid"] + ".json")
@@ -149,18 +164,7 @@ def extract(video, directory, args):
         result = codex_extract(text)
     else:
         print(f"  通过本机 Ollama 模型 {args.model} 提取书评…", flush=True)
-        with requests.Session() as session:
-            session.trust_env = False
-            response = session.post(
-                "http://127.0.0.1:11434/api/generate", timeout=(5, 900), allow_redirects=False,
-                json={"model": args.model, "prompt": text, "format": SCHEMA, "stream": False,
-                      "options": {"temperature": 0, "num_ctx": 16384}},
-            )
-            response.raise_for_status()
-            generated = response.json()
-            if generated.get("done_reason") == "length" or generated.get("prompt_eval_count", 0) >= 16384:
-                raise ValueError("Ollama 上下文不足，请改用手工提取，避免遗漏书目。")
-            result = json.loads(generated["response"])
+        result = ollama_extract(text, args.model)
     try:
         validate(video, result, aliases)
     except ValueError:

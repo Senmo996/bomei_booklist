@@ -1,0 +1,82 @@
+name: 每周更新博美熊书单
+
+on:
+  schedule:
+    # Monday 01:17 UTC, 09:17 in Shanghai.
+    - cron: '17 1 * * 1'
+  workflow_dispatch:
+    inputs:
+      bvid:
+        description: 可选，按 BV 号补录指定投稿，多个用空格分隔。留空自动检查
+        required: false
+        type: string
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/weekly.yml'
+
+concurrency:
+  group: weekly-booklist
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      PYTHONUTF8: '1'
+      PYTHONUNBUFFERED: '1'
+      MODEL: qwen3:4b-instruct
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803  # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: 安装依赖并验证现有书单
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest -q
+          python booklist.py report
+          git diff --exit-code --stat -- reports/
+      - name: 检查新投稿
+        id: discover
+        env:
+          BOOKLIST_BVID: ${{ inputs.bvid }}
+        run: python weekly.py check
+      - name: 准备本地音频转写与书评提取
+        if: steps.discover.outputs.has_new == 'true'
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          docker run -d --name reader-ollama -p 127.0.0.1:11434:11434 ollama/ollama:0.13.5
+          curl --retry 10 --retry-connrefused --retry-delay 2 -fsS http://127.0.0.1:11434/api/version
+          docker exec reader-ollama ollama pull "$MODEL" > "$RUNNER_TEMP/model.log" 2>&1
+      - name: 提取新书并重建红黑榜
+        if: steps.discover.outputs.has_new == 'true'
+        run: |
+          python weekly.py update --model "$MODEL"
+          python -m unittest -q
+      - name: 只提交书评归档和书单
+        if: steps.discover.outputs.has_new == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- data/author-207610257.txt data/library/ data/douban.json reports/booklist.{md,json,html}
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "更新博美熊书单 $(date -u +%F)"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
+      - name: 报告需要重试的投稿
+        if: steps.discover.outputs.has_new == 'true'
+        run: |
+          python -c 'import json, sys; sys.exit(bool(json.load(open(".cache/weekly/retry.json"))))'

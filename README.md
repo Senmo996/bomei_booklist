@@ -1,5 +1,17 @@
 # 爱推理的博美熊 · 阅读红黑榜
 
+[阅读书单](reports/booklist.md) · [下载离线网页](https://github.com/Senmo996/bomei_booklist/raw/refs/heads/main/reports/booklist.html) · [更新记录和手动运行](https://github.com/Senmo996/bomei_booklist/actions/workflows/weekly.yml)
+
+## 每周自动更新
+
+GitHub Actions 每周一北京时间 09:17 检查新投稿。运行时间可能受排队影响。也可在 Actions 的“每周更新博美熊书单”里选择 Run workflow，留空自动发现，或填入要补录的 BV 号。系统只接受目标 UP 主的投稿。
+
+没有新投稿时不下载模型、不改动书单。发现新 BV 号后，运行机优先读取公开中文字幕，必要时用 FFmpeg、SenseVoice 提取音频转写，再用本地 Ollama 和 Qwen3 4B 提取书评。仅为新书尝试匹配豆瓣。旧书保留首次出处，后续评价和熊熊评分可补入。全程无需个人登录凭证或付费模型接口。
+
+归档保存在 `data/library/`，包含校验过的书评条目、简短引文和时间点。完整转写、音频、模型、Cookie 和日志均不提交。下载仓库后可直接运行 `python booklist.py report` 离线重建。手工分析新投稿后执行 `python weekly.py export` 可生成对应归档，单次导入的 BV 号也要保存在 `data/author-207610257.txt`。
+
+投稿列表访问受限时任务会报错，原书单保留。部分视频失败时只提交已完成的投稿，其余等待重试。纯画面书单、书名转写偏差或未说出口的分数仍可能需要人工核对。公开仓库连续 60 天无活动时，[GitHub 可能停用定时运行](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)，可在 Actions 重新启用。
+
 [UP 主空间](https://space.bilibili.com/207610257/video) · UID 207610257。所有流程均可在命令行运行。B 站只读取公开资料。豆瓣默认匿名访问，可按下方说明为豆瓣读书单独配置登录文件。
 
 ## 看结果
@@ -114,7 +126,7 @@ try {
 
 ## 新电脑安装
 
-已生成的三份报告可直接阅读。重新运行脚本建议 Python 3.9–3.12，并确保 FFmpeg 在 PATH 中。压缩包不含虚拟环境、音视频或语音模型。首次转写无字幕视频要下载约 240 MB 模型并校验 SHA-256。
+已生成的三份报告可直接阅读。重新运行脚本建议 Python 3.11，并确保 FFmpeg 在 PATH 中。仓库不含虚拟环境、音视频或语音模型。首次转写无字幕视频要下载约 240 MB 模型并校验 SHA-256。
 
 ```powershell
 python -m venv .venv
