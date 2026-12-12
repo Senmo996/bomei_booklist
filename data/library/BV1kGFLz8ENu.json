@@ -1,0 +1,87 @@
+{
+  "bvid": "BV1kGFLz8ENu",
+  "title": "你没发现的世界上最透明的故事【隐藏彩蛋】",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-02-03",
+  "pubdate": 1770126806,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 466,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "世界上最透明的故事",
+      "author": "杉井光",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽不太喜欢排版诡计，但隐藏彩蛋极大提升了阅读体验。",
+      "quote": "有了这个彩蛋，我的阅读体验已经拉到了100分",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 22.438
+      }
+    },
+    {
+      "title": "昭和64年绑架案",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "详细讲解剧情，用于分析另一本书中的致敬彩蛋。",
+      "quote": "这也是留给衡山粉的一个很小的彩蛋了",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 329.894
+      }
+    },
+    {
+      "title": "罗宾计划",
+      "author": "横山秀夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谈及横山秀夫的处女作，肯定其兼顾警察小说与本格推理。",
+      "quote": "确实是将警察小说和本格小说兼顾的很好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 98.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 98.278
+      }
+    },
+    {
+      "title": "五人一体",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "原计划在早上上班途中阅读的书。",
+      "quote": "我是想看那个5人一体的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 412.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 412.71
+      }
+    }
+  ]
+}

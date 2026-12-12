@@ -1,0 +1,587 @@
+{
+  "bvid": "BV1Fw411j7cJ",
+  "title": "1000页推理小说大部头开箱！这是防身用的吧～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-24",
+  "pubdate": 1706101886,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 451,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "被诅咒的木乃伊",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "福尔摩斯与夏目漱石跨界联动，人物塑造有趣。",
+      "quote": "挺有趣的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 21.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 37.67
+      }
+    },
+    {
+      "title": "俄罗斯军舰消失之谜",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "御手洗系列作品，已有旧版但尚未阅读。",
+      "quote": "我之前也有之前的版本，但我没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 21.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 43.27
+      }
+    },
+    {
+      "title": "谋杀夏天",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "国产推理作品，围绕十几年前的旧案展开。",
+      "quote": "讲的是一个十几年前的一个就案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 26.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 54.342
+      }
+    },
+    {
+      "title": "长夜难明：双星",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "辜负期待，案情不严密，诡计儿戏，缺乏社会性。",
+      "quote": "不是很推荐大家阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 67.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 100.518
+      }
+    },
+    {
+      "title": "长夜难明",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《长夜难明：双星》对比，指出两者内核相同。",
+      "quote": "这两部的内核基本上是完全一样的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 75.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 82.982
+      }
+    },
+    {
+      "title": "虚实妖怪百物语",
+      "author": "京极夏彦",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "纯文字篇幅达千页，购入后因太厚暂时不想读。",
+      "quote": "买的时候是挺想买的，读就完全不想读了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 116.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 142.406
+      }
+    },
+    {
+      "title": "气球人",
+      "author": "陈浩基",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对作品感兴趣，本次购入收藏。",
+      "quote": "我我对这个气球人和网内人都挺感兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 153.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 158.342
+      }
+    },
+    {
+      "title": "13·67",
+      "author": "陈浩基",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾已经读过的陈浩基作品。",
+      "quote": "我读过三本了，1367遗忘刑警",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 158.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 158.342
+      }
+    },
+    {
+      "title": "遗忘·刑警",
+      "author": "陈浩基",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾已经读过的陈浩基作品。",
+      "quote": "1367遗忘刑警",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 158.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 158.342
+      }
+    },
+    {
+      "title": "第欧根尼变奏曲",
+      "author": "陈浩基",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾已经读过的陈浩基作品。",
+      "quote": "还有DO跟尼进行曲",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 158.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 158.342
+      }
+    },
+    {
+      "title": "网内人",
+      "author": "陈浩基",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已经购入，对作品感兴趣。",
+      "quote": "网内人我是有的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 158.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 158.342
+      }
+    },
+    {
+      "title": "6小时后你会死",
+      "author": "高野和明",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "预告死亡的情节吸引人，准备再次尝试该作者。",
+      "quote": "我再尝试一下，看看我会不会喜欢他",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 230.534
+      }
+    },
+    {
+      "title": "消失的13级台阶",
+      "author": "高野和明",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "个人觉得平淡，缺乏惊喜，与作者风格不合。",
+      "quote": "但是他的作品我都不喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 217.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 212.87
+      }
+    },
+    {
+      "title": "人类灭绝",
+      "author": "高野和明",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "读后感觉平淡，没有惊喜。",
+      "quote": "我看的人类灭绝都是感觉很平",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 219.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 219.622
+      }
+    },
+    {
+      "title": "老风",
+      "author": "栉木理宇",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "首次尝试该作者，尚未阅读。",
+      "quote": "尝试一下这个作家，看看他写的怎么样",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 240.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 246.534
+      }
+    },
+    {
+      "title": "悬梁高校：戏言跟班的弟子",
+      "author": "西尾维新",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听说推理成分很少，准备读后再判断。",
+      "quote": "那听说是基本没有什么推理推理成分，再看看吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 269.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 285.734
+      }
+    },
+    {
+      "title": "斩首循环",
+      "author": "西尾维新",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍戏言系列第三部时提及的前作。",
+      "quote": "之前有斩首循环",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 269.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 269.542
+      }
+    },
+    {
+      "title": "绞首浪漫派",
+      "author": "西尾维新",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "明确表示自己不太喜欢这部前作。",
+      "quote": "高般派我就不太喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 269.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 279.526
+      }
+    },
+    {
+      "title": "不要阻挡我",
+      "author": "真梨幸子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "活动购入，开箱时展示封面。",
+      "quote": "真离性子的不要阻挡我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 293.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 293.19
+      }
+    },
+    {
+      "title": "癌症消失的陷阱",
+      "author": "岩木一麻",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "经推理书友推荐购入，封面不太吸引人。",
+      "quote": "被我看推理很久的小伙伴安利了一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 300.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 302.63
+      }
+    },
+    {
+      "title": "炼金术师的密室",
+      "author": "绀野天龙",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入炼金术师系列，首次尝试该作者。",
+      "quote": "这个作家也是我没有尝试过的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 312.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 317.158
+      }
+    },
+    {
+      "title": "炼金术师的消失",
+      "author": "绀野天龙",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《炼金术师的密室》一同购入。",
+      "quote": "炼金术师的密室和炼金术师的消失",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 312.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 312.07
+      }
+    },
+    {
+      "title": "阎魔堂沙罗的推理奇谈",
+      "author": "木元哉多",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听到的口碑不一，活动购入准备尝试。",
+      "quote": "这个口碑吧有的人说是很好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 326.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 326.95
+      }
+    },
+    {
+      "title": "星期五的神演儿连允线的推理游戏",
+      "author": "木元哉多",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时一同介绍，听闻评价不一，准备尝试。",
+      "quote": "星期五的神演儿连允线的推理游戏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 326.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 326.95
+      }
+    },
+    {
+      "title": "枪与巧克力",
+      "author": "乙一",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，吐槽贴标放在外塑封上。",
+      "quote": "他又把这个贴标贴到了这个外速风上",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 358.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 361.958
+      }
+    },
+    {
+      "title": "沉睡的人鱼之家",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读后非常感动，曾专门发长文推荐，现购入重读。",
+      "quote": "发了一条很长的朋友圈来安利这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 372.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 394.694
+      }
+    },
+    {
+      "title": "黑猫警长",
+      "author": "诸志祥",
+      "category": "儿童文学",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "给孩子购买的一套童书。",
+      "quote": "给娃买了一套盗版的黑猫警长",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 403.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 403.302
+      }
+    },
+    {
+      "title": "小学生必备古诗词",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "给孩子购买童书时低价加购。",
+      "quote": "4块钱加赠一个什么小学生必备古诗词",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 405.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 405.67
+      }
+    },
+    {
+      "title": "欢迎来到熊世界",
+      "author": "",
+      "category": "儿童科普",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "给孩子购买的薄册童书。",
+      "quote": "一本是欢迎来到熊世界",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 425.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 425.51
+      }
+    },
+    {
+      "title": "一起去执行太空任务吧",
+      "author": "",
+      "category": "儿童科普",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "给孩子购买的太空主题薄册童书。",
+      "quote": "还有一本一起去执行太空任务吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 428.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 428.902
+      }
+    }
+  ]
+}

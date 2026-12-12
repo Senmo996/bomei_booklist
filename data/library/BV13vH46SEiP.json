@@ -1,0 +1,454 @@
+{
+  "bvid": "BV13vH46SEiP",
+  "title": "推理小说复盘｜请查收这份古风悬疑书单～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-10-05",
+  "pubdate": 1791200359,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 443,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "时难之徒",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一名，虽推理薄弱，但其他方面极为出色。",
+      "quote": "除了推理一塌糊涂之外，其他都完美无缺",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 0.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 13.734
+      }
+    },
+    {
+      "title": "金陵风雨图",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前读过的古风悬疑佳作，读后余味悠长。",
+      "quote": "彻底接住了金陵风雨图余味的就是这一本了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 13.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 13.734
+      }
+    },
+    {
+      "title": "包拯局",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第二名，单元案安排巧妙，谜面精彩，结尾震撼。",
+      "quote": "看到最后三审包拯的时候，真的是心潮澎湃",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 30.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 74.95
+      }
+    },
+    {
+      "title": "皮修行",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "评价《包拯局》时拿来比较，认为新作进步明显。",
+      "quote": "比皮修行进步了好多好多",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 45.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 45.894
+      }
+    },
+    {
+      "title": "都是她的错",
+      "author": "安德烈娅·玛拉",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第三名，节奏快，反转惊人，剧情出乎意料。",
+      "quote": "如果大家喜欢快节奏，强反转欧美悬疑的，就一定要来看这本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 90.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 108.838
+      }
+    },
+    {
+      "title": "只剩你一个",
+      "author": "莱利·塞杰",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比《都是她的错》的阅读感受。",
+      "quote": "读感会有点类似只剩你一个",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 108.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 108.838
+      }
+    },
+    {
+      "title": "大木偶城",
+      "author": "芦边拓",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最大惊喜，古典本格彩蛋精彩，但有阅读门槛。",
+      "quote": "但是这本我真的好喜欢好喜欢啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 126.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 126.438
+      }
+    },
+    {
+      "title": "谋杀十三",
+      "author": "芦边拓",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "曾因这本书对芦边拓产生强烈负面印象。",
+      "quote": "因为谋杀十三的原因，我是彻头彻尾的卢边拓黑",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 126.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 126.438
+      }
+    },
+    {
+      "title": "冰镜庄杀人事件",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望作品，宏大谜面与薄弱解答落差极大。",
+      "quote": "谜面有多宏大解答就有多拉快",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 181.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 194.214
+      }
+    },
+    {
+      "title": "鱼霞庄事件",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "前期拖沓，推理论证过于复杂，小说性也很差。",
+      "quote": "作为推理部分不过关，作为小说部分不存在",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 211.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 226.534
+      }
+    },
+    {
+      "title": "论语密码",
+      "author": "冶文彪",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "结局动人，但文笔、人物塑造、剧情和反转均欠佳。",
+      "quote": "无论是文字能力、人物塑造、剧情发展还是反转，都不是很合格",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 234.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 236.39
+      }
+    },
+    {
+      "title": "爱的告别式",
+      "author": "乾胡桃",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "诡计逊于《爱的成人式》，有趣设定也写得拖沓乏味。",
+      "quote": "挺有意思的一个设定，但是被作者写的昏昏欲睡",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 266.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 282.534
+      }
+    },
+    {
+      "title": "爱的成人式",
+      "author": "乾胡桃",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为爱情推理作品对比，认为其诡计更胜一筹。",
+      "quote": "他跟爱的成人是一样，都是走爱情小说路线的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 266.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 266.342
+      }
+    },
+    {
+      "title": "神秘香气面包店",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "日常谜题整体平淡，比较喜欢最后一篇。",
+      "quote": "日常之谜比较平淡。但我比较喜欢最后一篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 291.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 291.974
+      }
+    },
+    {
+      "title": "列习之境",
+      "author": "弗兰克·蒂利耶",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "对反复出现的父母形象和部分情节感到不适。",
+      "quote": "嗯，是真的让我有些不适",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 314.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 343.334
+      }
+    },
+    {
+      "title": "未完成的手稿",
+      "author": "弗兰克·蒂利耶",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽对父母形象塑造有疑虑，但高度认可作品完成度。",
+      "quote": "但是由于那两本书作品完成的太好了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 314.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 327.75
+      }
+    },
+    {
+      "title": "两度",
+      "author": "弗兰克·蒂利耶",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽对父母形象塑造有疑虑，但高度认可作品完成度。",
+      "quote": "但是由于那两本书作品完成的太好了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 314.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 327.75
+      }
+    },
+    {
+      "title": "细红线",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "明确差评，认为整本书找不到优点。",
+      "quote": "写的也是太难看了点，就一点优点都挑不出来那种",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 352.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 352.774
+      }
+    },
+    {
+      "title": "法老的密室",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "中规中矩，容易阅读，但缺乏亮点。",
+      "quote": "好读，但是也没什么亮点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 362.15
+      },
+      "evidence": {
+        "page": 1,
+        "start": 362.15
+      }
+    },
+    {
+      "title": "傀儡杀意",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "没有多余感情线，女主人设讨喜，整体流畅好读。",
+      "quote": "女主的人设我也是很喜欢的，整体是流畅好读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 370.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 370.214
+      }
+    },
+    {
+      "title": "无暇赴死",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "建议先读《谋杀前夜》，尤其喜欢第四篇的意外真相。",
+      "quote": "最好看的就是第四篇不要斩断蜘蛛丝",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 396.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 408.55
+      }
+    },
+    {
+      "title": "谋杀前夜",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《无暇赴死》存在情节关联，建议先读本书。",
+      "quote": "这本看之前一定要先看那个谋杀前夜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 396.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 396.358
+      }
+    },
+    {
+      "title": "来自往昔之岛",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢核心构思，惊喜十足，期待出版实体书。",
+      "quote": "大梗，我非常的喜欢，太惊喜了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 425.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 425.51
+      }
+    }
+  ]
+}

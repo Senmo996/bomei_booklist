@@ -1,0 +1,644 @@
+{
+  "bvid": "BV1au1oYAEbC",
+  "title": "推理新书｜大开箱！来看我哭着看完的一本",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-10-06",
+  "pubdate": 1728148337,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 560,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "本因毕记之郎",
+      "author": "京极夏彦",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "虚拟现实题材的新书，尚未阅读，表示期待。",
+      "quote": "期待这一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 9.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 61.414
+      }
+    },
+    {
+      "title": "虚拟街头漂流记",
+      "author": "宠物先生",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友用来类比京极夏彦新书的作品。",
+      "quote": "类似虚拟街的漂流记",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 34.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 34.982
+      }
+    },
+    {
+      "title": "克莱因壶",
+      "author": "冈岛二人",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友用来类比虚拟现实题材的新书。",
+      "quote": "或者是克莱因狐这种题材的一个书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 34.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 34.982
+      }
+    },
+    {
+      "title": "失控的照护",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "《死亡护理师》再版，读到落泪，社会派兼具本格诡计。",
+      "quote": "非常非常强推，特别好看的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 81.83
+      }
+    },
+    {
+      "title": "谜托邦4：新编故事",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为系列整体质量不错，尤其喜欢其中的设定系短篇。",
+      "quote": "每一本的质量都还不错。在国推短片里是不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 95.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 111.078
+      }
+    },
+    {
+      "title": "谋杀残像",
+      "author": "唐光",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "借共鸣仪串联古今，趣味十足，没有历史推理的晦涩感。",
+      "quote": "反而很有意思，比较推荐这一篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 111.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 141.83
+      }
+    },
+    {
+      "title": "谜托邦3",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "肯定系列整体质量，回顾第三册收录的短篇。",
+      "quote": "每一本的质量都还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 124.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 111.078
+      }
+    },
+    {
+      "title": "海的女儿",
+      "author": "唐光",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾第三册中同一作者的短篇，认为写得很不错。",
+      "quote": "海的女儿，也是他写的很不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 124.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 124.71
+      }
+    },
+    {
+      "title": "帆船军舰谜案",
+      "author": "冈本好贵",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍获奖作品的本格属性，另购金签版。",
+      "quote": "帆船军舰谜案，这也是个比较本格的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 149.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 149.478
+      }
+    },
+    {
+      "title": "佩珀尔幻象",
+      "author": "伊坂幸太郎",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍多线叙事特点，曾在八月阅读复盘中提及。",
+      "quote": "这本书呢它是一个多线叙事的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 156.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 156.838
+      }
+    },
+    {
+      "title": "骗子律师",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "朋友赠送的福利用书，认为作品水准有保障。",
+      "quote": "这两本书水准都是比较有保障的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 183.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 183.686
+      }
+    },
+    {
+      "title": "羔羊的盛宴",
+      "author": "米泽穗信",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是米泽穗信最好看的短篇集。",
+      "quote": "是他写的短片里最好看的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 183.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 198.15
+      }
+    },
+    {
+      "title": "全员嫌疑人",
+      "author": "大山诚一郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读，与《同名同姓受害者协会》作比较。",
+      "quote": "一本全言嫌疑人，一本同名同姓受害者协会",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 231.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 231.494
+      }
+    },
+    {
+      "title": "同名同姓受害者协会",
+      "author": "下村敦史",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读，觉得与《全员嫌疑人》有些相似。",
+      "quote": "虽然不是一个作家写的这两本书我都读过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 231.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 231.494
+      }
+    },
+    {
+      "title": "非暴力管教",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时发现的儿童教育类书籍，并非本人购买。",
+      "quote": "不是我买的，叫非暴力管教",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 252.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 252.742
+      }
+    },
+    {
+      "title": "草莓之夜",
+      "author": "誉田哲也",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "从多抓鱼购入，补齐此前缺少的绝版书。",
+      "quote": "在多抓鱼上抓来的草莓之夜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 279.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 279.91
+      }
+    },
+    {
+      "title": "灵魂之匣",
+      "author": "誉田哲也",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱《草莓之夜》时提到此前已收藏。",
+      "quote": "这个之前我收过灵魂之侠",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 279.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 279.91
+      }
+    },
+    {
+      "title": "恋文",
+      "author": "连城三纪彦",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "旧书泡水未读完，重新购入旧版，另有新版《情书》。",
+      "quote": "但是我还是喜欢这个旧版的，叫练纹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 300.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 316.934
+      }
+    },
+    {
+      "title": "恶女的告白",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对双封设计感到惊喜，非常期待阅读。",
+      "quote": "我非常期待我争取今天晚上就把它读掉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 352.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 389.542
+      }
+    },
+    {
+      "title": "饿狼之夜",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠送的全新刷边版。",
+      "quote": "粉丝投为我的一本刷编版的饿狼之夜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 412.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 412.582
+      }
+    },
+    {
+      "title": "月之恋人",
+      "author": "道尾秀介",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠送的全新书籍。",
+      "quote": "还有一个全新的月之恋人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 412.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 412.582
+      }
+    },
+    {
+      "title": "这里是中国3",
+      "author": "星球研究所",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱第三册，称赞书籍外观漂亮。",
+      "quote": "然后这个是三太美了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 431.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 431.11
+      }
+    },
+    {
+      "title": "这里是中国",
+      "author": "星球研究所",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍第三册时提到此前已有第一册。",
+      "quote": "之前有一和2",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 431.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 431.11
+      }
+    },
+    {
+      "title": "这里是中国2",
+      "author": "星球研究所",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍第三册时提到此前已有第二册。",
+      "quote": "之前有一和2",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 431.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 431.11
+      }
+    },
+    {
+      "title": "她死去的那一晚",
+      "author": "西泽保彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前读过电子版，直播时发现漏买了实体书。",
+      "quote": "因为我之前读的时候是电子版的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 450.214
+      }
+    },
+    {
+      "title": "啤酒之家的冒险",
+      "author": "西泽保彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补收藏时庆幸此前漏买的不是这一本。",
+      "quote": "还好我漏的不是啤酒之家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 459.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 459.27
+      }
+    },
+    {
+      "title": "女郎她喜欢",
+      "author": "约翰·迪克森·卡尔",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为非常好看，是本人很推荐的卡尔作品。",
+      "quote": "这两本是我非常推的卡尔的两本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 459.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 459.27
+      }
+    },
+    {
+      "title": "犹大之窗",
+      "author": "约翰·迪克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示非常推荐的两部卡尔作品之一。",
+      "quote": "这两本是我非常推的卡尔的两本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 459.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 459.27
+      }
+    },
+    {
+      "title": "关于那个人的备忘录",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示是自己最喜欢的小林泰三作品。",
+      "quote": "我最喜欢的关于那个人的备忘录",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 472.998
+      }
+    },
+    {
+      "title": "犯人IA",
+      "author": "早坂吝",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐此前收藏中唯一缺少的一本。",
+      "quote": "犯人IA，我只差这一本了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 477.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 477.126
+      }
+    },
+    {
+      "title": "羔羊们的平安夜",
+      "author": "西泽保彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱西泽保彦作品时与《苏格兰游戏》一同提及。",
+      "quote": "高阳们的平安夜和苏格兰游戏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 492.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 492.774
+      }
+    },
+    {
+      "title": "苏格兰游戏",
+      "author": "西泽保彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是这几本中本格性最强的一本，比较推荐。",
+      "quote": "苏格兰游戏是本革性最强的一本比较推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 492.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 492.774
+      }
+    },
+    {
+      "title": "诗说唐朝300年",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱读客以外的九久童书套装时介绍。",
+      "quote": "诗说唐诗诗说唐朝300年",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 520.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 520.55
+      }
+    }
+  ]
+}

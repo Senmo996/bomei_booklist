@@ -1,0 +1,359 @@
+{
+  "bvid": "BV1Zt42157kp",
+  "title": "【推理】贵志佑介12本推理小说全评～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-03-09",
+  "pubdate": 1709992926,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 702,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "深红色的迷宫",
+      "author": "贵志佑介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "解答欠佳，但节奏紧凑、情节流畅，降低预期值得读。",
+      "quote": "我觉得这本还是推荐阅读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 19.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 522.79
+      }
+    },
+    {
+      "title": "第十三种人格的恐怖",
+      "author": "贵志佑介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "个人不喜欢，最后明确表示不推荐阅读。",
+      "quote": "还有这个第十三种人格的恐怖，也不推荐阅读。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 56.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 637.67
+      }
+    },
+    {
+      "title": "红雨",
+      "author": "贵志佑介",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "科幻短篇集整体评价一般，主要推荐最后一篇。",
+      "quote": "这是一本偏科幻的短篇集",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 68.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 531.366
+      }
+    },
+    {
+      "title": "来自新世界",
+      "author": "贵志佑介",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "世界观宏大，带来持久的心灵震撼，认为人人必读。",
+      "quote": "毫无疑问的神作，所有的人都必读的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 68.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 177.062
+      }
+    },
+    {
+      "title": "莲实的课堂",
+      "author": "贵志佑介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "2023年年度第九名",
+      "reason": "人物塑造传神，布局精心，攻防战展开扎实。",
+      "quote": "这套书也非常推荐，但是它已经绝版了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 80.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 268.646
+      }
+    },
+    {
+      "title": "天使的呢喃",
+      "author": "贵志佑介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "恐怖氛围出色，个人很喜欢，建议按重口接受度阅读。",
+      "quote": "我个人是很喜欢这本的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 86.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 429.382
+      }
+    },
+    {
+      "title": "黑屋吊影",
+      "author": "贵志佑介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推理性较弱，但恐怖程度高，适合恐怖小说爱好者。",
+      "quote": "建议喜欢恐怖小说的伙伴入手",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 91.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 471.91
+      }
+    },
+    {
+      "title": "青之炎",
+      "author": "贵志佑介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "少年心理变化与情感纠葛动人，封面设计也极出色。",
+      "quote": "就青之言绝对不要错过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 109.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 652.166
+      }
+    },
+    {
+      "title": "玻璃之锤",
+      "author": "贵志佑介",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "真相略显朴素，社会派元素融合欠佳，仍是本格佳作。",
+      "quote": "不过也是一本难得的本格佳作，还是推荐大家阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 111.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 366.758
+      }
+    },
+    {
+      "title": "上锁的房间",
+      "author": "贵志佑介",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "部分诡计复杂且不现实，仅建议特别喜欢同类作品者读。",
+      "quote": "这一本其实我就不是很推荐了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 115.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 589.222
+      }
+    },
+    {
+      "title": "推理时钟",
+      "author": "贵志佑介",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "诡计复杂且可行性存疑，但有阅读价值，推荐纯本格迷。",
+      "quote": "它是有阅读价值的，建议大家按偏号来收",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 118.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 408.134
+      }
+    },
+    {
+      "title": "鬼火之家",
+      "author": "贵志佑介",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "整体水准较差，部分篇目令人产生生理不适。",
+      "quote": "这本书不推荐阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 119.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 632.87
+      }
+    },
+    {
+      "title": "大逃杀",
+      "author": "高见广春",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "与其他逃杀类小说比较时，明确批评其文笔幼稚。",
+      "quote": "文学性上远超大淘杀和国王游戏这种幼儿园的文笔",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 248.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 522.79
+      }
+    },
+    {
+      "title": "肃清之门",
+      "author": "黑武洋",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为逃杀类小说对比，认为逊于《莲实的课堂》。",
+      "quote": "远超大淘沙和肃青之门的淘杀类小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 248.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 248.55
+      }
+    },
+    {
+      "title": "饥饿游戏",
+      "author": "苏珊·柯林斯",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比《深红色的迷宫》的生存游戏设定。",
+      "quote": "有点类似饥饿游戏啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 487.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 487.622
+      }
+    },
+    {
+      "title": "国王游戏",
+      "author": "金泽伸明",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "比较逃杀类作品的文学性时，明确批评其文笔幼稚。",
+      "quote": "大淘杀和国王游戏这种幼儿园的文笔",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 522.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 522.79
+      }
+    },
+    {
+      "title": "雪国列车",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比《红雨》中同名短篇的末日设定。",
+      "quote": "末日设定类似雪国列车的那种",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 539.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 539.27
+      }
+    },
+    {
+      "title": "小银拍3",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "评价《红雨》中的两篇短篇时作为比较对象。",
+      "quote": "我个人觉得一般不如小银拍3",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 543.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 543.654
+      }
+    }
+  ]
+}

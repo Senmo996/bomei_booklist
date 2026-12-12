@@ -1,0 +1,397 @@
+{
+  "bvid": "BV14Htk6KEZw",
+  "title": "封神一作！打穿我古风悬疑天花板的书来了",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-09-05",
+  "pubdate": 1788550165,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 399,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "金陵风雨图",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "月度第一名",
+      "reason": "布局宏大，人物结局充满宿命感，刷新古风悬疑阅读体验。",
+      "quote": "这是我读过最好的古风悬疑作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 23.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 23.366
+      }
+    },
+    {
+      "title": "邪眼少年",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "月度第二名",
+      "reason": "尤其喜欢水萝卜篇，解答巧妙又令人捧腹。",
+      "quote": "我太太太喜欢这一篇了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 96.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 96.902
+      }
+    },
+    {
+      "title": "猎杀春雨夜",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "月度第三名",
+      "reason": "人物塑造独特，不强行反转，结局令人心酸。",
+      "quote": "最后的结局也让人无限的心酸，我还是比较喜欢呢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 117.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 143.686
+      }
+    },
+    {
+      "title": "长夜难明",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《猎杀春雨夜》的自首情节。",
+      "quote": "丈夫的自首让我感觉非常像长夜难鸣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 131.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 131.622
+      }
+    },
+    {
+      "title": "河流之耻",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比回忆人物过往的叙事方式。",
+      "quote": "让我以为这是河流之耻或是绝交的那个路数",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 131.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 131.622
+      }
+    },
+    {
+      "title": "绝叫",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比回顾女性一生的叙事方式。",
+      "quote": "河流之耻或是绝交的那个路数",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 131.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 131.622
+      }
+    },
+    {
+      "title": "聊斋诡事录",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "聊斋与本格融合自然，故事和氛围出色，推理偏易。",
+      "quote": "忽略这一点来说的话，看起来还是非常有趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 160.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 183.846
+      }
+    },
+    {
+      "title": "聊斋志异",
+      "author": "蒲松龄",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《聊斋诡事录》的改编原作提及。",
+      "quote": "这本书呢是对聊斋作品的改编",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 160.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 160.262
+      }
+    },
+    {
+      "title": "焰与雪",
+      "author": "伊吹亚门",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望的作品，人物相识过程也令人不适。",
+      "quote": "本月最失望的作品就是这本谚雨雪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.982
+      }
+    },
+    {
+      "title": "刀与伞",
+      "author": "伊吹亚门",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为同一作者的历史推理作品进行对比。",
+      "quote": "这真的跟刀与伞是一个作者吗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.982
+      }
+    },
+    {
+      "title": "谁杀了武大郎",
+      "author": "时晨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "幽默有趣，文笔出色的推理小品。",
+      "quote": "文笔特别好的推理小品，我还是很喜欢这一篇的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 222.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 252.07
+      }
+    },
+    {
+      "title": "名侦探大乱斗·光之卷",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尤其喜欢其中一篇的流畅叙事、人物塑造及光线运用。",
+      "quote": "这一篇的故事很流畅，人物塑造也很成功",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 264.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 264.678
+      }
+    },
+    {
+      "title": "仙海之地",
+      "author": "贝客邦",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "文学性较强，与《海葵》风格不同，评价尚可。",
+      "quote": "它跟海葵完全不同的路数，但也还可以",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 285.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 285.222
+      }
+    },
+    {
+      "title": "海葵",
+      "author": "贝客邦",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于对比《仙海之地》的写作风格。",
+      "quote": "它跟海葵完全不同的路数",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 285.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 285.222
+      }
+    },
+    {
+      "title": "冬之喜剧",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "短篇清新自然，作中作结构不乏味，推理性稍弱。",
+      "quote": "冬之喜剧整体的读感非常好，很自然",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 295.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 295.974
+      }
+    },
+    {
+      "title": "幻影小巷",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "氛围营造出色，尤其喜欢最后的小把戏。",
+      "quote": "保罗老师他写作品氛围感太好了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 319.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 321.446
+      }
+    },
+    {
+      "title": "露露姐的超本格事件簿",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "阅读兴趣逐渐消退，强烈不喜欢书中使用的梗。",
+      "quote": "我不喜欢这本书中运用的梗，而且是严重不喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 335.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 348.23
+      }
+    },
+    {
+      "title": "兰亭诗会",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "2026年推理佳作选之一，最喜欢其中的同名篇目。",
+      "quote": "我最喜欢的是兰亭诗汇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 356.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 356.806
+      }
+    },
+    {
+      "title": "地球上最初的名侦探",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "2026年推理佳作选之一，提及其中最喜欢的篇目。",
+      "quote": "一本是地球上最初的名侦探",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 356.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 356.806
+      }
+    },
+    {
+      "title": "钻洞营",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "更接近历史战争小说，缺少期待中的悬疑和谜题。",
+      "quote": "它明显是一个历史战争小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 374.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 374.758
+      }
+    }
+  ]
+}

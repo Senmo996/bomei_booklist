@@ -1,0 +1,321 @@
+{
+  "bvid": "BV1N1c9zLEFP",
+  "title": "奇奇怪怪！2月推理月度复盘来啦～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-03-11",
+  "pubdate": 1773164440,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 387,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "除恶",
+      "author": "雷米",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一，社会派佳作，但结局严重扣分。",
+      "quote": "这是雷米老师时隔很久的一篇社会派佳作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 16.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 17.414
+      }
+    },
+    {
+      "title": "太白金星有点烦",
+      "author": "马伯庸",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第二，特别喜欢，职场经历令人共情。",
+      "quote": "但是我看完特别喜欢这本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 60.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 64.006
+      }
+    },
+    {
+      "title": "长安的荔枝",
+      "author": "马伯庸",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "名气很大，但个人读完超级无感。",
+      "quote": "但是看下来超级无感",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 64.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 376.134
+      }
+    },
+    {
+      "title": "囍",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第三，喜欢中式恐怖与解谜结合，但案件过多。",
+      "quote": "这本书总体的故事剧情我都很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 84.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 102.342
+      }
+    },
+    {
+      "title": "五人一体",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最惊喜，设定有趣，反转不错，推理性偏弱。",
+      "quote": "我非常喜欢它的一个设定",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 128.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 167.494
+      }
+    },
+    {
+      "title": "百年法",
+      "author": "山田宗树",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比资源匮乏与人口爆炸的科幻设定。",
+      "quote": "跟百年瓦一样，人类面临着资源的匮乏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 128.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 128.614
+      }
+    },
+    {
+      "title": "费可的晚宴",
+      "author": "珞珈",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，阅读体验极差。",
+      "quote": "这到底写的是什么东西啊？超级超级难看。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 190.022
+      }
+    },
+    {
+      "title": "无人生还",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为搜索暴风雪山庄模式作品的参照提及。",
+      "quote": "评分最高的无人生华模式的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 179.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 179.782
+      }
+    },
+    {
+      "title": "荒野猎人",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "神秘学内容难读，但推理扎实，喜欢部分谜题。",
+      "quote": "但是它的推理部分还是很扎实的本格推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 198.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 217.862
+      }
+    },
+    {
+      "title": "疯探",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "单元案件扎实精彩，但四十多万字篇幅过长。",
+      "quote": "案子是扎实精彩的，但是40多万字真的有点扛不住",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 227.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 230.694
+      }
+    },
+    {
+      "title": "雨夜庄谋杀案",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "建筑诡计有巧思，虽有年代感，仍值得一看。",
+      "quote": "但这本书还是有亮点在的，还是值得一看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 238.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 259.974
+      }
+    },
+    {
+      "title": "助手的自我修养",
+      "author": "陆烨华",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "高开低走，点子和开头精彩，解答及结尾很差。",
+      "quote": "为什么每次精彩的点子和开头后面都带着这么难看的结尾呢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 266.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 274.15
+      }
+    },
+    {
+      "title": "献给死者的音乐",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "个人没有对上电波，只喜欢其中关于鸟的一篇。",
+      "quote": "可能就是我不是它的受众，我只喜欢鸟的那一片",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 285.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 293.478
+      }
+    },
+    {
+      "title": "当罪恶在摇篮中",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "不喜欢主人公及其妻子的设定，觉得人物处理儿戏。",
+      "quote": "人物处理我都觉得比较儿戏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 306.15
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.43
+      }
+    },
+    {
+      "title": "莫比乌斯的圈套",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《当罪恶在摇篮中》的模式类比提及。",
+      "quote": "这本书的模式有点类似莫比乌斯的圈套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 307.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 307.942
+      }
+    },
+    {
+      "title": "京都暗夜迷魂",
+      "author": "山村美纱",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "故事朴实，纸质很好，因译者后记而提高评分。",
+      "quote": "比较朴实物华的故事，它的纸质是非常好的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 322.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 365.062
+      }
+    }
+  ]
+}

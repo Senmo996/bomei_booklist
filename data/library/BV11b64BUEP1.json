@@ -1,0 +1,644 @@
+{
+  "bvid": "BV11b64BUEP1",
+  "title": "推理书单｜国推50本佳作推荐（上）",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-02-01",
+  "pubdate": 1769942125,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 911,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "13·67",
+      "author": "陈浩基",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "社会派与本格融合，结尾环环相扣，值得细品。",
+      "quote": "这本书的结尾环环相扣的设计好绝",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 22.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.078
+      }
+    },
+    {
+      "title": "死刑今夜执行",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "同名短篇堪称神作，本格和社会派读者都适合。",
+      "quote": "其中死刑经业执行这一篇可以说是神作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 94.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 94.758
+      }
+    },
+    {
+      "title": "岛田流杀人事件",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "谜面华丽但阅读难度极高，泄底多部经典，版本也有问题。",
+      "quote": "但是这本书严重不推荐大家去看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 115.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 142.598
+      }
+    },
+    {
+      "title": "象之首",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《岛田流杀人事件》的阅读难度。",
+      "quote": "阅读难度可以类比1倍难度的象之手",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 142.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 142.598
+      }
+    },
+    {
+      "title": "中国橘子之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为被《岛田流杀人事件》泄底的经典作品提及。",
+      "quote": "还会卸底中国橘子、油蜡之窗等等经典作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 157.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 157.158
+      }
+    },
+    {
+      "title": "犹大之窗",
+      "author": "卡特·迪克森",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为被《岛田流杀人事件》泄底的经典作品提及。",
+      "quote": "中国橘子、油蜡之窗等等经典作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 157.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 157.158
+      }
+    },
+    {
+      "title": "心理罪：暗河",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "全系列个人最爱，认为是国内冷硬派第一。",
+      "quote": "全系列中我最喜欢的就是这本暗河",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 172.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 188.262
+      }
+    },
+    {
+      "title": "心理罪：画像",
+      "author": "雷米",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "校园连续杀人题材，虽未入榜但仍认可其质量。",
+      "quote": "如果喜欢校园题材的也可以看一下这五本书都很好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 208.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 250.118
+      }
+    },
+    {
+      "title": "心理罪：第七个读者",
+      "author": "雷米",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "校园连续杀人题材，推荐作为系列阅读起点。",
+      "quote": "第七个读者和画像都是校园连续杀人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 221.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 250.118
+      }
+    },
+    {
+      "title": "心理罪：教化场",
+      "author": "雷米",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选推荐榜单，认可全系列质量，建议按顺序阅读。",
+      "quote": "这五本书都很好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 250.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 250.118
+      }
+    },
+    {
+      "title": "心理罪：城市之光",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选推荐榜单，作为系列最后一本推荐阅读。",
+      "quote": "这五本书都很好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 250.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 250.118
+      }
+    },
+    {
+      "title": "智齿",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "冷硬风格中短篇合集，特别推荐其中三篇作品。",
+      "quote": "我比较推荐的是中篇作品骄阳，还有短篇的智齿和成为汪远平",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 265.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 265.03
+      }
+    },
+    {
+      "title": "凛冬之棺",
+      "author": "孙沁文",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "三个密室完成度不错，尤其第三个，瑕不掩瑜。",
+      "quote": "想看国内本格作品的肯定要看的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 281.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 284.134
+      }
+    },
+    {
+      "title": "长夜难明",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "突破作者原有风格，被视为国产社会派标杆。",
+      "quote": "那这本也是国推社会派的标杆作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 307.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 327.046
+      }
+    },
+    {
+      "title": "高智商犯罪：设局",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "极喜欢的犯人视角复仇推理，罕见地重读三遍。",
+      "quote": "我超级超级喜欢，也是我少数读了三遍的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 355.078
+      }
+    },
+    {
+      "title": "坏小孩",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "故事精彩抓人，但不建议看过剧或要求文笔的读者阅读。",
+      "quote": "这也是紫禁城比较推荐的一部作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 389.83
+      }
+    },
+    {
+      "title": "高智商犯罪：化工女王的逆袭",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "完成度不及《设局》，适合喜欢同类复仇爽文的读者。",
+      "quote": "看社局没有看过瘾的，紧接着就可以继续看花宫女王的逆袭",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 423.782
+      }
+    },
+    {
+      "title": "无证之罪",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选佳作推荐榜，犯罪高手与侦探展开高智商对局。",
+      "quote": "这又是一盘犯罪高手和侦探之间的高智商对局",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 461.606
+      }
+    },
+    {
+      "title": "长安击壤歌",
+      "author": "陈渐",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "历史底蕴深厚，故事一波三折，可单独阅读。",
+      "quote": "非常有历史底蕴的一本，一波三折，故事十分的精彩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 501.606
+      }
+    },
+    {
+      "title": "死亡通知单：离别曲",
+      "author": "周浩辉",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列必读经典，情节精彩，引发对法律与正义的思考。",
+      "quote": "这套死亡通知单系列也是必读的经典作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 511.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 511.942
+      }
+    },
+    {
+      "title": "死亡通知单：宿命",
+      "author": "周浩辉",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列必读经典，情节精彩，凶手塑造略显理想化。",
+      "quote": "这套死亡通知单系列也是必读的经典作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 511.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 511.942
+      }
+    },
+    {
+      "title": "盲人与狗",
+      "author": "水天一色",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "国产伏线流本格代表作，前半本可读性较差。",
+      "quote": "但是如果从国推的必读层面来说，当近前十",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 565.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 565.062
+      }
+    },
+    {
+      "title": "余烈",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "双女主题材中个人最爱，旧题材写出新意，感人且抓人。",
+      "quote": "非常推荐的一本社派推理，更推荐女生来阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 584.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 615.622
+      }
+    },
+    {
+      "title": "高楼坠我",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "避开常见套路，反转丰富，个人非常喜欢。",
+      "quote": "反转很多的一个社会派爽文。我也是非常喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 584.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 600.39
+      }
+    },
+    {
+      "title": "虚拟街头漂流记",
+      "author": "宠物先生",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "VR设定富有想象力，故事完整，结构协调优美。",
+      "quote": "虚拟街头漂流记也是我很喜欢的一本国推作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 633.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 633.702
+      }
+    },
+    {
+      "title": "真相推理师：凶宅",
+      "author": "呼延云",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8到8.5分",
+      "reason": "诡计合理，人物丰满，构思精妙且紧密结合生活。",
+      "quote": "我就把这个分数调到了8到8.5分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 654.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 693.83
+      }
+    },
+    {
+      "title": "空城计",
+      "author": "呼延云",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "解答欠合理，但很喜欢情感表达和限时攻防题材。",
+      "quote": "但是从情感的角度和可读性来说，我还是非常喜欢这本的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 719.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 753.062
+      }
+    },
+    {
+      "title": "鬼笑石",
+      "author": "呼延云",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选推荐榜，文笔进步明显，但诡计普通、内核较浅。",
+      "quote": "虽然相比一般的国粹作品，这本书已经是杀鸡焉用牛刀了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 719.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 799.366
+      }
+    },
+    {
+      "title": "扫鼠岭",
+      "author": "呼延云",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作者从本格转向社会派的破圈之作，水准上佳。",
+      "quote": "水准上家的一个售拍作品吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 719.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 810.694
+      }
+    },
+    {
+      "title": "真相推理师：复仇",
+      "author": "呼延云",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人非常喜欢的复仇故事，因与《设局》同类而排名靠后。",
+      "quote": "复仇这本我是最喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 719.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 820.006
+      }
+    },
+    {
+      "title": "希望你是人类",
+      "author": "雷钧",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "跳出僵尸围城常规写法，以书信和时间维度展开故事。",
+      "quote": "但是本书完全跳出了这个维度",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 833.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 849.222
+      }
+    },
+    {
+      "title": "虚拟战争",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "网游技能与不可能犯罪结合有趣，个人更喜欢这本。",
+      "quote": "我个人是更加喜欢这一本虚拟战争",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 874.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 874.662
+      }
+    },
+    {
+      "title": "黄",
+      "author": "雷钧",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与《虚拟战争》各有特色，认为获得首奖实至名归。",
+      "quote": "个人觉得是各有特色，谁获第一都是可以说得过去的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 874.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 874.662
+      }
+    }
+  ]
+}

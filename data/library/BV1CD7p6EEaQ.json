@@ -1,0 +1,1594 @@
+{
+  "bvid": "BV1CD7p6EEaQ",
+  "title": "推理小说巨型开箱！怎么会有这么多新书～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-06-27",
+  "pubdate": 1782547415,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 1266,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "七口棺材",
+      "author": "折原一",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱绝版再版的致敬卡尔短篇集。",
+      "quote": "应该是致敬卡尔的一个短篇作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 19.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 44.294
+      }
+    },
+    {
+      "title": "重生",
+      "author": "指纹",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "期待指纹的上下册刑侦新作。",
+      "quote": "超级期待。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 19.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 38.054
+      }
+    },
+    {
+      "title": "白夜追凶",
+      "author": "指纹",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍指纹过往刑侦作品时提及。",
+      "quote": "比如说像白夜追凶庭外刀锋上的救赎",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 23.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 23.75
+      }
+    },
+    {
+      "title": "庭外",
+      "author": "指纹",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举指纹过往作品时提及。",
+      "quote": "比如说像白夜追凶庭外刀锋上的救赎",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 23.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 23.75
+      }
+    },
+    {
+      "title": "刀锋上的救赎",
+      "author": "指纹",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍指纹过往刑侦作品时提及。",
+      "quote": "比如说像白夜追凶庭外刀锋上的救赎",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 23.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 23.75
+      }
+    },
+    {
+      "title": "死者有话说",
+      "author": "菲利普·博克斯霍尔",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "法医亲历案例的纪实形式令其感兴趣。",
+      "quote": "它是一个纪事文学类的，所以还比较吸引我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 55.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 98.854
+      }
+    },
+    {
+      "title": "所罗门的伪证",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "2023年度榜单第二名",
+      "reason": "群像铺垫扎实，最终收束极具冲击力。",
+      "quote": "我2023年年度榜单的第二名",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 117.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 134.022
+      }
+    },
+    {
+      "title": "孤岛的来访者",
+      "author": "方丈贵惠",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾2023年度榜单时作为排名参照。",
+      "quote": "利压孤岛的来访者和献给明侦探的甜妹死亡",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 134.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 134.022
+      }
+    },
+    {
+      "title": "献给名侦探的甜美死亡",
+      "author": "方丈贵惠",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾2023年度榜单时作为排名参照。",
+      "quote": "利压孤岛的来访者和献给明侦探的甜妹死亡",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 134.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 134.022
+      }
+    },
+    {
+      "title": "13·67",
+      "author": "陈浩基",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "2023年度榜单第一名",
+      "reason": "年度第二名仅次于本书，明确表达喜爱。",
+      "quote": "仅次于1367，是我2023年最喜欢的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 134.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 134.022
+      }
+    },
+    {
+      "title": "所罗门的伪证 第一部：事件",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "节奏较慢，但群像铺垫对最终收束非常重要。",
+      "quote": "但是它非常的有用",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 155.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 166.246
+      }
+    },
+    {
+      "title": "复解方程式",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新版附赠番外，促使其再次购入整套。",
+      "quote": "是我之前的那个老版本里没有的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 195.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 206.022
+      }
+    },
+    {
+      "title": "危险推理",
+      "author": "赵小赵",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱涉及雷击题材的社会派悬疑新书。",
+      "quote": "社会派的悬疑推理叫做危险推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 221.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 221.638
+      }
+    },
+    {
+      "title": "黑暗胶囊",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因雷击题材联想到本书，后又收到赠书。",
+      "quote": "黑暗胶囊中也有这个关于雷击的题材",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 229.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 229.606
+      }
+    },
+    {
+      "title": "第二枪",
+      "author": "安东尼·伯克莱",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读电子版，认为在当时颇具实验性。",
+      "quote": "它算是一个比较有实验性的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 252.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 265.958
+      }
+    },
+    {
+      "title": "三探一案",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对题材感兴趣，喜欢英伦风封面，尚未读。",
+      "quote": "然后三探一案这个题材我也会我也很感兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 252.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 265.958
+      }
+    },
+    {
+      "title": "毒巧克力命案",
+      "author": "安东尼·伯克莱",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍伯克莱时提及的另一部作品。",
+      "quote": "也是读巧克力恋案的作者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 252.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 252.646
+      }
+    },
+    {
+      "title": "奇面馆事件",
+      "author": "绫辻行人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因喜欢新版装帧而购入收藏。",
+      "quote": "所以我想慢慢把它收起，这是前面馆事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 302.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 302.246
+      }
+    },
+    {
+      "title": "暗黑馆事件",
+      "author": "绫辻行人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "馆系列中最喜欢的一本，阅读时津津有味。",
+      "quote": "我特别喜欢安黑管事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 302.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 313.03
+      }
+    },
+    {
+      "title": "钟表馆事件",
+      "author": "绫辻行人",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较馆系列个人喜爱程度时提及。",
+      "quote": "我最喜欢的一本胜国钟表馆",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 313.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 313.03
+      }
+    },
+    {
+      "title": "日月星杀人事件",
+      "author": "青稞",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "近期集中阅读国产物理诡计推理，急于阅读。",
+      "quote": "而且我很着急想看他",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 326.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 326.886
+      }
+    },
+    {
+      "title": "偷窥者小平次",
+      "author": "京极夏彦",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "为扭蛋囤书，称这批不常推荐的书挺好看。",
+      "quote": "推荐，但是其实挺好看的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 356.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 368.39
+      }
+    },
+    {
+      "title": "回声公园",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱囤书，提及作者及出版社。",
+      "quote": "这本书回升公园迈克康麦利的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 375.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 375.398
+      }
+    },
+    {
+      "title": "冥谈",
+      "author": "京极夏彦",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入两本，满意书籍品相。",
+      "quote": "也是镜香言的名谈。你看这个品相就很好嘛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 386.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 386.47
+      }
+    },
+    {
+      "title": "推理作家的信条",
+      "author": "王稼骏",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友推荐，并将阅读感受与另一部作品类比。",
+      "quote": "推理作家的信条是呃小伙伴推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 400.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 400.486
+      }
+    },
+    {
+      "title": "谋杀前夜",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友推荐《推理作家的信条》时用作类比。",
+      "quote": "有看谋杀前衣的感觉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 400.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 400.486
+      }
+    },
+    {
+      "title": "死亡芯片",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时回忆其可能所属的系列。",
+      "quote": "这本死亡芯片迈克尔康奈丽的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 415.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 415.654
+      }
+    },
+    {
+      "title": "漂亮朋友",
+      "author": "莫泊桑",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾自己读过的莫泊桑作品。",
+      "quote": "我好像只读过那个漂亮朋友",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 430.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 430.118
+      }
+    },
+    {
+      "title": "羊脂球",
+      "author": "莫泊桑",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾自己读过的莫泊桑作品。",
+      "quote": "羊脂球还有项链",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 436.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 436.806
+      }
+    },
+    {
+      "title": "项链",
+      "author": "莫泊桑",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾自己读过的莫泊桑作品。",
+      "quote": "羊脂球还有项链",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 436.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 436.806
+      }
+    },
+    {
+      "title": "温泉",
+      "author": "莫泊桑",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示尚未读过的莫泊桑精装书。",
+      "quote": "这本是温泉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 436.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 436.806
+      }
+    },
+    {
+      "title": "如死一般强",
+      "author": "莫泊桑",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示尚未读过的莫泊桑精装书。",
+      "quote": "这个叫如死一般强",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 442.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 442.31
+      }
+    },
+    {
+      "title": "白天和黑夜故事集",
+      "author": "莫泊桑",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示尚未读过的莫泊桑精装书。",
+      "quote": "白天和黑夜故事集",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 442.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 442.31
+      }
+    },
+    {
+      "title": "奥尔拉",
+      "author": "莫泊桑",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示尚未读过的莫泊桑精装书。",
+      "quote": "奥尔拉和左手集这几本书我都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 442.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 442.31
+      }
+    },
+    {
+      "title": "左手集",
+      "author": "莫泊桑",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示尚未读过的莫泊桑精装书。",
+      "quote": "奥尔拉和左手集这几本书我都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 442.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 442.31
+      }
+    },
+    {
+      "title": "哭泣童子",
+      "author": "宫部美雪",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "再次囤入怪谈百物语系列作品。",
+      "quote": "夫妻同子怪他摆物语的，上次我也疼了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 470.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 470.374
+      }
+    },
+    {
+      "title": "沉船上的藏宝图",
+      "author": "伊妮德·布莱顿",
+      "category": "儿童冒险",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套作为学龄前儿童亲子共读的冒险启蒙。",
+      "quote": "正好适合就是在哈利波特之前做启蒙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 497.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 540.07
+      }
+    },
+    {
+      "title": "农庄里的秘密通道",
+      "author": "伊妮德·布莱顿",
+      "category": "儿童冒险",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套作为学龄前儿童亲子共读的冒险启蒙。",
+      "quote": "正好适合就是在哈利波特之前做启蒙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 497.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 540.07
+      }
+    },
+    {
+      "title": "神秘箱子与午夜尖叫",
+      "author": "伊妮德·布莱顿",
+      "category": "儿童冒险",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套作为学龄前儿童亲子共读的冒险启蒙。",
+      "quote": "正好适合就是在哈利波特之前做启蒙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 497.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 540.07
+      }
+    },
+    {
+      "title": "悬崖古堡的暗号",
+      "author": "伊妮德·布莱顿",
+      "category": "儿童冒险",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套作为学龄前儿童亲子共读的冒险启蒙。",
+      "quote": "正好适合就是在哈利波特之前做启蒙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 505.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 540.07
+      }
+    },
+    {
+      "title": "马戏团的阴谋",
+      "author": "伊妮德·布莱顿",
+      "category": "儿童冒险",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套作为学龄前儿童亲子共读的冒险启蒙。",
+      "quote": "正好适合就是在哈利波特之前做启蒙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 505.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 540.07
+      }
+    },
+    {
+      "title": "科林岛的秘密实验",
+      "author": "伊妮德·布莱顿",
+      "category": "儿童冒险",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套作为学龄前儿童亲子共读的冒险启蒙。",
+      "quote": "正好适合就是在哈利波特之前做启蒙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 509.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 540.07
+      }
+    },
+    {
+      "title": "消失的深夜火车",
+      "author": "伊妮德·布莱顿",
+      "category": "儿童冒险",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套作为学龄前儿童亲子共读的冒险启蒙。",
+      "quote": "正好适合就是在哈利波特之前做启蒙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 509.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 540.07
+      }
+    },
+    {
+      "title": "恐怖的火炬",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "喜欢幽默新颖的内容和个性鲜明的侦探。",
+      "quote": "我之前看过恐怖的火炬，我还挺喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 607.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 607.814
+      }
+    },
+    {
+      "title": "诸葛亮",
+      "author": "陈舜臣",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱历史题材作品，介绍作者和获奖情况。",
+      "quote": "这本书叫做诸葛亮",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 669.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 669.542
+      }
+    },
+    {
+      "title": "剪刀男",
+      "author": "殊能将之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已有老版，又从二手市场购入新版。",
+      "quote": "我的是老版本的剪刀男，然后我又收了一个新版的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 683.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 683.558
+      }
+    },
+    {
+      "title": "四季随笔",
+      "author": "乔治·吉辛",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到朋友赠送的刷边版。",
+      "quote": "第一本就是这个四季随笔",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 742.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 742.566
+      }
+    },
+    {
+      "title": "红语",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到朋友赠送的刷边版，书名读音待核。",
+      "quote": "然后是一个红语，也是一个刷边版本的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 742.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 742.566
+      }
+    },
+    {
+      "title": "咒语",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱朋友赠送的特签版本。",
+      "quote": "然后这是一个咒语，我打开看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 742.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 742.566
+      }
+    },
+    {
+      "title": "凯瑞西的是一只家",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示朋友赠书，转写不足以可靠还原书名。",
+      "quote": "凯瑞西的是一只家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 766.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 766.182
+      }
+    },
+    {
+      "title": "上帝之灯",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到自己尚未购买的函套版。",
+      "quote": "上帝之灯含套版，怎么知道我还没买这个",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 771.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 771.27
+      }
+    },
+    {
+      "title": "青春的证明",
+      "author": "森村诚一",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "在朋友赠送的一箱书中展示。",
+      "quote": "孙孙诚意的青春的证明",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 775.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 775.43
+      }
+    },
+    {
+      "title": "春寒",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示朋友赠书，书名切分存疑。",
+      "quote": "这个春寒那小时候你会死得刷边",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 775.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 775.43
+      }
+    },
+    {
+      "title": "那小时候你会死",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示朋友赠送的刷边书，书名转写存疑。",
+      "quote": "那小时候你会死得刷边",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 775.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 775.43
+      }
+    },
+    {
+      "title": "19年间谋杀小叙",
+      "author": "那多",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到多本签名版及特签卡，准备放入扭蛋。",
+      "quote": "签名版的纳多的19年间萌杀小旭",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 792.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 792.742
+      }
+    },
+    {
+      "title": "怪谈百物语：事始",
+      "author": "宫部美雪",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "花较高价格购买全新品相版本。",
+      "quote": "最后买了个嘎嘎新的怪谈百物语试试",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 839.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 856.55
+      }
+    },
+    {
+      "title": "亲亲",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示低价购入的书，书名转写存疑。",
+      "quote": "我有捡漏捡的那个亲亲",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 870.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 870.022
+      }
+    },
+    {
+      "title": "坏小孩",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谈及本书目前不容易低价购入。",
+      "quote": "坏小孩这个好像不太容易捡漏了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 874.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 874.918
+      }
+    },
+    {
+      "title": "低智商犯罪",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "低价购入两本，讨论运输造成的轻微损伤。",
+      "quote": "这个是低智商犯罪，这个我捡了两本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 877.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 877.67
+      }
+    },
+    {
+      "title": "海浪",
+      "author": "弗吉尼亚·伍尔夫",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "非常喜欢渐变刷边和封面设计，未评价内容。",
+      "quote": "这个刷边跟这个封面契合的很好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 905.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 918.694
+      }
+    },
+    {
+      "title": "失踪假日",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "以莫奈款刷边与《海浪》的装帧作比较。",
+      "quote": "跟那个失踪假日莫奈的那一款",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 952.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 959.91
+      }
+    },
+    {
+      "title": "冰公主",
+      "author": "卡米拉·拉克伯格",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入较难买到的作品，主要讨论品相。",
+      "quote": "我买的一个冰公主，这款真的不太好买了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 993.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 993.382
+      }
+    },
+    {
+      "title": "亲爱的大福",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友意见相反激起阅读兴趣，尚未评价。",
+      "quote": "那就期待一下我的评价吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1007.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1022.246
+      }
+    },
+    {
+      "title": "脑髓地狱",
+      "author": "梦野久作",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱朋友赠送的精装版。",
+      "quote": "精装的脑髓地狱",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1080.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1084.806
+      }
+    },
+    {
+      "title": "中国侦探罗师福",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示朋友赠送的民国侦探作品。",
+      "quote": "这中国侦探罗斯福",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1089.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1089.67
+      }
+    },
+    {
+      "title": "李飞探案集",
+      "author": "陆士谔",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到带塑封的赠书，提及已经绝版。",
+      "quote": "尤其李非探案集已经绝版了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1105.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1105.638
+      }
+    },
+    {
+      "title": "毒花束",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到品相极佳的赠书。",
+      "quote": "这还有一本独花树，你这个品相也太好了吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1119.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1119.494
+      }
+    },
+    {
+      "title": "孤宿之人",
+      "author": "宫部美雪",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐两套上下册，满意书籍品相。",
+      "quote": "然后这个是配的两个孤负之人的上",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1133.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1133.862
+      }
+    },
+    {
+      "title": "永远不在",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后一箱朋友赠书中展示。",
+      "quote": "然后是一整套的，永远不在",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1219.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1219.014
+      }
+    },
+    {
+      "title": "我的老师是侦探",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后一箱朋友赠书中展示。",
+      "quote": "东野圭吾的，我的老师是侦探",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1221.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1221.798
+      }
+    },
+    {
+      "title": "雅舍谈吃",
+      "author": "梁实秋",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后一箱朋友赠书中展示。",
+      "quote": "还有这个是雅舍弹诗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1225.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1225.19
+      }
+    },
+    {
+      "title": "尼罗河上的惨案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后一箱朋友赠书中展示。",
+      "quote": "还有尼罗河上的惨案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1225.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1225.19
+      }
+    },
+    {
+      "title": "坟场之书",
+      "author": "尼尔·盖曼",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后一箱朋友赠书中展示。",
+      "quote": "坟场之书和古董局中局",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1232.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1232.006
+      }
+    },
+    {
+      "title": "古董局中局",
+      "author": "马伯庸",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到赠书，表示之前就有阅读意愿。",
+      "quote": "古董局中局我有点想读来着",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1232.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1232.006
+      }
+    },
+    {
+      "title": "杀戮之日",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示赠书，提及已有豆瓣词条。",
+      "quote": "杀戮之日，这个已经有豆瓣词条了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1237.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1237.51
+      }
+    },
+    {
+      "title": "谋杀夏天",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后一箱朋友赠书中快速提及。",
+      "quote": "谋杀夏天黑暗胶囊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1237.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1237.51
+      }
+    },
+    {
+      "title": "X的故事",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后一箱朋友赠书中快速提及。",
+      "quote": "黑暗胶囊X的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1237.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1237.51
+      }
+    },
+    {
+      "title": "故事合照",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后一箱赠书中快速提及，书名切分存疑。",
+      "quote": "X的故事故事合照电红",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1237.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1237.51
+      }
+    },
+    {
+      "title": "电红",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后一箱赠书中快速提及，书名读音待核。",
+      "quote": "故事合照电红",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1237.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1237.51
+      }
+    },
+    {
+      "title": "活在真空里",
+      "author": "点灯",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "视频结尾展示赠书时提及。",
+      "quote": "点灯老师的活在真空里",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1248.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1248.806
+      }
+    },
+    {
+      "title": "逝去的过去",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "视频结尾快速列举赠书，书名切分存疑。",
+      "quote": "活在真空里逝去的过去",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1248.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1248.806
+      }
+    },
+    {
+      "title": "与未来的犯罪",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "视频结尾快速列举赠书，书名切分存疑。",
+      "quote": "与与未来的犯罪和黑月光观冕",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1248.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1248.806
+      }
+    },
+    {
+      "title": "黑月光观冕",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "视频结尾展示的赠书，书名转写存疑。",
+      "quote": "和黑月光观冕",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1248.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1248.806
+      }
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱推理的博美熊 · 阅读红黑榜</title>
+<style>
+:root{--paper:#f7f5ee;--ink:#222825;--fine:#d7d5ca;--muted:#606960;--red:#a12926;--green:#246345}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1280px;padding:38px 40px;margin:auto}
+header{border-top:5px solid var(--ink);padding-top:18px}
+.kicker{font-weight:700;letter-spacing:.17em;font-size:13px;color:var(--red)}
+h1,h2,.title{font-family:Georgia,"Songti SC",SimSun,serif}
+h1{font-size:clamp(32px,5vw,56px);line-height:1.15;letter-spacing:.045em;margin:10px 0 16px}
+small,.sub,#stats,footer{color:var(--muted);font-size:13px}
+#stats{margin:0 0 4px;font-weight:600}
+.explain{margin:0 0 24px;max-width:900px}
+nav,form{display:flex;gap:8px;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--ink)}
+button,input,select{font:inherit;border:1px solid var(--fine);color:inherit;background:#fffefa;border-radius:5px;padding:8px 13px}
+button,select{cursor:pointer}
+button:hover{border-color:var(--ink)}
+nav button{border:0;background:transparent;font-weight:700;padding:11px 24px;border-radius:5px 5px 0 0;letter-spacing:.025em}
+nav button[aria-pressed=true]{background:var(--ink);color:#fff}
+nav button:first-child[aria-pressed=true]{background:var(--red)}
+nav button:last-child[aria-pressed=true]{background:#67604f}
+form{padding:16px 0}
+input{flex:1 1 180px;min-width:150px}
+#count{align-self:center}
+h2{font-weight:700;font-size:23px;letter-spacing:.03em;margin:24px 0 6px}
+h2 small{margin-left:12px;font-family:system-ui}
+article{display:grid;grid-template-columns:minmax(180px,1.2fr) 112px minmax(240px,2.2fr) 185px;gap:20px;align-items:start;border-top:1px solid var(--fine);padding:16px 0}
+article>div{min-width:0;overflow-wrap:anywhere}
+a{color:inherit;text-decoration-thickness:1px;text-decoration-color:#969c92;text-underline-offset:4px}
+a:hover{color:var(--green)}
+.title{font-size:19px;font-weight:700}
+.sub{display:block;margin-top:3px;line-height:1.6}
+.score{font:bold 23px/1.2 Georgia,serif;color:var(--green);font-variant-numeric:tabular-nums}
+.paired{grid-template-columns:minmax(180px,1.2fr) 194px minmax(240px,2.2fr) 185px}
+.scorepair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.scorepair>div+div{border-left:1px solid var(--fine);padding-left:13px}
+.scorepair .sub{font-size:12px}
+.scorepair .caption{display:block;font-size:12px;color:var(--muted);margin-bottom:3px}
+.bear .score{color:#985318}
+.bear .score:hover{color:var(--ink)}
+.tag{display:inline-block;font-size:12px;margin:0 8px 3px 0;font-weight:bold;border-radius:3px;padding:1px 7px;background:#dfdfd5}
+[data-board=红榜] .tag{background:#f8e1db;color:var(--red)}
+[data-board=黑榜] .tag{background:var(--ink);color:white}
+.sources{font-size:13px;line-height:2;white-space:nowrap}
+.sources a{display:block}
+details{margin-top:6px;font-size:13px;color:var(--muted)}
+summary{cursor:pointer}
+footer{border-top:2px solid var(--ink);margin-top:26px;padding:16px 0}
+@media(max-width:800px){main{padding:18px 16px}nav{gap:3px}nav button{padding:10px 12px;font-size:14px}article{grid-template-columns:1fr auto;gap:6px 10px}article>div:nth-child(n+3){grid-column:1/-1}.sources{display:flex;gap:14px;flex-wrap:wrap;font-size:12px}.sources a{white-space:normal}input{flex-basis:100%}select{max-width:100%;font-size:14px}h2{font-size:21px}.score{font-size:20px}}
+@media(max-width:960px){article.paired{grid-template-columns:1fr 184px;gap:6px 12px}article.paired>div:nth-child(n+3){grid-column:1/-1}}
+@media(max-width:540px){article.paired{grid-template-columns:1fr}.scorepair{grid-template-columns:repeat(2,minmax(90px,120px));margin:5px 0}}
+@media print{body{background:white;font-size:11pt}form,nav,details{display:none}article{break-inside:avoid}main{padding:0}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">爱推理的博美熊　/　书目索引</div>
+<h1>阅读红黑榜</h1>
+<p id="stats"></p>
+<p class="explain sub">已排除开箱、藏书盘点、年度阅读回顾和书店探店。最早在这些视频中出现的书，等到后来有专门评价才收录。月度复盘和逐本点评的年度红黑榜保留。<br>每本书只列一次，保留首次收录出处，按第一次明确评价分榜。黑榜区分劝退和个人不喜欢。倾向不明或书名待核的列入待判。豆瓣评分不参与分榜。</p>
+</header>
+<nav aria-label="选择榜单"></nav>
+<form id="tools">
+<input type="search" id="query" aria-label="搜索书名、别名、作者或理由" placeholder="搜书名、别名、作者或评价关键词">
+<select id="category" aria-label="类型"></select>
+<select id="sort" aria-label="排序"><option value="date">首次收录最早</option><option value="xiong">熊熊评分从高到低</option><option value="rating">豆瓣评分从高到低</option><option value="votes">评价人数从多到少</option></select>
+<select id="score" aria-label="评分和资料筛选"><option value="all">全部评分</option><option value="xiong">有熊熊评分</option><option value="9">豆瓣 9 分及以上</option><option value="8">豆瓣 8 分及以上</option><option value="7">豆瓣 7 分及以上</option><option value="none">未取得豆瓣评分</option><option value="author">缺少作者</option><option value="video">视频快照</option></select>
+<button type="reset">重置</button>
+</form>
+<div id="count" class="sub" aria-live="polite"></div>
+<section id="results"></section>
+<footer id="foot"></footer>
+</main>
+<script id="dataset" type="application/json">__DATASET__</script>
+<script>
+const get = id => document.getElementById(id);
+const data = JSON.parse(get("dataset").textContent);
+const books = data.books;
+const tabs = ["红榜","黑榜","待判"];
+let board = "红榜";
+const create = (tag, text, kind = "") => {
+  const node = document.createElement(tag);
+  node.className = kind;
+  node.textContent = text;
+  return node;
+};
+const anchor = (text, url, kind) => {
+  const link = create("a",text,kind);
+  link.href = url;
+  link.target = "_blank";
+  link.rel = "noreferrer noopener";
+  return link;
+};
+const normalize = text => text.normalize("NFKC").toLowerCase().replace(/[\s·•・，,。:！？?!“”‘’「」《》—…_\-()、]/g,"");
+const group = book => book.uncertain ? "书名待核" : book.category;
+const dates = books.map(book => book.douban?.checked_on).filter(Boolean).sort();
+const matched = books.filter(book => book.douban?.rating != null).length;
+get("stats").textContent = "已处理 " + data.processed + " / " + (data.processed+Object.keys(data.pending).length) + " 条投稿　·　筛选后保留 " + data.source_filter.eligible_videos + " 条　·　去重后 " + books.length + " 本书　·　" + books.filter(b=>b.author).length + " 本有作者　·　" + matched + " 个豆瓣评分";
+get("stats").title = Object.entries(data.source_filter.excluded_videos).map(([name,n])=>name+" "+n+" 条").join("，");
+get("stats").textContent += "　·　" + books.filter(b=>b.xiong_rating).length + " 本有熊熊评分";
+if(data.coverage.through) get("stats").textContent += "　·　投稿日期 "+data.coverage.from+" 至 "+data.coverage.through;
+get("foot").textContent = "豆瓣评分为 10 分制。"+(dates.length ? "最近更新于 "+dates.at(-1)+"。" : "")+"视频快照是画面中显示的历史豆瓣评分，日期为视频发布日期。未取得详情页时提供豆瓣搜索。时间定位至片段起点。书目由转写、模型提取和部分画面核对整理，可能存在遗漏或识别偏差。";
+function card(book) {
+  const row = create("article","");
+  const title = create("div","");
+  const info = book.douban;
+  const label = "《"+(book.work_title||book.title)+"》";
+  const query = book.work_title ? book.work_title+" "+book.author : book.title;
+  const search = "https://search.douban.com/book/subject_search?search_text="+encodeURIComponent(query);
+  title.append(info?.url || info?.rating != null ? anchor(label,info.url || search,"title") : create("span",label,"title"));
+  if(book.author) title.append(create("span",book.author,"sub"));
+  if(book.alternate_titles) title.append(create("span","又名 "+book.alternate_titles.join("、"),"sub"));
+  const rating = create("div","");
+  if(info?.rating != null) {
+    const scoreUrl = info.source_url || info.url;
+    rating.append(scoreUrl ? anchor(info.rating.toFixed(1),scoreUrl,"score") : create("span",info.rating.toFixed(1),"score"));
+    if(info.rating_scope) rating.append(create("span",info.rating_scope+"评分","sub"));
+    if(info.votes != null) rating.append(create("span",info.votes.toLocaleString("zh-CN")+" 人评价","sub"));
+    if(info.source==="视频快照") rating.append(create("span","视频快照 · "+info.video_date,"sub"));
+    rating.title = info.source==="视频快照" ? "查看视频中展示的历史豆瓣评分" : "豆瓣读书 · "+info.subject_title+" · 更新于 "+info.checked_on;
+  } else {
+    rating.append(anchor(info?.url ? (info.status || "待查询") : "豆瓣搜索 ↗",info?.url || search,"sub"));
+  }
+  const personal = book.xiong_rating;
+  let scores = rating;
+  if(personal) {
+    row.className="paired";
+    scores=create("div","","scorepair");
+    const douban=create("div","");
+    douban.append(create("span","豆瓣评分","caption"),rating);
+    const bear=create("div","","bear");
+    const scoreLink=anchor(personal.score.toFixed(1),personal.source.url,"score");
+    scoreLink.title="查看熊熊评分 · "+personal.source.date+" "+personal.source.label;
+    scoreLink.setAttribute("aria-label",label+" 熊熊评分 "+personal.score.toFixed(1)+" 分，查看视频");
+    bear.append(create("span","熊熊评分","caption"),scoreLink);
+    if(personal.scope) bear.append(create("span",personal.scope,"sub"));
+    scores.append(douban,bear);
+  }
+  const note = create("div","");
+  const judgement = [book.uncertain ? "书名待核" : book.verdict,book.rating_in_verdict===false ? "" : book.rating].filter(Boolean).join(" · ");
+  note.append(create("span",judgement,"tag"),document.createTextNode(book.reason));
+  const detail = create("details","");
+  detail.append(create("summary","查看依据"),create("div",book.method+" · "+book.quote));
+  note.append(detail);
+  const sources = create("div","","sources");
+  for (const [caption,source] of [["收录",book.first],["评价",book.evidence]]) {
+    if(caption==="评价" && (board==="待判" || book.evidence.url===book.first.url)) continue;
+    sources.append(anchor(caption+" "+source.date+" "+source.label,source.url));
+  }
+  if(personal) sources.append(anchor("打分 "+personal.source.date+" "+personal.source.label,personal.source.url));
+  row.append(title,scores,note,sources);
+  return row;
+}
+function render() {
+  const query = normalize(get("query").value);
+  const filter = get("category").value;
+  const score = get("score").value;
+  const order = get("sort").value;
+  const chosen = books.filter(book => {
+    const rating = book.douban?.rating;
+    return book.board===board && (!filter || group(book)===filter) &&
+      normalize([book.title,book.author,book.reason,...(book.alternate_titles||[]),...(book.search_aliases||[])].join(" ")).includes(query) &&
+      (score==="all" || (score==="xiong" ? !!book.xiong_rating : score==="author" ? !book.author : score==="video" ? book.douban?.source==="视频快照" :
+        score==="none" ? rating==null : rating>=Number(score)));
+  });
+  const byBear = order==="xiong";
+  const sortValue = book => (byBear ? book.xiong_rating?.score : book.douban?.[order]) ?? -1;
+  if(order!=="date") chosen.sort((left,right)=>sortValue(right)-sortValue(left));
+  get("count").textContent = board+" · "+chosen.length+" 条"+(byBear ? "，按熊熊评分降序，未打分的书排在后面" : order==="date" ? "，按类型分组" : "，各类型内排序");
+  const result = get("results");
+  result.dataset.board = board;
+  result.replaceChildren();
+  const sections = new Map();
+  for(const book of chosen) {
+    const key = byBear && book.xiong_rating ? "熊熊评分" : group(book);
+    if(!sections.has(key)) sections.set(key,[]);
+    sections.get(key).push(book);
+  }
+  const sectionOrder = ([name,entries])=>byBear && name==="熊熊评分" ? Infinity : entries.length;
+  for(const [key,entries] of [...sections].sort((left,right)=>sectionOrder(right)-sectionOrder(left))) {
+    const heading = create("h2",key);
+    heading.append(create("small",entries.length+" 本"));
+    result.append(heading,...entries.map(card));
+  }
+  if(!chosen.length) result.append(create("p",score==="xiong" && !books.some(b=>b.board===board && b.xiong_rating)
+    ? "当前榜单暂无熊熊评分。可切换榜单或重置筛选。" : "当前榜单没有匹配结果。可切换榜单或重置筛选。"));
+}
+function switchBoard(next) {
+  board=next;
+  const menu=get("category");
+  menu.replaceChildren(new Option("全部类型",""));
+  const groups=new Set(books.filter(book=>book.board===board).map(group));
+  for(const name of groups) menu.add(new Option(name,name));
+  document.querySelectorAll("nav button").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.name===board)));
+  render();
+}
+for(const name of tabs) {
+  const button=create("button",name+" "+(data.counts[name]||0));
+  button.dataset.name=name;
+  button.onclick=()=>switchBoard(name);
+  document.querySelector("nav").append(button);
+}
+get("tools").addEventListener("submit",event=>event.preventDefault());
+get("tools").addEventListener("input",render);
+get("tools").addEventListener("reset",()=>requestAnimationFrame(()=>switchBoard(board)));
+switchBoard(board);
+</script>
+</body>
+</html>

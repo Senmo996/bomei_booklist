@@ -1,0 +1,625 @@
+{
+  "bvid": "BV1Ux421m7yK",
+  "title": "423第一波剁手快递来袭！开箱一时爽，一直开箱一直爽～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-04-14",
+  "pubdate": 1713030098,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 611,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "谋杀狄更斯",
+      "author": "丹·西蒙斯",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "惦念数月终于购入，尚不知道作品质量。",
+      "quote": "就这个书到底好不好，我也不知道",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 43.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 90.95
+      }
+    },
+    {
+      "title": "德鲁德疑案",
+      "author": "查尔斯·狄更斯",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍狄更斯未完成的推理小说。",
+      "quote": "狄更斯的德鲁德言案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 54.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 54.918
+      }
+    },
+    {
+      "title": "月亮宝石",
+      "author": "威尔基·柯林斯",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谈及早期长篇推理小说时提到。",
+      "quote": "这位置就被月亮宝石抢走啦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 63.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 63.302
+      }
+    },
+    {
+      "title": "水之肌",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入的社会派短篇集，收录五篇作品。",
+      "quote": "水之鸡说是一个社会社会派的短风作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 100.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 105.638
+      }
+    },
+    {
+      "title": "水之焰",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时介绍了婚姻与家庭纠葛的故事。",
+      "quote": "这个好像是家长里短的那种",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 101.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 144.454
+      }
+    },
+    {
+      "title": "死亡邮递",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍记者调查赃款去向的故事。",
+      "quote": "记者就对他展开了调查追踪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 103.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 188.998
+      }
+    },
+    {
+      "title": "左右对称",
+      "author": "誉田哲也",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听闻口碑较差，为补全系列购入。",
+      "quote": "但是为了补全系列的话，我还是把这边入啦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 211.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 225.126
+      }
+    },
+    {
+      "title": "灵魂之匣",
+      "author": "誉田哲也",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍姬川玲子系列时提及此前抽奖送书。",
+      "quote": "之前的灵魂之侠已经给大家抽走了一本了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 214.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 214.31
+      }
+    },
+    {
+      "title": "草莓之夜",
+      "author": "誉田哲也",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举姬川玲子系列作品时提及。",
+      "quote": "呃，还有草莓之叶",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 220.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 220.39
+      }
+    },
+    {
+      "title": "逆转苏格拉底",
+      "author": "伊坂幸太郎",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍为阅读轻松、有逆转的作品。",
+      "quote": "读起来很轻松，然后有逆转的一部作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 238.15
+      },
+      "evidence": {
+        "page": 1,
+        "start": 238.15
+      }
+    },
+    {
+      "title": "圣彼得的葬礼",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "口碑两极分化，想亲自买来阅读。",
+      "quote": "所以我自己也是想买来读一读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 249.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 258.918
+      }
+    },
+    {
+      "title": "模仿犯",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读完后认为非常优秀。",
+      "quote": "我也都是啃过，然后并且觉得非常优秀的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 269.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 269.318
+      }
+    },
+    {
+      "title": "所罗门的伪证",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读完后认为非常优秀。",
+      "quote": "我也都是啃过，然后并且觉得非常优秀的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 269.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 269.318
+      }
+    },
+    {
+      "title": "外科医生",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示读过且特别喜欢。",
+      "quote": "我看过外科医生是特别喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 306.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 306.342
+      }
+    },
+    {
+      "title": "我有一个秘密",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到该书口碑很好，未给出个人评价。",
+      "quote": "我有一个秘密，口碑也是非常好的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 306.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 306.342
+      }
+    },
+    {
+      "title": "替身",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "计划阅读，并引出多部同名作品。",
+      "quote": "尤其是他有一本替身",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 323.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 323.014
+      }
+    },
+    {
+      "title": "替身计划",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的相关书名作品。",
+      "quote": "然后再加上又看了替身计划",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 326.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 326.758
+      }
+    },
+    {
+      "title": "替身（绫辻行人）",
+      "author": "绫辻行人",
+      "category": "悬疑与惊悚",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍同名书时说自己此前读过这本，未在此处评价。",
+      "quote": "然后之前呢我看过临时新人的替身",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 326.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 326.758
+      }
+    },
+    {
+      "title": "替身（青山七惠）",
+      "author": "青山七惠",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到这本同名作品，对口碑有顾虑，尚未给出自己的读后评价。",
+      "quote": "但是我还是有点被青山欺会的替身被劝退了",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 331.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 344.23
+      }
+    },
+    {
+      "title": "直美与加奈子",
+      "author": "奥田英朗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "首次尝试作者作品，因库存不多建议尽早购买。",
+      "quote": "这两本书也是我第一次尝试奥田英朗的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 392.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 400.23
+      }
+    },
+    {
+      "title": "最恶",
+      "author": "奥田英朗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "首次尝试作者作品，因库存不多建议尽早购买。",
+      "quote": "这两本书也是我第一次尝试奥田英朗的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 392.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 400.23
+      }
+    },
+    {
+      "title": "龙卧亭事件",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍再版，早已收藏但因篇幅较长尚未读。",
+      "quote": "但是一直没有机会拜读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 411.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 420.262
+      }
+    },
+    {
+      "title": "隐秘的角落",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍岛田庄司作品时提及，书名存疑。",
+      "quote": "隐秘的角落和魏凡村谜团",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 411.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 411.75
+      }
+    },
+    {
+      "title": "魏凡村谜团",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍岛田庄司作品时提及，书名存疑。",
+      "quote": "隐秘的角落和魏凡村谜团",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 411.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 411.75
+      }
+    },
+    {
+      "title": "龙卧亭幻想",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "早已收藏，因上下册较厚尚未阅读。",
+      "quote": "龙卧亭幻想和龙卧亭事件我很早之前就受了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 420.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 420.262
+      }
+    },
+    {
+      "title": "俄罗斯军舰之谜",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较同系列图书的装帧时提及。",
+      "quote": "他的装帧跟之前的那个俄罗斯军舰",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 428.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 428.646
+      }
+    },
+    {
+      "title": "危险的斜面",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示松本清张的作品。",
+      "quote": "危险的斜面",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 468.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 468.166
+      }
+    },
+    {
+      "title": "幽灵",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点哈利警探系列中较难买到的书。",
+      "quote": "这个幽灵这本也不好收了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 479.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 479.334
+      }
+    },
+    {
+      "title": "复仇者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列为哈利警探系列中较难收集的作品。",
+      "quote": "幽灵复仇者还有一个是救赎者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 479.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 479.334
+      }
+    },
+    {
+      "title": "救赎者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍购买渠道及此前因品相问题退书的经历。",
+      "quote": "我怎么判断它难买",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 479.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 545.734
+      }
+    },
+    {
+      "title": "解答你的世界里正在发生的一切",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "现场尝试后认为答案全是废话，毫无用处。",
+      "quote": "就是纯粹是废话，没有任何的用处",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 490.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 533.67
+      }
+    },
+    {
+      "title": "这一夜，谁能安睡",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱最后展示用优惠券购买的作品。",
+      "quote": "我就买了这个公布美雪的这一夜，谁能安睡",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 582.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 582.918
+      }
+    }
+  ]
+}

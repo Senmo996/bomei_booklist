@@ -1,0 +1,492 @@
+{
+  "bvid": "BV1j93izGEvz",
+  "title": "叮咚！夏日炎炎，请查收这份降温推理书单吧～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-07-06",
+  "pubdate": 1751795352,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 439,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "肖申克的救赎",
+      "author": "斯蒂芬·金",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽然难啃但非常值得读，尤其喜欢《纳粹高徒》。",
+      "quote": "这是一本很难啃，但是啃下来非常值得的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 25.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 38.406
+      }
+    },
+    {
+      "title": "谋杀前夜",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "三篇作品极其优秀，情感冲击强烈，阅读体验超棒。",
+      "quote": "这本书也是非常推荐的，比较小众的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 25.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 115.686
+      }
+    },
+    {
+      "title": "上演人偶",
+      "author": "泽村伊智",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第三，巧用叙述性诡计制造恐怖转折，优于前作。",
+      "quote": "这一本书整体上是比第一部来了要好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 122.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 137.414
+      }
+    },
+    {
+      "title": "来了",
+      "author": "泽村伊智",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "轻松好读，恐怖程度低于续作。",
+      "quote": "轻松好读，呃，而且不是那么那么的吓人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 137.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 246.342
+      }
+    },
+    {
+      "title": "复写",
+      "author": "法条遥",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月惊喜之作，虽然漏洞较多，但好看且有灵气。",
+      "quote": "很好看，又超有灵气",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 146.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 146.022
+      }
+    },
+    {
+      "title": "二重身",
+      "author": "法条遥",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "谈及法条遥时明确表示特别喜欢这部作品。",
+      "quote": "他的二重生我也特别喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 146.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 146.022
+      }
+    },
+    {
+      "title": "夜之屋",
+      "author": "尤·奈斯博",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望的作品，阅读过程十分痛苦。",
+      "quote": "无法描述我看这本书时候的痛苦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 163.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 164.742
+      }
+    },
+    {
+      "title": "圈套",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "7分",
+      "reason": "姐妹设局有趣，但悬念消失太早，法庭辩论不出彩。",
+      "quote": "七分成也萧何败也萧何吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 180.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 180.646
+      }
+    },
+    {
+      "title": "改写",
+      "author": "法条遥",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "篇幅短却非常烧脑，需要先读前作《复写》。",
+      "quote": "但180页把我CPU烧干了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 205.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 205.734
+      }
+    },
+    {
+      "title": "算尽则死",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "斗智类作品，开篇泄底，线索欠公平，故事尚流畅。",
+      "quote": "线索不算太公平，故事还算流畅",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 218.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 218.214
+      }
+    },
+    {
+      "title": "架空犯",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "误导不够高明，最终解答平淡无味。",
+      "quote": "它平淡如水，食之无味",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 226.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 234.982
+      }
+    },
+    {
+      "title": "白鸟与蝙蝠",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《架空犯》的相似作品提及。",
+      "quote": "白鸟与蝙蝠的感觉非常像",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 234.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 234.982
+      }
+    },
+    {
+      "title": "蚕思",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "六线交错，故事整体流畅，结局略显仓促。",
+      "quote": "结局有一点点过于仓促，故事整体来说是流畅的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 257.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 257.51
+      }
+    },
+    {
+      "title": "不上锁的人",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "港式冷淡风格新鲜，文笔很好，推理元素偏少。",
+      "quote": "他的文笔是很好的，但是嗯推理元素稍少",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 275.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 275.238
+      }
+    },
+    {
+      "title": "长安108案：匹夫杀",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "反转多，法庭推理偏弱，细节与伏笔仍需打磨。",
+      "quote": "反转非常多，但是细节和伏笔还需要再雕琢一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 287.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 300.646
+      }
+    },
+    {
+      "title": "和迎来第9个18岁的你",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "更像青春或日常推理小说，带有爱情与梦想主题。",
+      "quote": "更像是一个青春小说或者是日常推理小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 308.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 308.294
+      }
+    },
+    {
+      "title": "她所存在的世界线",
+      "author": "中田永一",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "中田永一笔名下的穿越动漫世界题材作品。",
+      "quote": "主人公穿越到了动漫世界，成为了反派",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 325.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 338.662
+      }
+    },
+    {
+      "title": "存在的一切",
+      "author": "盐田武士",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "结局感人且收束不错，但前半冗长重复，体验很差。",
+      "quote": "把这个阅读体验拉到了非常非常低的分数",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 350.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 363.366
+      }
+    },
+    {
+      "title": "嫉妒的男人",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "表现好于《夜之屋》，整体中规中矩。",
+      "quote": "但也就是不攻不过的一个短片",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 380.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 380.294
+      }
+    },
+    {
+      "title": "如空气般存在的我",
+      "author": "中田永一",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍为具有超自然能力题材的温情治愈短篇集。",
+      "quote": "几则拥有通灵能力的短片治愈温情戏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 391.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 391.718
+      }
+    },
+    {
+      "title": "可燃物",
+      "author": "米泽穗信",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "期待很高，读后认为乏善可陈，配不上三连冠。",
+      "quote": "乏善可陈。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 403.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 429.222
+      }
+    },
+    {
+      "title": "空之杯",
+      "author": "今村昌弘",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举《可燃物》在年度评选中击败的作品。",
+      "quote": "它打败了金济家盐的空之杯",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 403.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 403.078
+      }
+    },
+    {
+      "title": "地雷格力高",
+      "author": "青崎有吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举《可燃物》在年度评选中击败的作品。",
+      "quote": "打败了金济有无的地雷格离高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 403.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 403.078
+      }
+    },
+    {
+      "title": "你杀了谁",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举《可燃物》在年度评选中击败的作品。",
+      "quote": "打败了东野圭吾的你莎杀了谁",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 403.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 403.078
+      }
+    },
+    {
+      "title": "象之首",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举《可燃物》在年度评选中击败的作品。",
+      "quote": "打败了白茧之志的象之手",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 403.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 403.078
+      }
+    }
+  ]
+}

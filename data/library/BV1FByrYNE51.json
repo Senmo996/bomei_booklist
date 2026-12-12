@@ -1,0 +1,360 @@
+{
+  "bvid": "BV1FByrYNE51",
+  "title": "一睹为快！双十一买什么？超多推理新书！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-10-25",
+  "pubdate": 1729790919,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 382,
+      "source": "SenseVoice"
+    }
+  ],
+  "intro_kind": "开箱",
+  "items": [
+    {
+      "title": "人油蜡烛",
+      "author": "小酒井不木",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍猎奇悬疑短篇集，强调生理性恐怖。",
+      "quote": "有很强的生理性恐怖",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 11.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 29.862
+      }
+    },
+    {
+      "title": "幽灵鹏子",
+      "author": "冈本绮堂",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍收录七篇日式惊悚作品的短篇集。",
+      "quote": "里面包括了7篇日式惊悚杰作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 11.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 57.798
+      }
+    },
+    {
+      "title": "少女地狱",
+      "author": "梦野久作",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍变格派病态美学作品，称赞封面设计。",
+      "quote": "这三本书它的封面都非常非常的好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 11.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 44.486
+      }
+    },
+    {
+      "title": "零目击者现场",
+      "author": "中山七里",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "期待作者在社会派故事中带来的反转。",
+      "quote": "我还是很期待的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 75.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 112.294
+      }
+    },
+    {
+      "title": "南大命案追凶",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因真实案件背景和低分引发好奇，准备优先阅读。",
+      "quote": "我会优先看这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 115.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 142.758
+      }
+    },
+    {
+      "title": "白雪公主的三个谜案",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读三篇，最喜欢日常推理篇，认为第三篇稍逊。",
+      "quote": "这三篇里面最好的，我觉得是这个一把雨伞的梦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 142.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 156.838
+      }
+    },
+    {
+      "title": "石钟馆事件",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "六篇都非常满意，尤其喜欢最后的反转，趣味十足。",
+      "quote": "这个短片我说短片集我强烈推荐啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 204.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 219.494
+      }
+    },
+    {
+      "title": "二度遭到杀害的她",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "称赞装帧，介绍死者能够短暂复活的推理设定。",
+      "quote": "也是一个设定系的推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 232.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 232.582
+      }
+    },
+    {
+      "title": "第十三位陪审员",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍律师系列第四本法庭推理小说。",
+      "quote": "法庭推理的第四本第1三位陪审员",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 273.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 273.638
+      }
+    },
+    {
+      "title": "不能赢的辩护",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾律师系列第一本。",
+      "quote": "第一本不能赢的辩护",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 273.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 273.638
+      }
+    },
+    {
+      "title": "骗局",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾律师系列第二本。",
+      "quote": "第二本骗局",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 273.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 273.638
+      }
+    },
+    {
+      "title": "骗子律师",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾律师系列第三本。",
+      "quote": "第三本骗子律师",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 273.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 273.638
+      }
+    },
+    {
+      "title": "独眼少女",
+      "author": "麻耶雄嵩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入作为粉丝抽奖赠书。",
+      "quote": "买来给大家来做抽奖的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 314.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 320.134
+      }
+    },
+    {
+      "title": "昭和64年绑架案",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示淘到的绝版书，之前拥有的两本均已送人。",
+      "quote": "这本书之前我有两本，然后都送送出去了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 342.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 342.182
+      }
+    },
+    {
+      "title": "妄想代理",
+      "author": "西泽保彦",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示淘到的绝版书，提及实体书店仍有存货。",
+      "quote": "希德宝研的妄想代理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 342.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 342.182
+      }
+    },
+    {
+      "title": "奇想，天动",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示在实体书店淘到的绝版书。",
+      "quote": "稻田庄斯的吉祥天动",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 355.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 355.398
+      }
+    },
+    {
+      "title": "酩酊论处",
+      "author": "西泽保彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示淘到的绝版推理小说。",
+      "quote": "西泽宝研的迷听论处",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 361.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 361.702
+      }
+    },
+    {
+      "title": "遗忘·刑警",
+      "author": "陈浩基",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱末尾展示淘到的绝版书。",
+      "quote": "陈浩基的遗忘刑警",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 361.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 361.702
+      }
+    }
+  ]
+}

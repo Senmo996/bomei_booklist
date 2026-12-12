@@ -1,0 +1,527 @@
+{
+  "bvid": "BV1Px4y1W7wm",
+  "title": "推理｜遇到了请闭眼入。不看这篇至少多花四位数",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-05-17",
+  "pubdate": 1715947593,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 368,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "杀人游戏",
+      "author": "雷钧",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "UP主读过最好的国推短篇合集，整体水准很高。",
+      "quote": "我读过最好看的国推短片合集",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 101.062
+      }
+    },
+    {
+      "title": "那种可能性早已料及",
+      "author": "井上真伪",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "纯逻辑流推理，多重解答和逻辑推演精彩。",
+      "quote": "都很好看，都值得看是纯逻辑流的一个解答",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 62.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 69.126
+      }
+    },
+    {
+      "title": "圣女的毒杯",
+      "author": "井上真伪",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "多重解答精彩，推荐新本格推理爱好者阅读。",
+      "quote": "逻辑推演很好看，新本哥无脑冲",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 62.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 74.47
+      }
+    },
+    {
+      "title": "恋与禁忌的述语论理",
+      "author": "井上真伪",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "逻辑推演出色，与另外两本作品一并推荐。",
+      "quote": "都很好看，都值得看是纯逻辑流的一个解答",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 62.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 69.126
+      }
+    },
+    {
+      "title": "幽灵",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "哈利警探系列中难买的三本之一，建议优先入手。",
+      "quote": "你这三本要优先入一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 125.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 167.27
+      }
+    },
+    {
+      "title": "复仇者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "哈利警探系列中难买的三本之一，建议优先入手。",
+      "quote": "你这三本要优先入一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 128.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 167.27
+      }
+    },
+    {
+      "title": "救赎者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "库存十分有限，建议喜欢该系列的读者优先入手。",
+      "quote": "你这三本要优先入一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 130.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 167.27
+      }
+    },
+    {
+      "title": "直美与加奈子",
+      "author": "奥田英朗",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为库存不多、可能不会加印的作品提及。",
+      "quote": "其实它的库存也不多了，而且应该不会加印",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 170.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 176.39
+      }
+    },
+    {
+      "title": "折",
+      "author": "奥田英朗",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《直美与加奈子》一同提及，书名转写不完整。",
+      "quote": "折。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 174.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 174.662
+      }
+    },
+    {
+      "title": "载鸽",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "分享从二手平台购得的经历，未评价内容。",
+      "quote": "这我是某抓鱼上抓来的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 186.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 186.694
+      }
+    },
+    {
+      "title": "必须找到阿历克斯",
+      "author": "皮耶尔·勒迈特",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为所属系列挺不错，提及库存和再版可能。",
+      "quote": "而且这个系列还是挺不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 198.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 209.734
+      }
+    },
+    {
+      "title": "今夜宜有彩虹",
+      "author": "陆烨华",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为目前较难通过正规渠道购买的作品提及。",
+      "quote": "这个某父子才能找到了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 218.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 218.278
+      }
+    },
+    {
+      "title": "柔嫩的脸颊",
+      "author": "桐野夏生",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为非常好看，推荐尽早入手。",
+      "quote": "这两本非常非常好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 228.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 262.63
+      }
+    },
+    {
+      "title": "又怎样？",
+      "author": "桐野夏生",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与《柔嫩的脸颊》一并给予很高评价。",
+      "quote": "这两本非常非常好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 228.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 262.63
+      }
+    },
+    {
+      "title": "越界",
+      "author": "桐野夏生",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确认为很值得一看，推荐入手。",
+      "quote": "乐界乐界也是很值得一看的三本书还是很推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 232.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 265.894
+      }
+    },
+    {
+      "title": "异常",
+      "author": "桐野夏生",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢这部作品，因已绝版而较少推荐。",
+      "quote": "因为他写的异常写的太好了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 241.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 241.094
+      }
+    },
+    {
+      "title": "杀心",
+      "author": "桐野夏生",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《异常》一同作为已经难以买到的作品提及。",
+      "quote": "买不到异常，买不到杀新的情况下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 254.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 254.502
+      }
+    },
+    {
+      "title": "献给妻子的犯罪",
+      "author": "土屋隆夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "喜欢作者朴实踏实的推理风格，建议尽快收藏。",
+      "quote": "就请尽快的收图龙夫的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 272.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 305.574
+      }
+    },
+    {
+      "title": "华丽的丧服",
+      "author": "土屋隆夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为作者值得趁低价收藏的本格作品推荐。",
+      "quote": "就请尽快的收图龙夫的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 272.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 305.574
+      }
+    },
+    {
+      "title": "圣恶女",
+      "author": "土屋隆夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "喜欢作者的朴素本格风格，建议尽早收藏。",
+      "quote": "就请尽快的收图龙夫的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 272.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 305.574
+      }
+    },
+    {
+      "title": "傀儡死之夜",
+      "author": "土屋隆夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "随作者其他作品一并推荐，建议趁低价入手。",
+      "quote": "这个系列能买到什么就买什么吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 279.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 279.238
+      }
+    },
+    {
+      "title": "米勒的囚犯",
+      "author": "土屋隆夫",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列入作者作品收藏建议，具体书名存疑。",
+      "quote": "这个系列能买到什么就买什么吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 279.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 279.238
+      }
+    },
+    {
+      "title": "物狂",
+      "author": "土屋隆夫",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "补充提及作者其他作品，建议有机会就收藏。",
+      "quote": "可能还有物狂啊、天狗面具等等",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 279.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 279.238
+      }
+    },
+    {
+      "title": "天狗面具",
+      "author": "土屋隆夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "喜欢作者朴素的本格推理风格，建议尽快收藏。",
+      "quote": "就请尽快的收图龙夫的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 279.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 305.574
+      }
+    },
+    {
+      "title": "竞技场",
+      "author": "深水黎一郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为非常有趣且值得购买，目前价格已经很高。",
+      "quote": "这本书是非常值得买的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 316.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 324.294
+      }
+    },
+    {
+      "title": "怪奇小店",
+      "author": "有栖川有栖",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "结尾补充提及，猜测可能不会再印。",
+      "quote": "怪奇小店和黑暗旅馆这两本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 334.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 334.726
+      }
+    },
+    {
+      "title": "黑暗旅馆",
+      "author": "有栖川有栖",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "结尾补充提及，猜测可能不会再印。",
+      "quote": "怪奇小店和黑暗旅馆这两本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 334.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 334.726
+      }
+    }
+  ]
+}

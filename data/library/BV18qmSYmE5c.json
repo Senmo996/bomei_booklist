@@ -1,0 +1,52 @@
+{
+  "bvid": "BV18qmSYmE5c",
+  "title": "头皮发麻！看到凌晨三点停不下来！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-11-15",
+  "pubdate": 1731604505,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 364,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "出版禁止",
+      "author": "长江俊和",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "豆瓣八分水平",
+      "reason": "伪纪录形式节奏紧凑，反转不断，虽能猜到诡计但阅读体验极佳。",
+      "quote": "非常推荐大家购买的",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 355.078
+      }
+    },
+    {
+      "title": "镜中的星期天",
+      "author": "殊能将之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为叙诡作品类比，因同类作品读得多而觉得有些平淡。",
+      "quote": "因为我看了很多续鬼之后，我会觉得有一些平淡。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 322.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 322.054
+      }
+    }
+  ]
+}

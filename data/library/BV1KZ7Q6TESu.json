@@ -1,0 +1,169 @@
+{
+  "bvid": "BV1KZ7Q6TESu",
+  "title": "太美太豪华了！三津田信三书盒～光拆就拆了15min",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-06-03",
+  "pubdate": 1780496035,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 207,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "生灵·重叠之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示书盒上的封面拼接图案，未评价内容。",
+      "quote": "然后这个是生灵的一个图",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 48.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 48.102
+      }
+    },
+    {
+      "title": "厌魅·附体之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "非常喜欢封面插图，未评价小说内容。",
+      "quote": "这个是燕妹的，我超喜欢的一幅图",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 74.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 74.982
+      }
+    },
+    {
+      "title": "首无·作祟之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示书盒上封面图案的巧妙拼接。",
+      "quote": "这个地方还拼接了一点点手吴，很巧妙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 87.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 87.558
+      }
+    },
+    {
+      "title": "凶鸟·忌讳之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢封面插图，未评价小说内容。",
+      "quote": "这个熊鸟的图我也好喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 87.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 87.558
+      }
+    },
+    {
+      "title": "忌名·献祭之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "讨论书盒剩余空间能否再容纳这本书。",
+      "quote": "但是好像如果再来一本记名又放不下的样子",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 135.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 135.654
+      }
+    },
+    {
+      "title": "密室·牢笼之物",
+      "author": "三津田信三",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "明确表示尚未阅读。",
+      "quote": "因为像密室我还没读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 135.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 135.654
+      }
+    },
+    {
+      "title": "水魑·沉没之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "明确表示尚未阅读。",
+      "quote": "水吃和玻璃我还没读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 148.838
+      }
+    },
+    {
+      "title": "玻璃·迷惑之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "明确表示尚未阅读。",
+      "quote": "水吃和玻璃我还没读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 148.838
+      }
+    }
+  ]
+}

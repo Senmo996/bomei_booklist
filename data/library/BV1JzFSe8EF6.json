@@ -1,0 +1,679 @@
+{
+  "bvid": "BV1JzFSe8EF6",
+  "title": "新书开箱vlog｜开箱开到手抽筋！！！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-01-31",
+  "pubdate": 1738294893,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 759,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "无间人形",
+      "author": "大泽在昌",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新宿鲛系列第四部，购入补齐收藏。",
+      "quote": "前三部我已经有了",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 79.43
+      }
+    },
+    {
+      "title": "怪谈研究室",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢封面，期待兼具恐怖氛围与合理解释。",
+      "quote": "但是一定是有非常合理的解释的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 21.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 49.478
+      }
+    },
+    {
+      "title": "海妖的诅咒",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《怪谈研究室》的封面。",
+      "quote": "它跟那个海妖的诅咒有一点点像",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 21.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 21.926
+      }
+    },
+    {
+      "title": "寻骨迷踪",
+      "author": "宇佐美真琴",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "请朋友在北京书展代购的亲签本。",
+      "quote": "是在北京书展现场售卖的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 61.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 68.742
+      }
+    },
+    {
+      "title": "夏日幽灵",
+      "author": "乙一",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱精装版，特别喜欢封面。",
+      "quote": "我特别喜欢这个封面",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 92.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 97.83
+      }
+    },
+    {
+      "title": "婚前一年",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "叙述性诡计兼具故事性，建议与同类作品间隔阅读。",
+      "quote": "他还是比较兼具故事性的，还是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 114.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 155.11
+      }
+    },
+    {
+      "title": "不会沉没的真相",
+      "author": "伊丽莎白·C.邦斯",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "梅朵系列开箱，认为适合初高中读者。",
+      "quote": "初中或者是高中的这样的孩子来阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 172.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 206.822
+      }
+    },
+    {
+      "title": "消失的北极光",
+      "author": "伊丽莎白·C.邦斯",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "梅朵系列开箱，认为适合初高中读者。",
+      "quote": "初中或者是高中的这样的孩子来阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 172.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 206.822
+      }
+    },
+    {
+      "title": "百合花的秘密",
+      "author": "伊丽莎白·C.邦斯",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "梅朵系列开箱，认为适合初高中读者。",
+      "quote": "初中或者是高中的这样的孩子来阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 172.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 206.822
+      }
+    },
+    {
+      "title": "漫长的阴影",
+      "author": "伊丽莎白·C.邦斯",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "梅朵系列开箱，认为适合初高中读者。",
+      "quote": "初中或者是高中的这样的孩子来阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 172.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 206.822
+      }
+    },
+    {
+      "title": "马一鸣从警记1",
+      "author": "常书欣",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "建议喜欢《余罪》等刑侦犯罪作品的读者尝试。",
+      "quote": "这一类的小伙伴可以试试",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 224.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 241.062
+      }
+    },
+    {
+      "title": "余罪",
+      "author": "常书欣",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍同作者新书时作为同类作品举例。",
+      "quote": "这个是写于罪的那个作家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 226.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 226.022
+      }
+    },
+    {
+      "title": "马一鸣从警记2",
+      "author": "常书欣",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "建议喜欢《余罪》等刑侦犯罪作品的读者尝试。",
+      "quote": "这一类的小伙伴可以试试",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 229.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 241.062
+      }
+    },
+    {
+      "title": "咒语",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱签名版，展示并辨认特签。",
+      "quote": "还是一个挺漂亮的一个特签",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 244.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 258.758
+      }
+    },
+    {
+      "title": "炎蛹",
+      "author": "大泽在昌",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新宿鲛系列第五部，认为收购价格划算。",
+      "quote": "这本书呢就是新素娇的第五本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 274.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 274.822
+      }
+    },
+    {
+      "title": "饥饿海峡",
+      "author": "水上勉",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "想读一年以上，难以购得，品相欠佳仍然收入。",
+      "quote": "我这本书加入我的想读书单，应该有一年以上了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 287.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 308.934
+      }
+    },
+    {
+      "title": "第八日的蝉",
+      "author": "角田光代",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对特殊母女羁绊的感人故事感兴趣，尚不知结局。",
+      "quote": "不知道最后的结局会是怎么样的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 340.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 369.702
+      }
+    },
+    {
+      "title": "对岸的她",
+      "author": "角田光代",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前读过，因而对角田光代产生兴趣。",
+      "quote": "我之前读过他的一本叫对岸的他",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 340.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 340.294
+      }
+    },
+    {
+      "title": "如密室牢笼之物",
+      "author": "三津田信三",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "终于收到心仪的吉林版小开本，喜欢装帧。",
+      "quote": "非常努力的在收这个小开本，我终于收到了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 416.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 422.438
+      }
+    },
+    {
+      "title": "如水魑沉没之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已购入小开本，期待收齐吉林版六本。",
+      "quote": "水吃也是我收了一个小开本的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 432.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 432.518
+      }
+    },
+    {
+      "title": "祈愿女神",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推理成分很少，开篇平淡，结尾非常感人。",
+      "quote": "非常非常感人的一本书，我已经读过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 448.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 448.358
+      }
+    },
+    {
+      "title": "祈念守护人",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《祈愿女神》的前作，比较两书叙事套路。",
+      "quote": "这本书是祈念守护人的续作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 448.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 448.358
+      }
+    },
+    {
+      "title": "你杀了他",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是东野圭吾水准之上的作品，非常喜欢。",
+      "quote": "我非常喜欢这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 471.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 471.814
+      }
+    },
+    {
+      "title": "梦幻花",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱西西弗限定版，尚未读过，计划尽快阅读。",
+      "quote": "所以我可能会赶紧读一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 507.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 513.702
+      }
+    },
+    {
+      "title": "哈利·波特魔杖收藏手册",
+      "author": "莫妮克·皮特森",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为哈利·波特爱好者，期待阅读收藏手册。",
+      "quote": "这两个我都很期待",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 555.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 566.278
+      }
+    },
+    {
+      "title": "魔杖之外",
+      "author": "汤姆·费尔顿",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "期待阅读马尔福扮演者的自传。",
+      "quote": "这两个我都很期待",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 555.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 566.278
+      }
+    },
+    {
+      "title": "野兽必死",
+      "author": "尼古拉斯·布莱克",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "有古典本格大师风采，虽惊喜有限，仍比较推荐。",
+      "quote": "比较好看的，比较推的就这个禽兽该死",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 620.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 620.806
+      }
+    },
+    {
+      "title": "死亡之壳",
+      "author": "尼古拉斯·布莱克",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾布莱克系列时列为比较好看、推荐的作品。",
+      "quote": "比较推的就这个禽兽该死，还有一个死亡之",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 634.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 620.806
+      }
+    },
+    {
+      "title": "罪证疑云",
+      "author": "尼古拉斯·布莱克",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "按顺序展示布莱克系列藏书时提及。",
+      "quote": "按照顺序的话，它是罪证疑云",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 634.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 634.598
+      }
+    },
+    {
+      "title": "酿造厄运",
+      "author": "尼古拉斯·布莱克",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "按顺序展示布莱克系列藏书时提及。",
+      "quote": "死亡之壳酿造厄运禽兽该死",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 634.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 634.598
+      }
+    },
+    {
+      "title": "不可能犯罪诊断书1",
+      "author": "爱德华·霍克",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "第一册应该放在家里，整套尚未开始阅读。",
+      "quote": "其实这个不可能犯罪诊断书我还一篇都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 668.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 687.366
+      }
+    },
+    {
+      "title": "不可能犯罪诊断书2",
+      "author": "爱德华·霍克",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示第二至第五册，尚未阅读。",
+      "quote": "其实这个不可能犯罪诊断书我还一篇都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 668.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 687.366
+      }
+    },
+    {
+      "title": "不可能犯罪诊断书3",
+      "author": "爱德华·霍克",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示第二至第五册，尚未阅读。",
+      "quote": "其实这个不可能犯罪诊断书我还一篇都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 668.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 687.366
+      }
+    },
+    {
+      "title": "不可能犯罪诊断书4",
+      "author": "爱德华·霍克",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示第二至第五册，尚未阅读。",
+      "quote": "其实这个不可能犯罪诊断书我还一篇都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 668.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 687.366
+      }
+    },
+    {
+      "title": "不可能犯罪诊断书5",
+      "author": "爱德华·霍克",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示第二至第五册，尚未阅读。",
+      "quote": "其实这个不可能犯罪诊断书我还一篇都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 668.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 687.366
+      }
+    }
+  ]
+}

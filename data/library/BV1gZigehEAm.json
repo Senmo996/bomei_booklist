@@ -1,0 +1,416 @@
+{
+  "bvid": "BV1gZigehEAm",
+  "title": "惊喜作的激战｜推理小说7月复盘，本月17本！你想看的推理新书测评这里都有～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-08-02",
+  "pubdate": 1722605095,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 465,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "致命骗局",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "节奏和故事出色，法庭交锋精彩，年度欧美最佳候选。",
+      "quote": "我今年的欧美第一名大概率就是这本了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 16.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 16.582
+      }
+    },
+    {
+      "title": "怪画谜案",
+      "author": "雨穴",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8到8.5分",
+      "reason": "故事串联巧妙，动机惊人且合理，伏笔和反转出色。",
+      "quote": "这本书非常推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 51.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.654
+      }
+    },
+    {
+      "title": "怪屋谜案",
+      "author": "雨穴",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "6分",
+      "reason": "作为对比，认为明显逊于《怪画谜案》。",
+      "quote": "如果说怪屋谜案只值6分的话",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 51.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.75
+      }
+    },
+    {
+      "title": "七只黑猫之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "短篇整体水准稳定，阅读难度适中，适合新手。",
+      "quote": "所以这本书也是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 85.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 102.47
+      }
+    },
+    {
+      "title": "揉眼睛的女人",
+      "author": "小林泰三",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "当月最惊喜作品，尤其盛赞其中的《刻印》。",
+      "quote": "但最后还是小林胜出了，小林她真的太绝了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 121.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 121.382
+      }
+    },
+    {
+      "title": "鼻",
+      "author": "曾根圭介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "小众佳作，设定另类，带有日式恐怖感，适合夏天读。",
+      "quote": "还是比较推荐夏天读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 121.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 315.718
+      }
+    },
+    {
+      "title": "海妖的诅咒",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽然烂梗不少，但心理诡计惊艳，值得为此一读。",
+      "quote": "为了这个轨迹也绝对值得一看的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 121.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 264.806
+      }
+    },
+    {
+      "title": "广播",
+      "author": "凑佳苗",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "当月最失望作品，整体平淡，低于作者平均水准。",
+      "quote": "但是整体上没有任何出彩的地方",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 161.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 174.822
+      }
+    },
+    {
+      "title": "桥头楼上",
+      "author": "priest",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "认可结构新颖，但个人对故事无感，阅读体验失望。",
+      "quote": "但是整体的这个故事我不是很能get到",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 195.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 195.942
+      }
+    },
+    {
+      "title": "晨曦将至",
+      "author": "辻村深月",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为推理成分很少，故事比较细碎。",
+      "quote": "嗯，故事也比较细碎吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 220.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 220.678
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记4",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为与前三部差距较大，主要依靠知情者讲述，缺少推理。",
+      "quote": "不是说第四部不好，而是说跟前三部的差距太大了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 231.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 231.59
+      }
+    },
+    {
+      "title": "恶意的构图",
+      "author": "深木章子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "3.5或4星",
+      "reason": "虽有线索后置等问题，但最终反转惊人，个人很喜欢。",
+      "quote": "但我还是个人很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 322.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 335.942
+      }
+    },
+    {
+      "title": "鬼畜之家",
+      "author": "深木章子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "建议在《恶意的构图》之前阅读的系列前作。",
+      "quote": "建议大家还是先读鬼畜之家和一根月一族",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 335.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 335.942
+      }
+    },
+    {
+      "title": "衣更月一族",
+      "author": "深木章子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "建议在《恶意的构图》之前阅读的系列前作。",
+      "quote": "建议大家还是先读鬼畜之家和一根月一族",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 335.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 335.942
+      }
+    },
+    {
+      "title": "苍海馆事件",
+      "author": "阿津川辰海",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "封面好看，人设略有进步，但诡计老套且不及前作。",
+      "quote": "老鬼迹是不如红连馆的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 363.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 363.462
+      }
+    },
+    {
+      "title": "红莲馆事件",
+      "author": "阿津川辰海",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为诡计优于续作，建议按系列顺序阅读。",
+      "quote": "建议先读红连馆，再读这个沧海馆",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 363.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 363.462
+      }
+    },
+    {
+      "title": "如生灵双身之物",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "表现好于预期，民俗恐怖与本格诡计结合得不错。",
+      "quote": "民俗恐怖氛围和本格轨迹结合的还是不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 387.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 387.622
+      }
+    },
+    {
+      "title": "罪之辙",
+      "author": "奥田英朗",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "未能感受到作品试图呈现的时代变迁与社会冲突。",
+      "quote": "嗯，我还是不是很推荐你看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 405.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 418.47
+      }
+    },
+    {
+      "title": "校园实录",
+      "author": "凑佳苗",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "广播系列续作，整体依旧平淡，有贯穿全书的悬念。",
+      "quote": "这本书依旧很平",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 430.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 430.758
+      }
+    },
+    {
+      "title": "唐案无名·鬼门寮",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "复盘最后一本，仅称赞封面设计好看。",
+      "quote": "颜值还是比较好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 448.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 448.806
+      }
+    },
+    {
+      "title": "水天",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对比《唐案无名·鬼门寮》的配套封面时提及。",
+      "quote": "跟水天的封面是一套的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 448.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 448.806
+      }
+    }
+  ]
+}

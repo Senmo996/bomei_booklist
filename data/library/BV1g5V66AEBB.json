@@ -1,0 +1,169 @@
+{
+  "bvid": "BV1g5V66AEBB",
+  "title": "我的旅行读书搭子—旅行读书好物分享！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-06-02",
+  "pubdate": 1780413161,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 389,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "侦破我的命案",
+      "author": "克里斯汀·佩林",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "故事节奏缓慢又无聊，阅读过程十分煎熬。",
+      "quote": "这个故事让我觉得又慢又无聊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 26.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 361.35
+      }
+    },
+    {
+      "title": "罗斯安娜",
+      "author": "马伊·舍瓦尔、佩尔·瓦勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "马丁·贝克系列首作，口袋本便携，阅读很快。",
+      "quote": "然后这个作品就是读的非常的快",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 26.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.206
+      }
+    },
+    {
+      "title": "梦托邦",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "想象力丰富，虽然复杂设定驾驭不足，但喜欢故事。",
+      "quote": "总体来说我觉得还是挺好的，还是值得鼓励的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 26.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.014
+      }
+    },
+    {
+      "title": "翠鸟谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "4.5星",
+      "reason": "阅读流畅，故事吸引力强，建议先读《喜鹊谋杀案》。",
+      "quote": "我可以达到个四点五星，非常推荐大家去看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 26.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 191.654
+      }
+    },
+    {
+      "title": "修改",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推理和情节逻辑有硬伤，但故事极具吸引力。",
+      "quote": "但是他那故事太吸引我了，我就非常非常喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 26.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 281.286
+      }
+    },
+    {
+      "title": "混凝土里的金发女郎",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "水准很高，与《翠鸟谋杀案》并列旅途中最佳。",
+      "quote": "综合水平最高的两本就是翠鸟和混凝土里的金发女郎",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 57.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 333.158
+      }
+    },
+    {
+      "title": "喜鹊谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确建议在阅读《翠鸟谋杀案》之前先读本书。",
+      "quote": "但是前提就是要先看喜剧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 191.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 191.654
+      }
+    },
+    {
+      "title": "三棱",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《修改》时提及的同作者前作。",
+      "quote": "就是三棱的这个作者的第二部作品叫修改",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 245.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 245.542
+      }
+    }
+  ]
+}

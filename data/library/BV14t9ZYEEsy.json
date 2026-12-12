@@ -1,0 +1,302 @@
+{
+  "bvid": "BV14t9ZYEEsy",
+  "title": "神仙打架｜2月推理月度复盘，豆瓣2.2w人9.1分的神作！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-03-05",
+  "pubdate": 1741180668,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 577,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "帷幕",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一，结局震撼，熟悉波洛的读者更有情感共鸣。",
+      "quote": "遍体生寒的真实体验",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 15.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 19.654
+      }
+    },
+    {
+      "title": "百年法",
+      "author": "山田宗树",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第二，永生与死亡的思考深刻，令人熬夜读完。",
+      "quote": "我是熬夜一口气看完的绝对的神左",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 87.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 125.414
+      }
+    },
+    {
+      "title": "霍桑探案：恐怖的活剧",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "谜团趣味十足，部分诡计在当时颇有创造力。",
+      "quote": "陈小清先生写的谜团太太太有趣了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 160.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 160.326
+      }
+    },
+    {
+      "title": "只有你知道",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最惊喜，五种题材组成另类连作，阅读趣味强。",
+      "quote": "看到最后的时候真的有被惊喜到",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 197.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 214.15
+      }
+    },
+    {
+      "title": "下一个家",
+      "author": "芦木理宇",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "与参考的真实案件过于相似，冲击力较弱，结尾诡计加分。",
+      "quote": "所以我不是很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 229.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 254.246
+      }
+    },
+    {
+      "title": "被抹去的一家：北九州连续监禁杀人案",
+      "author": "丰田正义",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《下一个家》的参考纪实作品提及，真实案件冲击力更强。",
+      "quote": "它就是参考了被抹杀的一家北九州连环监禁杀人案的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 229.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 229.606
+      }
+    },
+    {
+      "title": "寻骨迷踪",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "前期案情平淡，人物塑造成功，温馨治愈感有所弥补。",
+      "quote": "人物塑造是比较成功的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 272.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 272.614
+      }
+    },
+    {
+      "title": "之书",
+      "author": "陆烨华",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "阅读形式新颖，悬念不错，但最终解答经不起推敲。",
+      "quote": "雷到我了，就是不能细想的那种不太能接受",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 289.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.814
+      }
+    },
+    {
+      "title": "主播星计",
+      "author": "陆烨华",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的同作者作品，认为本次阅读的作品更好。",
+      "quote": "陆夜华的主播星计来说，这本书好了不少",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 298.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 298.982
+      }
+    },
+    {
+      "title": "追忆夜想曲",
+      "author": "中山七里",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "法庭辩论有趣，但故事简单单薄，总体偏平淡。",
+      "quote": "这本书总体给我的感觉还是偏平淡的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 338.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 351.238
+      }
+    },
+    {
+      "title": "麒麟之死",
+      "author": "罗修",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "铺垫过长，部分推理依赖刻板印象，阅读体验略失望。",
+      "quote": "这本书的铺垫过长略有一些失望",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 362.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 451.174
+      }
+    },
+    {
+      "title": "梦幻花",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为是平庸之作，负面遗产的话题值得深思。",
+      "quote": "这个是东野的平庸之作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 456.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 456.038
+      }
+    },
+    {
+      "title": "如果我们将在25岁死去",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "浅显治愈的浪漫短篇集，部分篇目催泪，几乎没有推理。",
+      "quote": "它是很浪漫催泪的短片集",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 485.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 510.79
+      }
+    },
+    {
+      "title": "头号书迷",
+      "author": "斯蒂芬·金",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "惊悚恐怖感强烈，读后害怕到难以入睡，推理成分少。",
+      "quote": "非常非常惊悚恐怖的一本书，看了非常害怕",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 515.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 533.062
+      }
+    },
+    {
+      "title": "沉睡美人",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "整体平庸，首篇动机有趣，其余故事缺少记忆点。",
+      "quote": "东野的平庸之作，7个心理侧写故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 554.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 556.198
+      }
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+  "bvid": "BV1yJXRYAE4L",
+  "title": "开箱vlog！颜值暴击，拆新书真的太太太快乐了～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-03-01",
+  "pubdate": 1740838967,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 719,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "弗兰肯斯坦",
+      "author": "玛丽·雪莱",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，介绍其科幻小说史地位。",
+      "quote": "第一部传统意义上的科幻小说弗兰肯斯坦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 49.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 49.67
+      }
+    },
+    {
+      "title": "化身博士",
+      "author": "罗伯特·路易斯·史蒂文森",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，介绍双重人格题材。",
+      "quote": "化身博士，这个是一个心理悬疑小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 62.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 62.822
+      }
+    },
+    {
+      "title": "白衣女人",
+      "author": "威尔基·柯林斯",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "称赞布纹装帧和排版，介绍故事背景。",
+      "quote": "它的颜值绝对的绝绝子",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 73.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 73.574
+      }
+    },
+    {
+      "title": "月亮宝石",
+      "author": "威尔基·柯林斯",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍柯林斯时提及其推理文学史地位。",
+      "quote": "月亮宝石是第一部完成体的推理长篇小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 103.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 103.302
+      }
+    },
+    {
+      "title": "福尔摩斯历险记",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，介绍收录的十二篇短篇小说。",
+      "quote": "福尔摩斯历险记呢他收录了12个短片",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 119.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 151.078
+      }
+    },
+    {
+      "title": "巴斯克维尔的猎犬",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍福尔摩斯长篇，称故事非常惊险。",
+      "quote": "这也是非常惊险的一部小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 119.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 136.806
+      }
+    },
+    {
+      "title": "血字的研究",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举福尔摩斯四部长篇时提及。",
+      "quote": "剩下还有选择研究4000名",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 136.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 136.806
+      }
+    },
+    {
+      "title": "四签名",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举福尔摩斯四部长篇时提及。",
+      "quote": "选择研究4000名，还有恐怖股",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 136.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 136.806
+      }
+    },
+    {
+      "title": "恐怖谷",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举福尔摩斯四部长篇时提及。",
+      "quote": "还有恐怖股，加上这个巴斯科威尔猎犬",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 136.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 136.806
+      }
+    },
+    {
+      "title": "德古拉",
+      "author": "布拉姆·斯托克",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，介绍吸血鬼题材和日记体形式。",
+      "quote": "最后一部呢是吸血鬼的开山之作德古拉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 166.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 166.79
+      }
+    },
+    {
+      "title": "头号书迷",
+      "author": "斯蒂芬·金",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝推荐，因篇幅较短产生阅读兴趣。",
+      "quote": "对这本书又充满了兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 221.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 249.606
+      }
+    },
+    {
+      "title": "日食",
+      "author": "斯蒂芬·金",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝推荐，计划视前一本阅读体验决定是否读。",
+      "quote": "如果这本书好看的话，我会继续读它的日食",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 221.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 249.606
+      }
+    },
+    {
+      "title": "偶发空缺",
+      "author": "J.K.罗琳",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示新版封面，介绍罗琳署名出版的作品。",
+      "quote": "偶发空缺是他最有名的一个推理小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 282.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 282.822
+      }
+    },
+    {
+      "title": "布谷鸟的呼唤",
+      "author": "罗伯特·加尔布雷斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍科莫兰·斯特莱克侦探系列第一部。",
+      "quote": "这个书戏的第一部叫布谷鸟的呼唤",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 290.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 290.95
+      }
+    },
+    {
+      "title": "罪恶生涯",
+      "author": "罗伯特·加尔布雷斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍系列第三部，转述其口碑最好。",
+      "quote": "那口碑最好的是这个第三步嗯，罪恶生涯",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 309.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 309.35
+      }
+    },
+    {
+      "title": "致命的白色",
+      "author": "罗伯特·加尔布雷斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍科莫兰·斯特莱克侦探系列第四部。",
+      "quote": "第四步叫致命的白色",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 309.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 309.35
+      }
+    },
+    {
+      "title": "宽恕之城",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍方木宇宙时提及的其他作品。",
+      "quote": "包括还要有宽恕之城啊等等",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 349.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 349.99
+      }
+    },
+    {
+      "title": "死亡通知单",
+      "author": "周浩晖",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾早年阅读经历，盛赞当年的国产推理作品。",
+      "quote": "可以说我们当年吃的太好太好了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 383.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 397.798
+      }
+    },
+    {
+      "title": "心理罪：第七个读者",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "盛赞系列各篇水准，曾在直播中专门介绍。",
+      "quote": "而且每一篇水准都很高很高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 397.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 397.798
+      }
+    },
+    {
+      "title": "心理罪：画像",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "盛赞系列各篇水准，提及校园连环案件题材。",
+      "quote": "而且每一篇水准都很高很高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 397.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 397.798
+      }
+    },
+    {
+      "title": "心理罪：暗河",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是国产冷硬派推理的最高作。",
+      "quote": "暗河呢是我认为国推冷硬派的最高作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 397.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 397.798
+      }
+    },
+    {
+      "title": "寻找金富珍",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍女性视角的国产悬疑小说。",
+      "quote": "这是一个女性视角的呃悬疑小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 441.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 446.918
+      }
+    },
+    {
+      "title": "形用师的记忆",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选UP主上一年度推理小说十佳。",
+      "quote": "我去年的呃推理小说top ten的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 452.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 452.038
+      }
+    },
+    {
+      "title": "2024年中国悬疑推理小说精选",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为选集难得且很本格，特意购入赠送推广。",
+      "quote": "其实我是觉得这个书挺难得的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 470.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 657.03
+      }
+    },
+    {
+      "title": "献给M的推理",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍年度选集收录作品时转述其良好口碑。",
+      "quote": "这个线给M的推理特别特别的口碑特别特别的好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 488.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 488.006
+      }
+    },
+    {
+      "title": "惹作",
+      "author": "易小荷",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对女性命运题材的纪实故事感兴趣，准备阅读。",
+      "quote": "所以我比较感兴趣想读一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 511.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 569.926
+      }
+    },
+    {
+      "title": "盐镇",
+      "author": "易小荷",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍易小荷新作时提及此前作品。",
+      "quote": "这是继严阵之后，他的另外一个呃作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 511.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 511.846
+      }
+    },
+    {
+      "title": "沉睡美人",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示再版本，介绍收录七篇心理测写故事。",
+      "quote": "7个东野笔下极为罕见的心理测写故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 588.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 631.942
+      }
+    },
+    {
+      "title": "白马山庄谜案",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读并多次购入，介绍童谣杀人与古典本格元素。",
+      "quote": "这个白马山庄我买过，这是第三本了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 588.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 614.726
+      }
+    },
+    {
+      "title": "无人生还",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比暴风雪山庄和童谣杀人设定。",
+      "quote": "所以它是呃有点像无人生还一样的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 588.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 588.134
+      }
+    },
+    {
+      "title": "祈愿女神",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于比较《白马山庄谜案》的封面设计。",
+      "quote": "跟那个祈愿女神有有一点点一个类似",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 614.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 614.726
+      }
+    },
+    {
+      "title": "参见歌",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "再次购入普通版，计划用于阅读。",
+      "quote": "又录了一个普版的参见歌",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 681.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 681.094
+      }
+    },
+    {
+      "title": "西班0宴",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示套装签名版本，准备收藏。",
+      "quote": "还有西班0宴的这个套装签名版本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 681.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 681.094
+      }
+    },
+    {
+      "title": "西域猎亡记",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾套装中已经读过的两部作品之一。",
+      "quote": "我读过的其实只有这个西域猎亡记",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 702.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 702.022
+      }
+    },
+    {
+      "title": "长安机长歌",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾套装中已经读过的两部作品之一。",
+      "quote": "西域猎亡记和长安机长歌",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 702.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 702.022
+      }
+    }
+  ]
+}

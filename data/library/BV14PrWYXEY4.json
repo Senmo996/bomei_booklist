@@ -1,0 +1,360 @@
+{
+  "bvid": "BV14PrWYXEY4",
+  "title": "2024年度推理书单，今年阅读209本。",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-01-04",
+  "pubdate": 1735997878,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 679,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "罗宾计划",
+      "author": "横山秀夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "往年读过的佳作，若是今年首读也能入榜。",
+      "quote": "否则他们都是可以占据一席之地的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 9.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 22.822
+      }
+    },
+    {
+      "title": "追诉时效倒计时",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "往年读过的佳作，若是今年首读也能入榜。",
+      "quote": "否则他们都是可以占据一席之地的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 9.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 22.822
+      }
+    },
+    {
+      "title": "七个证人",
+      "author": "西村京太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "往年读过的佳作，若是今年首读也能入榜。",
+      "quote": "否则他们都是可以占据一席之地的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 9.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 22.822
+      }
+    },
+    {
+      "title": "第十三位陪审员",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.5分",
+      "reason": "法庭论辩精彩，双线角逐紧张刺激，阅读体验极爽。",
+      "quote": "超绝超精彩的法庭论辩，我不允许有任何人错过他",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 41.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 41.126
+      },
+      "spoken_score": {
+        "score": 8.5,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV14PrWYXEY4/?p=1&t=41",
+          "label": "00:41",
+          "bvid": "BV14PrWYXEY4",
+          "date": "2025-01-04"
+        },
+        "method": "口播",
+        "quote": "熊凶打分8点5分"
+      }
+    },
+    {
+      "title": "你的解谜由我作答1",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.5分",
+      "reason": "极强的逻辑流日常推理，轻小说风格下的新本格佳作。",
+      "quote": "我读过最强的逻辑流日常推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 91.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 91.494
+      }
+    },
+    {
+      "title": "你的解谜由我作答2",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.5分",
+      "reason": "逻辑推演精彩，虽然人设中二，剧情非常新本格。",
+      "quote": "但是剧情真的非常新本格，非常非常的推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 91.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 132.39
+      }
+    },
+    {
+      "title": "虚拟街头漂流记",
+      "author": "宠物先生",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虚拟与现实双线并进，推理性与故事性相互成就。",
+      "quote": "不可错过的国产推理作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 142.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 177.062
+      }
+    },
+    {
+      "title": "雪人",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.8分",
+      "reason": "气氛惊悚，反转出人意料，文笔细腻且文学性出众。",
+      "quote": "无疑这是一本非常好看的欧美悬疑节作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 182.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 211.686
+      }
+    },
+    {
+      "title": "星咏师的记忆",
+      "author": "阿津川辰海",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.8分",
+      "reason": "设定与逻辑结合出色，有趣缜密，但巧合稍多。",
+      "quote": "设定和逻辑结合的非常好，狂气逼人，有趣缜密",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 224.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 238.854
+      },
+      "spoken_score": {
+        "score": 8.8,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV14PrWYXEY4/?p=1&t=224",
+          "label": "03:44",
+          "bvid": "BV14PrWYXEY4",
+          "date": "2025-01-04"
+        },
+        "method": "口播",
+        "quote": "熊熊打分8点8分"
+      }
+    },
+    {
+      "title": "长安纪场哥",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "9分",
+      "reason": "大唐背景的古风悬疑推理，年度国产推理第一名。",
+      "quote": "是我今年的国推第一名是一本非常好看的古风悬疑推理作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 260.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 277.19
+      },
+      "spoken_score": {
+        "score": 9.0,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV14PrWYXEY4/?p=1&t=260",
+          "label": "04:20",
+          "bvid": "BV14PrWYXEY4",
+          "date": "2025-01-04"
+        },
+        "method": "口播",
+        "quote": "雄雄平分9分"
+      }
+    },
+    {
+      "title": "失控的照护",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "9.2分",
+      "reason": "深刻呈现老龄化与照护困境，情感震撼且兼具逻辑推理。",
+      "quote": "读的时候几度震撼，几度落泪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 297.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 297.67
+      },
+      "spoken_score": {
+        "score": 9.2,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV14PrWYXEY4/?p=1&t=297",
+          "label": "04:57",
+          "bvid": "BV14PrWYXEY4",
+          "date": "2025-01-04"
+        },
+        "method": "口播",
+        "quote": "熊熊评分9点2分"
+      }
+    },
+    {
+      "title": "拿破仑狂",
+      "author": "阿刀田高",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "9.5分",
+      "reason": "异色短篇篇篇精彩，笔法淡然，结尾逆转令人胆寒。",
+      "quote": "每一篇最后一句话都让人遍体生寒，非常棒的短片集",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 407.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 407.302
+      },
+      "spoken_score": {
+        "score": 9.5,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV14PrWYXEY4/?p=1&t=407",
+          "label": "06:47",
+          "bvid": "BV14PrWYXEY4",
+          "date": "2025-01-04"
+        },
+        "method": "口播",
+        "quote": "熊熊评分9点5分"
+      }
+    },
+    {
+      "title": "象之首",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "9.7分",
+      "reason": "虽不喜欢故事且认为文笔欠佳，但设定与逻辑推演登峰造极。",
+      "quote": "这本书将解答、逻辑、脑洞和设定，结合发挥到了一个极致",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 444.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 474.15
+      },
+      "spoken_score": {
+        "score": 9.7,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV14PrWYXEY4/?p=1&t=444",
+          "label": "07:24",
+          "bvid": "BV14PrWYXEY4",
+          "date": "2025-01-04"
+        },
+        "method": "口播",
+        "quote": "熊熊评分9点7分"
+      }
+    },
+    {
+      "title": "长夜",
+      "author": "阿加莎·克里斯蒂",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "9.8分",
+      "reason": "以简单诡计刻画复杂人性，年度最爱，甚至可能成为人生之书。",
+      "quote": "这是我今年最喜欢的一本书，它甚至会成为我的人生之书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 638.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 638.214
+      },
+      "spoken_score": {
+        "score": 9.8,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV14PrWYXEY4/?p=1&t=638",
+          "label": "10:38",
+          "bvid": "BV14PrWYXEY4",
+          "date": "2025-01-04"
+        },
+        "method": "口播",
+        "quote": "熊熊平分9点8分"
+      }
+    }
+  ]
+}

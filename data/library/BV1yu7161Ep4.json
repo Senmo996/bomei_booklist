@@ -1,0 +1,302 @@
+{
+  "bvid": "BV1yu7161Ep4",
+  "title": "月度复盘｜欧美本格推理这么这么好看吗！！！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-06-05",
+  "pubdate": 1780665425,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 282,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "荷兰鞋之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一，逻辑严密，疑点逐一解答，阅读体验难得。",
+      "quote": "这就是逻辑流的教科书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 12.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 42.534
+      }
+    },
+    {
+      "title": "翠鸟谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "4.5星",
+      "reason": "本月第二，作中作结构出色，后段有老梗但结尾动人。",
+      "quote": "所以看到最后我还是打出了1个4.5星的分数",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 57.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 75.398
+      }
+    },
+    {
+      "title": "埃及十字架之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第三，行文流畅，锁定凶手的切入点简单巧妙。",
+      "quote": "如此的日常简单，但就是会被所有人忽略。绝绝子。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 86.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 88.838
+      }
+    },
+    {
+      "title": "修改三棱",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最惊喜，虽有逻辑瑕疵，时空穿越故事极具吸引力。",
+      "quote": "但是故事真的非常非常的吸引，很喜欢。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 100.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 113.766
+      }
+    },
+    {
+      "title": "罗马帽子之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，整体水准低，阅读体验很差。",
+      "quote": "可惜这本书的水准确实是不太行，过于难看了。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 124.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 132.742
+      }
+    },
+    {
+      "title": "美国枪之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "整体中规中矩，藏枪手法缺乏惊喜。",
+      "quote": "这本书我觉得就是中规中矩吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 144.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 145.51
+      }
+    },
+    {
+      "title": "西班牙披肩之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "人物少，入戏快，节奏恰到好处，解谜过程愉快。",
+      "quote": "这本书我是很喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 152.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 154.374
+      }
+    },
+    {
+      "title": "黑夜告白",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谈及作者为影视化所做的努力与让步，肯定改编效果。",
+      "quote": "影视化也是非常成功的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 170.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 170.886
+      }
+    },
+    {
+      "title": "献给麦卡托与美袋的谋杀",
+      "author": "麻耶雄嵩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "表现过于平庸，读完即忘，不及《麦卡托如是说》。",
+      "quote": "嗯，看完就会忘记的程度吧。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 187.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 187.654
+      }
+    },
+    {
+      "title": "麦卡托如是说",
+      "author": "麻耶雄嵩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为同作者作品的比较对象，评价相对更好。",
+      "quote": "这本书我觉得比麦卡托如是说差了一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 187.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 187.654
+      }
+    },
+    {
+      "title": "猫头鹰谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作中作处理进步明显，优于前作，认为只读上册即可。",
+      "quote": "这本也比喜鹊好很多",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 200.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.598
+      }
+    },
+    {
+      "title": "喜鹊谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较三部曲时提及，认为后续作品更好。",
+      "quote": "这个三部曲的话我觉得是越写越好的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.598
+      }
+    },
+    {
+      "title": "梦托邦",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "3.5星",
+      "reason": "设定复杂，有想法，执行能力尚待加强，仍值得一看。",
+      "quote": "还是值得一看的。三点五星。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 223.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 223.494
+      }
+    },
+    {
+      "title": "罗斯安娜",
+      "author": "马伊·舍瓦尔、佩尔·瓦勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对夫妻关系描写的用意及其与案件的关联感到困惑。",
+      "quote": "这一点是从始至终困扰我的一个点。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 234.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 254.118
+      }
+    },
+    {
+      "title": "侦破我的命案",
+      "author": "克里斯汀·佩林",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "故事无聊，铺垫过多，结尾乏力。",
+      "quote": "既无聊又无趣，铺垫太多结尾又非常无力。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 263.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 271.526
+      }
+    }
+  ]
+}

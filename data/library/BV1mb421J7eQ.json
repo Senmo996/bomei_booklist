@@ -1,0 +1,587 @@
+{
+  "bvid": "BV1mb421J7eQ",
+  "title": "沉浸式开箱｜开心，就是有无限的推理小说可以买～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-06-28",
+  "pubdate": 1719580679,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 900,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "只为你而闪亮的黑暗星",
+      "author": "西尾维新",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新书开箱，计划按系列顺序阅读。",
+      "quote": "也会尽快的读起来",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 63.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.558
+      }
+    },
+    {
+      "title": "天花板少女少年团",
+      "author": "西尾维新",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时确认系列第三本的阅读顺序。",
+      "quote": "天花板少女少年团第三本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 67.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.558
+      }
+    },
+    {
+      "title": "星咏师的记忆",
+      "author": "阿津川辰海",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "试读约三分之一，对预见未来的设定很感兴趣。",
+      "quote": "我还挺感兴趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 93.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 136.998
+      }
+    },
+    {
+      "title": "红莲馆杀人事件",
+      "author": "阿津川辰海",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾作者旧作，认为水准还有待提高。",
+      "quote": "其实我觉得水准还有待提高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 200.422
+      }
+    },
+    {
+      "title": "透明人潜入密室",
+      "author": "阿津川辰海",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾作者旧作，认为水准还有待提高。",
+      "quote": "其实我觉得水准还有待提高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 200.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 200.422
+      }
+    },
+    {
+      "title": "女仆",
+      "author": "弗雷达·麦克法登",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐给喜欢欧美爽文推理的读者，建议先读此本。",
+      "quote": "比较喜欢爽文推理的，可以看这本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 217.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 276.934
+      }
+    },
+    {
+      "title": "女仆的秘密",
+      "author": "弗雷达·麦克法登",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐给喜欢欧美爽文推理的读者，建议接续前作读。",
+      "quote": "比较喜欢爽文推理的，可以看这本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 217.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 276.934
+      }
+    },
+    {
+      "title": "呼救",
+      "author": "史黛西·威林厄姆",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "编辑赠书，略看故事简介，更感兴趣的是《猎物》。",
+      "quote": "然后这个呼救的故事情节我也大概看了一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 322.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 372.166
+      }
+    },
+    {
+      "title": "猎物",
+      "author": "史黛西·威林厄姆",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对孩子失踪的故事设定感兴趣，考虑挑来读。",
+      "quote": "这个故事情节还蛮蛮吸引我的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 322.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 365.414
+      }
+    },
+    {
+      "title": "失魂",
+      "author": "米南介",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对奇幻设定感兴趣，想尝试作者的长篇。",
+      "quote": "这本书我应该会看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 372.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 409.03
+      }
+    },
+    {
+      "title": "无名之猫",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读完猫主题短篇合集，认为小开本适合通勤阅读。",
+      "quote": "非常适合通勤读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 372.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 854.214
+      }
+    },
+    {
+      "title": "半心",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "推理好友的作品，出版时已购买，此次又收到赠书。",
+      "quote": "我就立刻买回来了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 426.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 437.35
+      }
+    },
+    {
+      "title": "邪教",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《半心》时作为风格类比提及。",
+      "quote": "有点类似于邪教和白夜行的杂柔体",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 426.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 426.022
+      }
+    },
+    {
+      "title": "白夜行",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《半心》时作为风格类比提及。",
+      "quote": "有点类似于邪教和白夜行的杂柔体",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 426.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 426.022
+      }
+    },
+    {
+      "title": "狗村",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "个人不喜欢偏远山村背景的案件。",
+      "quote": "偏远山村什么的，我就个人不太喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 488.39
+      }
+    },
+    {
+      "title": "无边夜火",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对东北密林雪地背景的案件感兴趣，考虑阅读。",
+      "quote": "这个无边夜火之前我也是有了解，比较感兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 450.214
+      }
+    },
+    {
+      "title": "寒夜无声",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谈到东北背景的案件时回顾此前提过的作品。",
+      "quote": "之前说过那个寒业无声也是发生在东北的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 450.214
+      }
+    },
+    {
+      "title": "奇风岁月",
+      "author": "罗伯特·麦卡蒙",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "非常想买的奇幻作品，因口碑和榜单计划尽快阅读。",
+      "quote": "我会尽快读的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 570.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 615.526
+      }
+    },
+    {
+      "title": "美浓牛",
+      "author": "殊能将之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "虽然不太喜欢作者多数作品，仍想购入这本。",
+      "quote": "但是这本美农牛肯定是要买的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 708.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 708.646
+      }
+    },
+    {
+      "title": "杀戮之病",
+      "author": "我孙子武丸",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谈论购书偏好时作为例外提及，未明确推荐。",
+      "quote": "除了杀戮之病，其他的我都不是很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 708.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 708.646
+      }
+    },
+    {
+      "title": "狂乱连锁",
+      "author": "真梨幸子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示购物节期间凑单购买的作品。",
+      "quote": "还有一个阵地性子的狂乱连锁",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 708.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 708.646
+      }
+    },
+    {
+      "title": "白兔",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示凑单购买的作品。",
+      "quote": "白兔，也是一个凑单的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 736.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 736.774
+      }
+    },
+    {
+      "title": "平家传说事件",
+      "author": "内田康夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示二手平台购入的凑单书。",
+      "quote": "那天康夫的平家传说事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 763.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 763.014
+      }
+    },
+    {
+      "title": "水银虫",
+      "author": "朱川凑人",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "特意购买的难寻旧书，主要检查了书内画线和品相。",
+      "quote": "是因为我想买这个水银虫",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 767.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 767.782
+      }
+    },
+    {
+      "title": "零的蜜月",
+      "author": "高木彬光",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "二手书开箱，提及该书口碑一般。",
+      "quote": "这本书是他口碑不怎么样的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 809.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 809.798
+      }
+    },
+    {
+      "title": "杀人鬼·觉醒篇",
+      "author": "绫辻行人",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示二手平台购入的分册。",
+      "quote": "临时行人的杀人鬼觉醒篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 809.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 809.798
+      }
+    },
+    {
+      "title": "杀人鬼·逆袭篇",
+      "author": "绫辻行人",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍觉醒篇时提及尚未买到的另一册。",
+      "quote": "另外还有一个逆袭片吧，那本还没抓到",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 809.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 809.798
+      }
+    },
+    {
+      "title": "夹想者的仪式",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已有藏书，再次购入品相不错的绝版书。",
+      "quote": "夹想者的仪式，它这个状态还蛮好的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 809.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 809.798
+      }
+    },
+    {
+      "title": "凛冬之罪",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示国产推理小说，猜测故事发生在雪地。",
+      "quote": "一本国推，叫做领东之罪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 838.15
+      },
+      "evidence": {
+        "page": 1,
+        "start": 838.15
+      }
+    },
+    {
+      "title": "钟声里的熊猫骑士",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读过的伏线流作品，称赞装帧漂亮。",
+      "quote": "是一个浮线流的作品，呃，它的包装帧也非常漂亮",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 869.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 869.446
+      }
+    }
+  ]
+}

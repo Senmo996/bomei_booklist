@@ -1,0 +1,350 @@
+{
+  "bvid": "BV1LoSZY9ExM",
+  "title": "口水之战｜10月月度复盘，本月14本～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-11-02",
+  "pubdate": 1730491560,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 524,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "时钟馆",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最惊喜的作品，短篇趣味性强，阅读体验极佳。",
+      "quote": "这是一本非常有趣的书，阅读体验感极佳",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 189.702
+      }
+    },
+    {
+      "title": "饭桌追凶",
+      "author": "詹姆斯·雅菲",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7.8到8分",
+      "reason": "轻松幽默，人物可爱，部分故事温馨，公平性稍欠。",
+      "quote": "还是很推荐大家阅读的",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 505.542
+      }
+    },
+    {
+      "title": "出版禁止",
+      "author": "长江俊和",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "诡计容易猜，但反转不断，阅读流畅，结局震撼。",
+      "quote": "他的阅读体验真的非常非常的好，推荐大家阅读",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 119.334
+      }
+    },
+    {
+      "title": "雪人",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "氛围惊悚，剧情反转出色，文学性和感情线俱佳。",
+      "quote": "这本真的是差点错过的好书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 22.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 24.454
+      }
+    },
+    {
+      "title": "救赎者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "后半部分非常精彩，尤其喜欢最后几十页的情节发展。",
+      "quote": "我非常非常喜欢这个结局",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 54.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 155.078
+      }
+    },
+    {
+      "title": "知更鸟",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "建议喜欢哈利与罗凯感情线的读者从这本开始。",
+      "quote": "那可以从第三部知更鸟开始读起",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 69.574
+      }
+    },
+    {
+      "title": "复仇者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍奥斯陆三部曲及阅读顺序时提及。",
+      "quote": "知更鸟复仇者和五芒星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 148.038
+      }
+    },
+    {
+      "title": "五芒星",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍奥斯陆三部曲及阅读顺序时提及。",
+      "quote": "知更鸟复仇者和五芒星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 148.038
+      }
+    },
+    {
+      "title": "萧敬",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望的作品，情节发展悬浮且离谱。",
+      "quote": "本月最失望的一个作品萧敬",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 223.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 223.238
+      }
+    },
+    {
+      "title": "奇迹降临之前",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "与好友比烂时认为这本当之无愧排第一。",
+      "quote": "奇迹降临之前当之无愧可获第一名",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 230.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 230.63
+      }
+    },
+    {
+      "title": "死神广播",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "叙事偏干，作为推理谜题集尚可，部分解答有趣。",
+      "quote": "作为推理谜题集这本书的水准尚可",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 256.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 265.606
+      }
+    },
+    {
+      "title": "白雪公主和三个谜案",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "肯定部分短篇的想象力与逻辑，也指出叙述方面的不足。",
+      "quote": "叙述性轨迹呢确实是没有想到",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 285.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 307.174
+      }
+    },
+    {
+      "title": "二度遭到伤害的他",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谜面漂亮，解答逊色，铺陈拖沓，喜欢标题的双关。",
+      "quote": "谜面很漂亮，但是有点天迷地解的意思",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 340.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 342.79
+      }
+    },
+    {
+      "title": "南大面之凶",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "缺乏推理，故事没有讲通，但仍有一定阅读吸引力。",
+      "quote": "先说结论差，但是没有豆瓣说的那么差",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 363.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 368.134
+      }
+    },
+    {
+      "title": "零目击者现场",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "整体非常普通，结局比较反常规。",
+      "quote": "一部社会派作品非常普通",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 421.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 421.766
+      }
+    },
+    {
+      "title": "人油蜡烛",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "猎奇故事冲击感不强，但阅读流畅，装帧不错。",
+      "quote": "但是属于那种很好入口的故事，读起来很流畅",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 430.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 436.87
+      }
+    },
+    {
+      "title": "独眼少女",
+      "author": "麻耶雄嵩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "重读仍觉得崩坏，结局出乎意料且令人难忘。",
+      "quote": "再次阅读还是觉得很崩坏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 444.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 444.55
+      }
+    },
+    {
+      "title": "糖果子弹",
+      "author": "樱庭一树",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "难以共情，读后感触不深，译者后记为作品加分。",
+      "quote": "译者的解读非常棒",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 454.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 465.478
+      }
+    }
+  ]
+}

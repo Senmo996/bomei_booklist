@@ -1,0 +1,853 @@
+{
+  "bvid": "BV156oZBhEro",
+  "title": "超重磅推理小说开箱！！！新书首发亲签就在今天啦～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-04-26",
+  "pubdate": 1777185860,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 847,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "我不服",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新书开箱，介绍直播带货背景下的绑架案。",
+      "quote": "我不服这本书现在应该是各个渠道都还没有",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 14.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 14.374
+      }
+    },
+    {
+      "title": "长夜难明",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为代表作提及，介绍影视改编及豆瓣评分。",
+      "quote": "改编成了影视剧沉默的真相",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 60.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 122.854
+      }
+    },
+    {
+      "title": "坏小孩",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍奖项入围情况及影视改编。",
+      "quote": "坏小孩还入围了英国推理作家协会匕首奖",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 60.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 60.326
+      }
+    },
+    {
+      "title": "低智商犯罪",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "风格突破，幽默得让人忍不住笑出声。",
+      "quote": "他特别特别的幽默",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 103.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 173.446
+      }
+    },
+    {
+      "title": "无证之罪",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍推理之王第一部及同名影视改编。",
+      "quote": "推理之王系列的第一步是这个无证之罪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 122.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 122.854
+      }
+    },
+    {
+      "title": "长夜难明：双星",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《长夜难明》的姐妹篇介绍。",
+      "quote": "像姐妹篇一样的长夜男明双星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 163.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.014
+      }
+    },
+    {
+      "title": "饭桌追凶",
+      "author": "詹姆斯·雅菲",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍第二部长篇，正在阅读，转述了读者意见。",
+      "quote": "它是那个饭桌追凶的第二部",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 191.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 191.878
+      }
+    },
+    {
+      "title": "谜团先生X",
+      "author": "小郭家",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍收录七桩情感悬案的作品。",
+      "quote": "谜团先生X小郭家的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 232.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 232.326
+      }
+    },
+    {
+      "title": "堕落论",
+      "author": "坂口安吾",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入七册套装的主要原因，非常感兴趣，尚待读。",
+      "quote": "只有这个多罗论，我是很感兴趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 320.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.446
+      }
+    },
+    {
+      "title": "盛开的樱花林下",
+      "author": "坂口安吾",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示坂口安吾七册精装套书时提及。",
+      "quote": "盛开的樱花林下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 320.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 320.102
+      }
+    },
+    {
+      "title": "不连续杀人事件",
+      "author": "坂口安吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示坂口安吾七册精装套书时提及。",
+      "quote": "不允续杀人事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 320.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 320.102
+      }
+    },
+    {
+      "title": "安吾人生谈",
+      "author": "坂口安吾",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示坂口安吾七册精装套书时提及。",
+      "quote": "安无人生谈",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.446
+      }
+    },
+    {
+      "title": "无影犯人",
+      "author": "坂口安吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示坂口安吾七册精装套书时提及。",
+      "quote": "无影凡人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.446
+      }
+    },
+    {
+      "title": "小豆家族",
+      "author": "坂口安吾",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示坂口安吾七册精装套书时提及。",
+      "quote": "小豆家组",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.446
+      }
+    },
+    {
+      "title": "时装馆的秘密",
+      "author": "坂口安吾",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示坂口安吾七册精装套书时提及。",
+      "quote": "时装馆的秘密",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.446
+      }
+    },
+    {
+      "title": "白痴",
+      "author": "坂口安吾",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "专门淘来补齐的坂口安吾待读作品。",
+      "quote": "我还想看这本白痴",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 365.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 365.158
+      }
+    },
+    {
+      "title": "必须找到阿历克斯",
+      "author": "皮耶尔·勒迈特",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确觉得很好看，准备作为赠书。",
+      "quote": "我觉得很好看的，必须找到阿利克斯",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 377.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 377.446
+      }
+    },
+    {
+      "title": "从前我死去的家",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为作品不错，准备抽奖赠送。",
+      "quote": "从前有死去的家，这边也是不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 377.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 377.446
+      }
+    },
+    {
+      "title": "安乐侦探",
+      "author": "小林泰三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽然豆瓣评价低，自己却很喜欢这部短篇集。",
+      "quote": "但是我个人很喜欢的一个短片集",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 396.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 411.078
+      }
+    },
+    {
+      "title": "看海的人",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "粉丝赠送的福利书之一，认为五本水准都很高。",
+      "quote": "这五本书水准都非常的高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 464.742
+      }
+    },
+    {
+      "title": "逃离未来",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "粉丝赠送的福利书之一，认为五本水准都很高。",
+      "quote": "这五本书水准都非常的高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 464.742
+      }
+    },
+    {
+      "title": "杜子春的失败",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "粉丝赠送的福利书之一，认为五本水准都很高。",
+      "quote": "这五本书水准都非常的高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 464.742
+      }
+    },
+    {
+      "title": "要来块儿水果塔吗？",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "粉丝赠送的福利书之一，认为五本水准都很高。",
+      "quote": "这五本书水准都非常的高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 464.742
+      }
+    },
+    {
+      "title": "破烂回收店",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "特别喜欢，脑洞大、有特点，适合入门小林泰三。",
+      "quote": "我特别喜欢的是这本破烂回收店",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 464.742
+      }
+    },
+    {
+      "title": "消失的少女之舞",
+      "author": "山植",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为补读作者早期短篇而专门购买杂志。",
+      "quote": "看里面的这一篇消失的少女之舞",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 511.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 511.174
+      }
+    },
+    {
+      "title": "十字街纪",
+      "author": "山植",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为确实很好看，是少见的逻辑流短篇佳作。",
+      "quote": "真的是很少见的逻辑流短篇佳作了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 511.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 534.406
+      }
+    },
+    {
+      "title": "突然消失的游泳课",
+      "author": "知念实希人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "已读，故事有趣，推荐幼儿园大班至小学阅读。",
+      "quote": "这三本每一本的故事都很有趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 549.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 562.79
+      }
+    },
+    {
+      "title": "操场上的麦田怪圈",
+      "author": "知念实希人",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "已读，雪地无足迹谜题有趣，适合儿童阅读。",
+      "quote": "这三本每一本的故事都很有趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 549.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 562.79
+      }
+    },
+    {
+      "title": "会动的乌龟铜像",
+      "author": "知念实希人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "已读，故事有趣，推荐幼儿园大班至小学阅读。",
+      "quote": "这三本每一本的故事都很有趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 562.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 562.79
+      }
+    },
+    {
+      "title": "ABC谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明童书末尾介绍的进阶推理读物。",
+      "quote": "比如说像ABC莫杀案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 562.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 562.79
+      }
+    },
+    {
+      "title": "血字的研究",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明童书末尾介绍的进阶推理读物。",
+      "quote": "学子研究最后一案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 562.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 562.79
+      }
+    },
+    {
+      "title": "最后一案",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明童书末尾介绍的进阶推理读物。",
+      "quote": "最后一案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 562.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 562.79
+      }
+    },
+    {
+      "title": "密室中消失的兔子",
+      "author": "知念实希人",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "新出的密室消失题材童书，整套获明确推荐。",
+      "quote": "我们喜欢看推理小说的，绝对不能错过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 582.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 613.094
+      }
+    },
+    {
+      "title": "龙居住的池塘",
+      "author": "知念实希人",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "新出童书之一，整套的挑战读者设计获推荐。",
+      "quote": "我们喜欢看推理小说的，绝对不能错过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 599.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 613.094
+      }
+    },
+    {
+      "title": "教室里的透明人",
+      "author": "知念实希人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "封面和内容都很吸引人，整套获明确推荐。",
+      "quote": "它都是非常非常吸引我的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 603.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 603.462
+      }
+    },
+    {
+      "title": "失眠之壳",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "一直大力推荐，分享读者反馈及官方书签。",
+      "quote": "我不是一直在很用力的推嘛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 700.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 700.806
+      }
+    },
+    {
+      "title": "野兽必亡",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示外研社制作的两款官方书签时提及。",
+      "quote": "失密之壳和野兽必王的呃官方的书签",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 748.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 748.806
+      }
+    },
+    {
+      "title": "断罪天使",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友借来的厚册实体书，已读约250页。",
+      "quote": "我好像看到250多页了吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 776.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 789.35
+      }
+    },
+    {
+      "title": "雨夜庄谋杀案",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后补开的箱子中与特刊共同采购的书。",
+      "quote": "分别就是这个渔业装谋杀案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 816.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 816.71
+      }
+    },
+    {
+      "title": "别问·推理特刊",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为特刊收录的短篇都很好看。",
+      "quote": "这个别问的特刊里面的这些短片确实都很好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 816.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 816.71
+      }
+    },
+    {
+      "title": "不务正业的杀人事件",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列为推理特刊中自己很喜欢的短篇。",
+      "quote": "不务正业的杀人事件及碎片孤独的门赛阿的悲剧我都很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 816.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 816.71
+      }
+    },
+    {
+      "title": "碎片",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列为推理特刊中自己很喜欢的短篇。",
+      "quote": "碎片孤独的门赛阿的悲剧我都很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 816.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 816.71
+      }
+    },
+    {
+      "title": "孤独的门",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列为推理特刊中自己很喜欢的短篇。",
+      "quote": "孤独的门赛阿的悲剧我都很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 816.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 816.71
+      }
+    },
+    {
+      "title": "赛阿的悲剧",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列为推理特刊中自己很喜欢的短篇。",
+      "quote": "赛阿的悲剧我都很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 816.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 816.71
+      }
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "bvid": "BV1BvSZBEEuC",
+  "title": "封神一作！！！这个月的推理书单太太太炸裂了ku",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-04-06",
+  "pubdate": 1775455528,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 386,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "失眠之客",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "古典本格神作，诡计工整、反转惊艳，锁定年度榜单。",
+      "quote": "我不允许任何人错过这样一本伟大的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 22.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 22.374
+      }
+    },
+    {
+      "title": "密室杀人游戏：王手飞车取",
+      "author": "歌野晶午",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "正统本格兼具疯狂趣味，第一本值得一看。",
+      "quote": "但是前两本真的还是非常非常值得一看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 75.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 108.71
+      }
+    },
+    {
+      "title": "密室杀人游戏2.0",
+      "author": "歌野晶午",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列中最令其惊喜的一本，阅读体验极佳。",
+      "quote": "然后第二本是狂喜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 75.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 75.174
+      }
+    },
+    {
+      "title": "密室杀人游戏·魔镜",
+      "author": "歌野晶午",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "诡计缺乏记忆点，读完即忘，评价很差。",
+      "quote": "可想而知是有多差",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 75.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 92.902
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记第二季：活字杀人案",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "完全恢复水准，比第一季四本都好看。",
+      "quote": "比第一季的四本都要好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 116.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 116.518
+      }
+    },
+    {
+      "title": "死亡前的15秒",
+      "author": "榊林铭",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最大惊喜，尤其喜欢第四篇的奇趣设定。",
+      "quote": "最后一篇太出色了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 130.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 130.47
+      }
+    },
+    {
+      "title": "复仇游戏",
+      "author": "知念实希人",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望的作品，认为极其难看。",
+      "quote": "这个书简直是太难看，难看到一定境界",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 172.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 172.966
+      }
+    },
+    {
+      "title": "灰瞳侦探",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "三星半",
+      "reason": "融合推理与未来科幻，关注前沿热点，适合睡前阅读。",
+      "quote": "睡前每天读一篇还是挺不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 188.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 188.166
+      }
+    },
+    {
+      "title": "我是猫咪侦探",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "温馨治愈，虽然核心情节俗套，仍然令人感动。",
+      "quote": "非常温馨治愈的一篇作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 205.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 205.926
+      }
+    },
+    {
+      "title": "我是异类，你是怪物",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "尤其强推《天使与怪物》，喜欢其纯真与反差。",
+      "quote": "非常非常的强推这一篇就是天使与怪物",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 220.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 260.646
+      }
+    },
+    {
+      "title": "此刻禁止生还（下）",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与上册差距较大，努力收束情节但略显流水账。",
+      "quote": "但是有一点流水账的感觉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 283.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 283.27
+      }
+    },
+    {
+      "title": "此刻禁止生还（上）",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "评价下册时提及，认为上册明显更好。",
+      "quote": "这个下册交上册有比较大的差距",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 283.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 283.27
+      }
+    },
+    {
+      "title": "上帝之灯",
+      "author": "埃勒里·奎因",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非典型奎因作品，谜面与诡计风格令人惊喜。",
+      "quote": "所以让我非常的惊喜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 296.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 296.006
+      }
+    },
+    {
+      "title": "黄土馆事件",
+      "author": "阿津川辰海",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "逻辑清晰但老梗叠加，属于合格佳作，盛名之下略失望。",
+      "quote": "它属于那种合格的佳作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 312.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 325.734
+      }
+    },
+    {
+      "title": "红莲馆事件",
+      "author": "阿津川辰海",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较馆系列作品时提及，认为远逊于《黄土馆事件》。",
+      "quote": "它肯定是比红连馆和沧海馆强非常非常多的啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 340.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 340.134
+      }
+    },
+    {
+      "title": "苍海馆事件",
+      "author": "阿津川辰海",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较馆系列作品时提及，认为远逊于《黄土馆事件》。",
+      "quote": "它肯定是比红连馆和沧海馆强非常非常多的啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 340.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 340.134
+      }
+    },
+    {
+      "title": "幸用氏",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为比较对象提及，认为优于《黄土馆事件》。",
+      "quote": "但是我觉得不如幸用氏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 340.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 340.134
+      }
+    },
+    {
+      "title": "她将恶意缝起来",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "短篇女性群像悬疑网文，适合消遣阅读。",
+      "quote": "打发时间看还是不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 340.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 340.134
+      }
+    },
+    {
+      "title": "长安108案：龙首劫",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "古风法庭辩论题材，中规中矩，阅读兴致不高。",
+      "quote": "但总是觉得嗯没那么提得起精神",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 358.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 358.406
+      }
+    }
+  ]
+}

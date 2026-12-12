@@ -1,0 +1,302 @@
+{
+  "bvid": "BV17z421Z7zn",
+  "title": "速来码好！《大唐狄公案》最佳版本推荐～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-04-06",
+  "pubdate": 1712382014,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 634,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "湖滨案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "已读五本中最喜欢的一本，尤其认可上海译文版。",
+      "quote": "最喜欢的是这个胡滨案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 11.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 588.07
+      }
+    },
+    {
+      "title": "蓬莱县谜案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "重庆版排版过密，插图设计不便，阅读体验差。",
+      "quote": "主要的锅还是在设计上不是很推荐大家买",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 553.286
+      }
+    },
+    {
+      "title": "汉源县谜案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "重庆版排版拥挤，插图与正文分离，不建议购买。",
+      "quote": "这本书的阅读体验非常之差",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 553.286
+      }
+    },
+    {
+      "title": "朝云观",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《汉源县谜案》收录的两部长篇时提及。",
+      "quote": "还有招云官两个长篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 148.358
+      }
+    },
+    {
+      "title": "断指记",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍合集中收录的短篇及人物关系时提及。",
+      "quote": "再加上断指记和连枝蛙绳两个短篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 148.358
+      }
+    },
+    {
+      "title": "莲池蛙声",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《汉源县谜案》收录的短篇时提及。",
+      "quote": "断指记和连枝蛙绳两个短篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 148.358
+      }
+    },
+    {
+      "title": "黄金案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍蓬莱县分册内容，后列入已读五本。",
+      "quote": "还有黄金岸四七平胡滨案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 174.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 588.07
+      }
+    },
+    {
+      "title": "四漆屏",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍蓬莱县分册内容，后列入已读五本。",
+      "quote": "还有黄金岸四七平胡滨案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 174.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 588.07
+      }
+    },
+    {
+      "title": "恒外线谜案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例介绍重庆版按地名编排的分册，书名存疑。",
+      "quote": "恒外线谜案、濮阳县米案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 311.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.974
+      }
+    },
+    {
+      "title": "濮阳县谜案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例介绍重庆版按地名编排的分册。",
+      "quote": "恒外线谜案、濮阳县米案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 311.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.974
+      }
+    },
+    {
+      "title": "兰坊县谜案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例介绍重庆版按地名编排的分册。",
+      "quote": "兰访泄密案北周县民案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 324.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 324.838
+      }
+    },
+    {
+      "title": "北州县谜案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例介绍重庆版按地名编排的分册。",
+      "quote": "北周县民案和昌平县密案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 324.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 324.838
+      }
+    },
+    {
+      "title": "昌平县谜案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例介绍重庆版按地名编排的分册，地名存疑。",
+      "quote": "北周县民案和昌平县密案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 324.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 324.838
+      }
+    },
+    {
+      "title": "中秋案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾目前已读的五本狄公案时提及。",
+      "quote": "我现读了五本，有中秋爱柳原图",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 585.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 585.19
+      }
+    },
+    {
+      "title": "柳园图",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾目前已读的五本狄公案时提及。",
+      "quote": "我现读了五本，有中秋爱柳原图",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 585.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 585.19
+      }
+    }
+  ]
+}

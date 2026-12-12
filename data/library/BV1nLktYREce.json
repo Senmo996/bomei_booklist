@@ -1,0 +1,435 @@
+{
+  "bvid": "BV1nLktYREce",
+  "title": "推理大开箱｜有史以来最贵的一本书！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-12-21",
+  "pubdate": 1734786339,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 576,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "硬币记之郎",
+      "author": "京极夏彦",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "高价购入签名版，珍惜作者签名，未评价内容。",
+      "quote": "就是经济下言的这本硬币记之郎",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 20.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 20.966
+      }
+    },
+    {
+      "title": "二钱铜币",
+      "author": "江户川乱步",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍江户川乱步时提及其出道作。",
+      "quote": "他从1923年写二分同币出道",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 95.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.59
+      }
+    },
+    {
+      "title": "替身",
+      "author": "米歇尔·普西",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "近期很喜欢该作者，另购一本用于抽奖。",
+      "quote": "我最新非常喜欢的米歇尔普希的书替身",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 196.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 196.838
+      }
+    },
+    {
+      "title": "貔貅行：大宋悬疑录",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "多位书友强烈推荐，准备开箱后立即阅读。",
+      "quote": "一会儿开箱录完，我就会立刻读它",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 220.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 266.854
+      }
+    },
+    {
+      "title": "长安吉长哥",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "书友将其作为古风推理的比较对象。",
+      "quote": "但我不一定这么认为",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 235.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.654
+      }
+    },
+    {
+      "title": "一的悲剧",
+      "author": "法月纶太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的法月纶太郎作品。",
+      "quote": "我之前是读过法院老师的呃一的悲剧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 310.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 310.63
+      }
+    },
+    {
+      "title": "二的悲剧",
+      "author": "法月纶太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示特别喜欢，因而继续收藏作者作品。",
+      "quote": "我特别喜欢二的悲剧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 310.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 310.63
+      }
+    },
+    {
+      "title": "为了赖子",
+      "author": "法月纶太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听说叙述性诡计不错，准备择机阅读。",
+      "quote": "等我有机会的话，会尽快读一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 310.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 310.63
+      }
+    },
+    {
+      "title": "幽女哀艳之物",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示三津田信三的作品。",
+      "quote": "三姗的幽女山魔燕妹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.67
+      }
+    },
+    {
+      "title": "山魔嗤笑之物",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示三津田信三的作品。",
+      "quote": "三姗的幽女山魔燕妹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.67
+      }
+    },
+    {
+      "title": "厌魅附身之物",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示三津田信三的作品。",
+      "quote": "三姗的幽女山魔燕妹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.67
+      }
+    },
+    {
+      "title": "小说之神",
+      "author": "相泽沙呼",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时感觉偏轻小说，尚不确定推理性。",
+      "quote": "看上去也是比较偏青小说的那个感觉的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 353.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 361.414
+      }
+    },
+    {
+      "title": "小说之神：读你的故事（上）",
+      "author": "相泽沙呼",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍续作上册，尚不确定推理性。",
+      "quote": "一个是小说之神读你的故事上和下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 361.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 361.414
+      }
+    },
+    {
+      "title": "小说之神：读你的故事（下）",
+      "author": "相泽沙呼",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍续作下册，尚不确定推理性。",
+      "quote": "一个是小说之神读你的故事上和下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 361.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 361.414
+      }
+    },
+    {
+      "title": "时间杀手",
+      "author": "米歇尔·普西",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍最后收到的一本米歇尔·普西作品。",
+      "quote": "我最后一本收到的书时间杀手",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 380.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 380.07
+      }
+    },
+    {
+      "title": "盛唐鬼案组",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因喜欢古风悬疑剧而感兴趣，称赞封面设计。",
+      "quote": "这本书的封面设计也都是很好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 400.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 412.774
+      }
+    },
+    {
+      "title": "无名之猫",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍文库本时提及此前出版的一本。",
+      "quote": "无名之猫这一本呢叫做奇物指",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 426.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 426.31
+      }
+    },
+    {
+      "title": "奇物志",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍四位作家同元素竞作的悬疑推理小说集。",
+      "quote": "这也是国内首部同元素静作悬疑推理小说集",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 426.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 454.854
+      }
+    },
+    {
+      "title": "职场女孩的受难",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "预告文库本系列后续出版的推理接龙作品。",
+      "quote": "后面还会出职场女孩的受难，是一个推理接龙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 479.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 479.814
+      }
+    },
+    {
+      "title": "100年接了个龙",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍文库本特别篇，民国侦探集锦小说集。",
+      "quote": "还有一个特别本叫100年接了个龙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 479.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 479.814
+      }
+    },
+    {
+      "title": "灰姑娘",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍短篇从王子视角重新推理的童话原型。",
+      "quote": "从王子的角度来推断灰姑娘的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 505.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 505.51
+      }
+    },
+    {
+      "title": "爱丽丝梦境事件",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱签名本，因作者年事已高而格外珍惜。",
+      "quote": "他的铅本非常非常难得，还挺珍惜的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 541.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 552.518
+      }
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "bvid": "BV1RRHveBEmm",
+  "title": "八月复盘｜本月最失望的作品竟然是它？！这能赢？",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-09-01",
+  "pubdate": 1725190240,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 389,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "长安机苒哥",
+      "author": "陈渐",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一，历史悬疑非常优秀，虽推理较少却不舍跳读。",
+      "quote": "它是非常优秀的历史悬疑故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 18.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 73.766
+      }
+    },
+    {
+      "title": "目击证人",
+      "author": "林伍德·巴克利",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第二，多线叙事杂而不乱，反转密集，阅读流畅。",
+      "quote": "阅读体验非常的好，反转多到目不暇接",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 89.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 101.702
+      }
+    },
+    {
+      "title": "信",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第三，社会派佳作，叙述平淡但结尾尤其动人。",
+      "quote": "这个是东尼圭吾一部非常优秀的社会派作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 128.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 128.966
+      }
+    },
+    {
+      "title": "地雷格力高",
+      "author": "青崎有吾",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，短篇质量逐渐下降，仅推荐同名首篇。",
+      "quote": "但是这个质量就越来越low，越来越low",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 172.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 219.782
+      }
+    },
+    {
+      "title": "大象头",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与《地雷格力高》比较时明确认为本书水准高出很多。",
+      "quote": "地雷和大象头完全不在一个段位，不在一个维度啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 184.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 184.422
+      }
+    },
+    {
+      "title": "游戏中毒",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "节奏快、悬念强，容易阅读，但整体较平淡。",
+      "quote": "快节奏悬念强在欧品欧美作品中不算难读，但是也比较平",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 252.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 252.07
+      }
+    },
+    {
+      "title": "骗子律师",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "系列套路重复，连续阅读容易疲劳，建议至少间隔三个月。",
+      "quote": "但是这个月我得说停一停停一停吧，别看了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 265.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 265.414
+      }
+    },
+    {
+      "title": "不能赢的辩护",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前明确推荐过，但提醒同系列连续阅读容易疲劳。",
+      "quote": "我连续推了两个月的不能赢的辩护和骗局",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 265.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 265.414
+      }
+    },
+    {
+      "title": "骗局",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前明确推荐过，但提醒同系列连续阅读容易疲劳。",
+      "quote": "我连续推了两个月的不能赢的辩护和骗局",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 265.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 265.414
+      }
+    },
+    {
+      "title": "无罪",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "题材新颖、容易阅读，但整体中庸，读后收获不多。",
+      "quote": "但是读完了又觉得好像没读到什么",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 315.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 315.27
+      }
+    },
+    {
+      "title": "解密",
+      "author": "麦家",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为电影原著提及，认为比电影稍好看。",
+      "quote": "电影的一个原作比电影要好看一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 325.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 327.91
+      }
+    },
+    {
+      "title": "湖泊之下",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "无法欣赏作品，险成本月最失望作品，但喜欢封面。",
+      "quote": "原谅我get不到这本书，封面好评啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 332.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 332.486
+      }
+    },
+    {
+      "title": "三权军舰民案",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "欧美背景的日系本格推理，中规中矩，人物名字较难记。",
+      "quote": "也是个本格推理，比较中规中矩吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 343.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 343.942
+      }
+    },
+    {
+      "title": "配伴幻想",
+      "author": "伊坂幸太郎",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "预知未来的设定，多线汇合，有伊坂式幽默，推理较少。",
+      "quote": "多线叙述最后汇于一点是一贯的一板式幽默",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 361.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 363.782
+      }
+    },
+    {
+      "title": "六小时后你会死",
+      "author": "高野和明",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为预知未来设定的类比，UP主表示相较之下更喜欢本书。",
+      "quote": "但是我更喜欢6小时后你会死",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 363.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 363.782
+      }
+    }
+  ]
+}

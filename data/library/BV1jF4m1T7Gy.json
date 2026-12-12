@@ -1,0 +1,201 @@
+{
+  "bvid": "BV1jF4m1T7Gy",
+  "title": "请欣赏西泽保彦《跑了三次的男人》——抓马吐槽版开箱！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-04-11",
+  "pubdate": 1712841693,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 224,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "死了七次的男人",
+      "author": "西泽保彦",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "视频标题借书名戏仿快递员的经历。",
+      "quote": "西泽保彦《跑了三次的男人》",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": null
+    },
+    {
+      "title": "忌馆",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "本次开箱最惦记的书，购入价格很满意。",
+      "quote": "这一箱快递主要就是因为有这个33的寄管",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 150.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 156.486
+      }
+    },
+    {
+      "title": "卡迪斯红星2",
+      "author": "逢坂刚",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前已购第一部，此次补收第二部。",
+      "quote": "卡迪斯红星的第二部之前抓了一",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 165.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 165.446
+      }
+    },
+    {
+      "title": "卡迪斯红星1",
+      "author": "逢坂刚",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前购入的第一部，提及仍有售。",
+      "quote": "现在一我看到新兴的旗舰店还有在卖",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 165.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 170.342
+      }
+    },
+    {
+      "title": "2018年中国悬疑小说精选",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "一直想收齐的年度选集，此次补收2018年版。",
+      "quote": "一直想努力收的一套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 178.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 178.278
+      }
+    },
+    {
+      "title": "2021年中国悬疑小说精选",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾已经收藏的年度选集，年份转写断裂。",
+      "quote": "1年、22年、23年的好像都有了",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 187.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 187.558
+      }
+    },
+    {
+      "title": "2022年中国悬疑小说精选",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾已经收藏的年度选集。",
+      "quote": "22年、23年的好像都有了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 187.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 187.558
+      }
+    },
+    {
+      "title": "2023年中国悬疑小说精选",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾已经收藏的年度选集。",
+      "quote": "23年的好像都有了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 187.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 187.558
+      }
+    },
+    {
+      "title": "宰割",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，未明确评价阅读体验。",
+      "quote": "台斯格利森的宰哥",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 192.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 192.262
+      }
+    },
+    {
+      "title": "无人机侦探",
+      "author": "早坂吝",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为凑免运费购入，仅转述口碑不佳。",
+      "quote": "听说这本口碑不怎么好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 198.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 198.886
+      }
+    }
+  ]
+}

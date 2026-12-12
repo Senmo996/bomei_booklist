@@ -1,0 +1,245 @@
+{
+  "bvid": "BV1oK4y167CC",
+  "title": "探店西西弗书店～一家进去就出不来的书店",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-07",
+  "pubdate": 1704608020,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 156,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "人鱼之家",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "特别喜欢，是多年来唯一为之发朋友圈的推理书。",
+      "quote": "这本书是我特别特别喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 12.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 12.166
+      }
+    },
+    {
+      "title": "蝶梦",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "探店发现刷边版本，称赞装帧漂亮。",
+      "quote": "这个蝶梦也是漏刷边的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 12.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 12.166
+      }
+    },
+    {
+      "title": "怪屋",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "称赞刷边版颜值很高，未评价内容。",
+      "quote": "怪屋这个颜值真的超高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 31.974
+      }
+    },
+    {
+      "title": "X的悲剧",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "称赞这个版本的装帧好看。",
+      "quote": "这个X的悲剧，他做的这个版本真好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 31.974
+      }
+    },
+    {
+      "title": "意外杀人事件",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为这本书很独特，未明确推荐。",
+      "quote": "这个意外杀人事件确实是很独特",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 44.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 44.87
+      }
+    },
+    {
+      "title": "医生血缘病",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，觉得封面看起来不错。",
+      "quote": "医生血缘病这个我没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 51.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.686
+      }
+    },
+    {
+      "title": "鼠男",
+      "author": "道尾秀介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "浏览推理书架时顺带提及。",
+      "quote": "鼠男这边的推理类的稍微多一点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 51.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.686
+      }
+    },
+    {
+      "title": "看不见的病人",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "探店时很感兴趣，介绍了患者和梦境的设定。",
+      "quote": "我觉得特别感兴趣，看不见的病人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 94.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 94.022
+      }
+    },
+    {
+      "title": "零号事件",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对这款推理游戏书很感兴趣，尚未评价体验。",
+      "quote": "还有灵号事件。他好像是推理游戏书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 94.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 94.022
+      }
+    },
+    {
+      "title": "逃出狼人群",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为之前玩过的推理游戏书进行类比。",
+      "quote": "就是类似于我之前玩的逃出狼人群",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 101.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 101.478
+      }
+    },
+    {
+      "title": "完美病人",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "探店时发现并表达购买意愿。",
+      "quote": "那还有一个叫完美病人的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 110.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 110.918
+      }
+    },
+    {
+      "title": "恐龙庇护所",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "儿子坚持购买的恐龙题材书籍。",
+      "quote": "我儿子非要买买个什么恐龙庇护所",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 124.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 124.23
+      }
+    }
+  ]
+}

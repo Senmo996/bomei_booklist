@@ -1,0 +1,587 @@
+{
+  "bvid": "BV1VCthzaEL4",
+  "title": "超长推理复盘｜7月25本，最被低估的一套作品。",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-08-09",
+  "pubdate": 1754747291,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 696,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "折断的龙骨",
+      "author": "米泽穗信",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一，幻想设定与扎实的逻辑推理结合出色。",
+      "quote": "让我看完之后反复品味，越想越喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 17.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 73.254
+      }
+    },
+    {
+      "title": "可燃物",
+      "author": "米泽穗信",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "读完后想找一本好看的米泽作品洗洗眼睛。",
+      "quote": "看完可燃物之后，莫名的想看一本好看的米泽洗洗眼睛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 17.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 17.542
+      }
+    },
+    {
+      "title": "某《小仓日记》传",
+      "author": "松本清张",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "本月第二，人物传记写得极好，小人物的命运令人感动。",
+      "quote": "但是看完了只想打五星的感觉吗？就是只感叹他写的太好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 89.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 111.91
+      }
+    },
+    {
+      "title": "怒",
+      "author": "吉田修一",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第三，关于信任的探讨在最后打动了自己。",
+      "quote": "直到倒数第二页，我都没有很喜欢他，但是后来还是被感动了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 150.886
+      }
+    },
+    {
+      "title": "小说家与夜的分界线",
+      "author": "山白朝子",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最大惊喜，七篇小说家故事构思有趣，结尾有冲击力。",
+      "quote": "本月最惊喜的一部作品，小说家与夜的分界线",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 176.582
+      }
+    },
+    {
+      "title": "死亡卡巴莱",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "人物难辨，布局粗糙，诡计老套，结构混乱，阅读体验极差。",
+      "quote": "但这本书真的是这个月阅读体验最差的一本了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 210.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 298.982
+      }
+    },
+    {
+      "title": "破碎的杀意",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "故事流畅有趣，但诡计平平，几乎没有诡计可言。",
+      "quote": "故事是流畅完整的，嗯，但故事读是有趣好玩的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 312.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 331.462
+      }
+    },
+    {
+      "title": "死前留言",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "解答随意，后续短篇简单，明确劝退非铁粉。",
+      "quote": "后面的小故事都属于一分钟太暗的水准，非铁粉误入",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 348.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 361.158
+      }
+    },
+    {
+      "title": "毒巧克力命案",
+      "author": "安东尼·伯克莱",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "复读依然很喜欢，但认为此次版本翻译不及吉林版。",
+      "quote": "这个是复看的一部作品，复看依旧很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 371.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 371.206
+      }
+    },
+    {
+      "title": "咖喱的女神",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "同名篇叙述诡计不错，余味悠长，末篇尤其出色。",
+      "quote": "最后关于咖喱的味道的余味非常悠长",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 381.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 381.03
+      }
+    },
+    {
+      "title": "金瓶梅事件",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为古典名作推理化的尝试效果欠佳，仅勇气可嘉。",
+      "quote": "这部作品只能说勇气可嘉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 396.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 396.998
+      }
+    },
+    {
+      "title": "水浒传",
+      "author": "施耐庵",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《金瓶梅事件》的原作渊源时提及。",
+      "quote": "水浒传同人作的同人作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 396.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 396.998
+      }
+    },
+    {
+      "title": "天黑请换人查案",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "七分",
+      "reason": "整体平稳，亮点有限，对脑死亡的探讨相对精彩。",
+      "quote": "七分吧，没有什么不好，但是也没有特别好看的点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 407.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 407.814
+      }
+    },
+    {
+      "title": "一朵桔梗花",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "高度肯定作品本身，尤其赞赏新版和歌翻译的韵律与还原度。",
+      "quote": "内容不必多说，连城风神的一笔",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 425.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 439.878
+      }
+    },
+    {
+      "title": "宵待草夜情",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与《一朵桔梗花》相比，个人更喜欢这部作品。",
+      "quote": "当然我还是更喜欢肖菜草夜情啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 439.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 439.878
+      }
+    },
+    {
+      "title": "复眼",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "年度阅读难度最高，局部逻辑能懂，整体关系难以理清。",
+      "quote": "本年度阅读难度最高最复杂的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 496.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 496.55
+      }
+    },
+    {
+      "title": "夏日烟火他的幽灵",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢少年少女告别的故事，离别与遗憾令人感触很深。",
+      "quote": "这本依旧不是推理小说，但是我非常喜欢这本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 527.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 527.974
+      }
+    },
+    {
+      "title": "9月底事件",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "雪地无足迹诡计中规中矩，比较容易猜，涉及其他作品泄底。",
+      "quote": "中规中矩比较好猜的雪地无足迹轨迹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 550.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 550.534
+      }
+    },
+    {
+      "title": "铁笼之谜",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举其他作品中被严重泄底的书目时提及。",
+      "quote": "比较严重的谢底就是呃卡尔的铁龙之谜和荷兰鞋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 550.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 550.534
+      }
+    },
+    {
+      "title": "荷兰鞋之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举其他作品中被严重泄底的书目时提及。",
+      "quote": "卡尔的铁龙之谜和荷兰鞋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 550.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 550.534
+      }
+    },
+    {
+      "title": "盲人与狗",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "复读作品，新版排版和装帧改善，阅读更加通畅。",
+      "quote": "排版和装帧比上一版好很多",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 570.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 570.342
+      }
+    },
+    {
+      "title": "孤岛凶案",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "《十一字杀人》再版，新书名更好，作品本身毫无亮点。",
+      "quote": "早期的东叔一板一眼，但也毫无亮点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 580.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 580.71
+      }
+    },
+    {
+      "title": "第七个囚禁者",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "因他人四星推荐而阅读，自己不太喜欢。",
+      "quote": "但是我不太喜欢那一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 590.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 590.438
+      }
+    },
+    {
+      "title": "套娃之夜",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "整体颇有趣，尤其喜欢第二篇的形式和内容。",
+      "quote": "第二篇超级有趣，无论是形式还是内容",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 599.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 599.142
+      }
+    },
+    {
+      "title": "横道世之介",
+      "author": "吉田修一",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "青春故事纯真美好，尤其欣赏过程中蕴含的美好。",
+      "quote": "青春小说它是非常纯真美好的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 612.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 612.198
+      }
+    },
+    {
+      "title": "黑珍珠",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "整体水准普通，比较喜欢其中一篇。",
+      "quote": "水准普通，我比较喜欢里面有一篇叫被审判的女人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 631.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 631.59
+      }
+    },
+    {
+      "title": "X的故事",
+      "author": "蔡骏",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "开头不错，但篇幅很短，结尾令人失望。",
+      "quote": "只能说蔡俊写的开头是挺不错的，但是结尾真的是",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 641.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 641.382
+      }
+    },
+    {
+      "title": "都市传说",
+      "author": "朱川凑人",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "初读朱川凑人，整体不太合口味，仅喜欢其中一篇。",
+      "quote": "莫名不怎么戳我喜欢其中的一篇就叫做昨日公园",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 657.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 657.574
+      }
+    },
+    {
+      "title": "共犯",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "称其为社会派短篇教科书，每篇都非常好看。",
+      "quote": "因为每一篇都非常好看，非常喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 668.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 670.534
+      }
+    },
+    {
+      "title": "三色猫试映会",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "三人一猫的组合深入人心，阅读轻松欢乐，喜欢该系列。",
+      "quote": "看见他们就会很很欢乐。我还是嗯挺喜欢这个系列的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 685.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 685.094
+      }
+    }
+  ]
+}

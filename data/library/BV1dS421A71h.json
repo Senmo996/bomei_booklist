@@ -1,0 +1,416 @@
+{
+  "bvid": "BV1dS421A71h",
+  "title": "第二弹！推理书籍大开箱～绝美",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-02-25",
+  "pubdate": 1708798915,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 611,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "希波克拉底的誓言",
+      "author": "中山七里",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为补齐作者的简体作品购入，尚待读。",
+      "quote": "然后我只缺这一本了，我就买回来看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 28.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 32.742
+      }
+    },
+    {
+      "title": "大唐狄公案·断案集",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱第二集分册，盛赞整套装帧，案件尚未评价。",
+      "quote": "断案集。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 61.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 61.382
+      }
+    },
+    {
+      "title": "大唐狄公案·朝云观",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱第二集分册，盛赞整套装帧，案件尚未评价。",
+      "quote": "招云关。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 62.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 62.822
+      }
+    },
+    {
+      "title": "大唐狄公案·红楼案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱第二集分册，盛赞整套装帧，案件尚未评价。",
+      "quote": "红楼案。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 64.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 64.838
+      }
+    },
+    {
+      "title": "大唐狄公案·漆屏案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱第二集分册，盛赞整套装帧，案件尚未评价。",
+      "quote": "批评呀。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 66.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 66.662
+      }
+    },
+    {
+      "title": "大唐狄公案·玉珠案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱第二集分册，盛赞整套装帧，案件尚未评价。",
+      "quote": "玉之外。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 68.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 68.102
+      }
+    },
+    {
+      "title": "幻影女子",
+      "author": "康奈尔·伍里奇",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "被故事设定吸引而购入，尚未读过该作者作品。",
+      "quote": "这个情节是非常吸引我。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 192.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 225.862
+      }
+    },
+    {
+      "title": "人鱼",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读过关联作品后准备补读，对女主有好感。",
+      "quote": "所以想尽快的把这个来看一下，补一下吧。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 259.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 277.574
+      }
+    },
+    {
+      "title": "宽恕之城",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读，介绍其与《人鱼》的故事关联。",
+      "quote": "所以我已经看了宽恕之城",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 261.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 269.542
+      }
+    },
+    {
+      "title": "谁杀了罗杰·艾克罗伊德？",
+      "author": "皮埃尔·巴亚",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因对推理评论感兴趣购入，提醒封底涉及剧透。",
+      "quote": "所以就把这个也收过来看一看吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 298.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 339.494
+      }
+    },
+    {
+      "title": "罗杰疑案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍评论书的研究对象，特意避免泄底。",
+      "quote": "就是阿加莎的罗杰遗案里的罗杰",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 308.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 308.07
+      }
+    },
+    {
+      "title": "推理大无限",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的推理评论或工具书。",
+      "quote": "之前看了那个推理大无线和推理试点嘛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 331.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 331.558
+      }
+    },
+    {
+      "title": "推理试点",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的推理评论或工具书。",
+      "quote": "之前看了那个推理大无线和推理试点嘛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 331.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 331.558
+      }
+    },
+    {
+      "title": "将死未死的青",
+      "author": "乙一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "未读旧版《濒死之绿》，觉得新版译名清新好听。",
+      "quote": "我是觉得这个艺名挺好听的",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 346.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 359.078
+      }
+    },
+    {
+      "title": "迷宫中的人",
+      "author": "多纳托·卡瑞西",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因喜欢作者此前作品而购入，尚未评价。",
+      "quote": "我就把这一本也入了迷宫中的人。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 375.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 400.998
+      }
+    },
+    {
+      "title": "罪恶捕手",
+      "author": "多纳托·卡瑞西",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "惊叹于复杂的情节与布局，认为最终逆转漂亮。",
+      "quote": "因为那本书最后的逆转还是做的蛮漂亮的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 376.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 400.998
+      }
+    },
+    {
+      "title": "虚实妖怪百物语",
+      "author": "京极夏彦",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "以千余页读了三天来对比《罪恶捕手》的阅读耗时。",
+      "quote": "叙事妖怪1000多页，也就是读了3天",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 388.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 388.23
+      }
+    },
+    {
+      "title": "罪恶捕手：恶童医院",
+      "author": "多纳托·卡瑞西",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "询问读过的观众这本书水准如何。",
+      "quote": "那本书水准怎么样呢？",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 409.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 409.606
+      }
+    },
+    {
+      "title": "紫云",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱《大唐狄公案》第三集中的一册。",
+      "quote": "第三集的一本叫紫云。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 430.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 430.406
+      }
+    },
+    {
+      "title": "千年图书馆",
+      "author": "北山猛邦",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7分左右",
+      "reason": "奇幻设定与浪漫故事令人难忘，部分解谜有缺憾。",
+      "quote": "千年图书馆，这本书我是比较推荐的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 455.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 455.974
+      }
+    },
+    {
+      "title": "我们偷走星座的理由",
+      "author": "北山猛邦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《千年图书馆》比较，个人更喜欢后者。",
+      "quote": "我们到走星座的理由，我个人更喜欢这一本。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 495.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 495.334
+      }
+    }
+  ]
+}

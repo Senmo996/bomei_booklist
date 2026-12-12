@@ -1,0 +1,682 @@
+{
+  "bvid": "BV1BCzHYhEHG",
+  "title": "不沉浸式开箱｜每本书都伴随着我的碎碎念！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-11-30",
+  "pubdate": 1732980433,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 744,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "木偶的恨意",
+      "author": "米歇尔·普西",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "人物、剧情和诡计反转都非常优秀，难得的欧美新本格。",
+      "quote": "这个是我这个月非常推荐的一本作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 10.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 66.342
+      }
+    },
+    {
+      "title": "黑色睡莲",
+      "author": "米歇尔·普西",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因喜欢作者的另一部作品而计划继续阅读。",
+      "quote": "我之后也会继续读它的黑色睡莲",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 57.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 57.574
+      }
+    },
+    {
+      "title": "突然取消的游泳课",
+      "author": "知念实希人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "谜题有趣，挑战读者的形式很适合中小学生。",
+      "quote": "家里有小学生或者初中生的都可以考虑入这一套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 175.398
+      }
+    },
+    {
+      "title": "操场上的麦田怪圈",
+      "author": "知念实希人",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "雪地无足迹谜题有趣，适合中小学生参与推理。",
+      "quote": "这个书还是非常强的一套儿童推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 175.398
+      }
+    },
+    {
+      "title": "会动的乌龟铜像",
+      "author": "知念实希人",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "铜像移动谜题有趣，喜欢挑战读者的设计。",
+      "quote": "我个人还是非常喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 175.398
+      }
+    },
+    {
+      "title": "ABC谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍儿童推理书中主人公阅读的作品时提及。",
+      "quote": "比如说ABC谋杀案呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 163.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.142
+      }
+    },
+    {
+      "title": "血字的研究",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍儿童推理书附带的经典阅读书目时提及。",
+      "quote": "学字的研究最后一案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 163.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.142
+      }
+    },
+    {
+      "title": "最后一案",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍儿童推理书附带的经典阅读书目时提及。",
+      "quote": "最后一案还会介绍到到底适合哪个年龄段",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 163.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.142
+      }
+    },
+    {
+      "title": "再见，黑鸟",
+      "author": "伊坂幸太郎",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "凑单购入此前没有收藏的作品，谈到书籍品相。",
+      "quote": "再见黑鸟，这边我是没有的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 298.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 298.246
+      }
+    },
+    {
+      "title": "W的悲剧",
+      "author": "夏树静子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "暴风雪山庄故事另藏诡计，认可作品整体水准。",
+      "quote": "这四本其实水准都还是不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 304.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 395.558
+      }
+    },
+    {
+      "title": "蒸发",
+      "author": "夏树静子",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与另外三部作品一并肯定，认为水准不错。",
+      "quote": "这四本其实水准都还是不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 304.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 395.558
+      }
+    },
+    {
+      "title": "有人不见了",
+      "author": "夏树静子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "致敬《无人生还》的作品，认为整体水准不错。",
+      "quote": "这四本其实水准都还是不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 304.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 395.558
+      }
+    },
+    {
+      "title": "天使在消失",
+      "author": "夏树静子",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作者的成名作之一，认可作品整体水准。",
+      "quote": "天使在消失也是他的一个成名作啊，这四本其实水准都还是不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 304.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 395.558
+      }
+    },
+    {
+      "title": "看不见的脸",
+      "author": "夏树静子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，因作者另外两部作品令人失望而失去兴趣。",
+      "quote": "我就对他失望了，不想看看不见的脸了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 322.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 362.502
+      }
+    },
+    {
+      "title": "M的悲剧",
+      "author": "夏树静子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "读后失望，认为水准基本达不到及格线。",
+      "quote": "M的悲剧和C的悲剧都不是很好看，基本达不到及格的分数",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 322.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 347.686
+      }
+    },
+    {
+      "title": "C的悲剧",
+      "author": "夏树静子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "读后失望，认为水准基本达不到及格线。",
+      "quote": "M的悲剧和C的悲剧都不是很好看，基本达不到及格的分数",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 322.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 347.686
+      }
+    },
+    {
+      "title": "与手枪的不幸相遇",
+      "author": "夏树静子",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谈及作者作品的封面装帧未成系列时提到。",
+      "quote": "与手枪的不幸相遇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 347.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 347.686
+      }
+    },
+    {
+      "title": "第三个女人",
+      "author": "夏树静子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谈及作者作品的封面装帧未成系列时提到。",
+      "quote": "第三个女人跟这个是不成系列的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 347.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 347.686
+      }
+    },
+    {
+      "title": "无人生还",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《有人不见了》致敬的原作时提及。",
+      "quote": "无人生还的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 395.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 395.558
+      }
+    },
+    {
+      "title": "Z的悲剧",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入函套版和普通版，介绍排除法推理特点。",
+      "quote": "在悲剧系列里面算是不太受宠的一本吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 410.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 424.454
+      }
+    },
+    {
+      "title": "X的悲剧",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱《Z的悲剧》时提到此前已购入。",
+      "quote": "这个呢XY我也都入了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 410.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 410.406
+      }
+    },
+    {
+      "title": "Y的悲剧",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱《Z的悲剧》时提到此前已购入。",
+      "quote": "这个呢XY我也都入了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 410.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 410.406
+      }
+    },
+    {
+      "title": "爱丽丝梦境事件",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "四星",
+      "reason": "考虑创作年代，肯定梦境与现实双线交织的超前创意。",
+      "quote": "我把它勾成了一个四星，真的很厉害啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 424.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 510.598
+      }
+    },
+    {
+      "title": "爱丽丝罪恶奇境",
+      "author": "早坂吝",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对比爱丽丝题材推理作品的出版年代时提及。",
+      "quote": "爱丽丝罪恶奇境出版于2016年",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 516.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 516.166
+      }
+    },
+    {
+      "title": "谋杀爱丽丝",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对比梦境与现实双线创意及出版年代时提及。",
+      "quote": "小林泰三的萌杀爱丽丝出版于2013年",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 523.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 523.046
+      }
+    },
+    {
+      "title": "下一个家",
+      "author": "栉木理宇",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因对作者感兴趣而购入，提醒书源较少。",
+      "quote": "喜欢致木鲤语的小伙伴可以尽快的去看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 540.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 553.99
+      }
+    },
+    {
+      "title": "死刑之病",
+      "author": "栉木理宇",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "近期读过的同作者作品，引发对作者的兴趣。",
+      "quote": "因为我新看了他的死刑之病",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 540.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 540.838
+      }
+    },
+    {
+      "title": "老疯",
+      "author": "栉木理宇",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的同作者作品时提及，书名存疑。",
+      "quote": "之前还看过他老风",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 540.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 540.838
+      }
+    },
+    {
+      "title": "虚拟战争",
+      "author": "薛西斯",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因口碑较高而长期寻找，终于以合适价格购入。",
+      "quote": "这个是我蹲了比较久的一本书了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 571.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 571.078
+      }
+    },
+    {
+      "title": "不等边三角形",
+      "author": "内田康夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "凑单购入，提醒读者作者风格较古早，勿盲目购买。",
+      "quote": "大家也不要盲目的去入，因为你不一定会喜欢他",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 596.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 596.262
+      }
+    },
+    {
+      "title": "神苦乐岛",
+      "author": "内田康夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "凑单购入，提醒读者作者风格较古早，勿盲目购买。",
+      "quote": "大家也不要盲目的去入，因为你不一定会喜欢他",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 596.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 596.262
+      }
+    },
+    {
+      "title": "雪人",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到粉丝赠送的带腰封签名版本，补齐收藏。",
+      "quote": "粉丝宝贝就给我借了一本带妖的雪人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 623.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 623.334
+      }
+    },
+    {
+      "title": "幻想天外 第一卷（上）",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱社刊，介绍第一卷上下册，具体卷次存疑。",
+      "quote": "第一卷上和下是幻之公给你设的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 699.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 699.494
+      }
+    },
+    {
+      "title": "幻想天外 第一卷（下）",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱社刊，介绍第一卷上下册，具体卷次存疑。",
+      "quote": "第一卷上和下是幻之公给你设的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 699.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 699.494
+      }
+    },
+    {
+      "title": "幻想天外 第二卷",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍社刊时提及，随后改口第一卷上下册，卷次存疑。",
+      "quote": "幻想天外第一卷和第二卷",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 699.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 699.494
+      }
+    }
+  ]
+}

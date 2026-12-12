@@ -1,0 +1,49 @@
+{
+  "bvid": "BV1Uy411e7iN",
+  "title": "泄底讨论｜不看猜猜我有多爱你，就没有真正读懂骤雨",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-07-27",
+  "pubdate": 1722075323,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 351,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "猜猜我有多爱你",
+      "author": "山姆·麦克布雷尼",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为解读《骤雨》中的绘本梗而复述故事，未单独评价绘本。",
+      "quote": "为什么这个时候就要说到这个绘本了，叫猜猜我有多爱你",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 169.574
+      }
+    },
+    {
+      "title": "骤雨",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8分，五星推荐",
+      "reason": "时间线清晰，人物塑造成功，绘本梗令感情线格外动人。",
+      "quote": "所以我最后我还是给了他一个五星的一个推荐",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 330.63
+      }
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "bvid": "BV1xETy6WEDA",
+  "title": "雷中之王！怎么有这么雷人的推理小说啊，堪比年度黑榜提前到来～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-07-05",
+  "pubdate": 1783234834,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 543,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "黄铜判决",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "提前锁定年榜，法庭辩论和人物塑造极其出色。",
+      "quote": "这又是一本提前锁定了我年榜的选手",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 16.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 18.15
+      }
+    },
+    {
+      "title": "犹大之窗",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "法庭辩论足以媲美《黄铜判决》的教科书级表现。",
+      "quote": "能与之媲美的只有犹达之窗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 58.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 58.182
+      }
+    },
+    {
+      "title": "灰姑娘谜局",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "四星半",
+      "reason": "童话改编形式新颖，细节伏笔丰富，结尾惊喜十足。",
+      "quote": "这本书可以打到一个四星半",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 92.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 97.318
+      }
+    },
+    {
+      "title": "混凝土里的金发女郎",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "悬念保持出色，追凶与法庭辩论双线节奏极佳。",
+      "quote": "追凶和法庭辩论双线交错，节奏拉得棒极了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 129.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 149.318
+      }
+    },
+    {
+      "title": "石球城杀人事件",
+      "author": "北山猛邦",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "密室诡计漏洞很多，但找漏洞很欢乐，建议四本连读。",
+      "quote": "建议大家这四本书可以进行一个连读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 170.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 306.374
+      }
+    },
+    {
+      "title": "螺旋塔事件",
+      "author": "孙国栋",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "密室诡计极其离谱，却带来独特的欢乐阅读体验。",
+      "quote": "我觉得雷是真的，但我喜欢看也是真的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 174.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 257.478
+      }
+    },
+    {
+      "title": "云雷岛",
+      "author": "孙国栋",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "诡计脑洞离奇，阅读过程令人捧腹，建议连读。",
+      "quote": "嘎嘎乐就是我乐的满床打滚",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 174.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 275.27
+      }
+    },
+    {
+      "title": "纯白如雪",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "诡计堪称雷中之王，但非常难忘，仍建议体验。",
+      "quote": "他虽然是雷的，但我还是觉得可以看一看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 174.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 319.974
+      }
+    },
+    {
+      "title": "第二枪",
+      "author": "安东尼·伯克莱",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "3.5星",
+      "reason": "短小有趣且具有实验性，部分玩笑略显恶趣味。",
+      "quote": "除此之外我觉得还好，所以我会达到1个3.5星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 336.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 352.134
+      }
+    },
+    {
+      "title": "达·芬奇密码",
+      "author": "丹·布朗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "宗教艺术元素不枯燥，字谜难度适中，一口气读完。",
+      "quote": "阅读体验是非常好的，我是一口气就读完的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 365.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 365.574
+      }
+    },
+    {
+      "title": "请记得乐园",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "推理成分很少，不符合个人阅读偏好。",
+      "quote": "这本书其实没有什么推理，它不是我喜欢的那个类型",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 384.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 385.734
+      }
+    },
+    {
+      "title": "环界1：铃",
+      "author": "铃木光司",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "谜面惊悚感十足，整体节奏特别快。",
+      "quote": "第一本和第二本这个系列我还是喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 395.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 424.006
+      }
+    },
+    {
+      "title": "环界2：螺旋",
+      "author": "铃木光司",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "恐怖中融入科幻，对病毒设定的推断颇有趣味。",
+      "quote": "第一本和第二本这个系列我还是喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 410.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 424.006
+      }
+    },
+    {
+      "title": "环界3：环",
+      "author": "铃木光司",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "想象力惊人，但科幻设定难以理解，个人觉得普通。",
+      "quote": "但是我个人就觉得普通",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 429.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 438.182
+      }
+    },
+    {
+      "title": "环界4：新生",
+      "author": "铃木光司",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "前三本的番外，整体比较平淡。",
+      "quote": "这本书就是前面三本书的一个番外，嗯，比较平淡",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 450.342
+      }
+    },
+    {
+      "title": "亲爱的大福",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "日常推理不合个人口味，读完后几乎没有印象。",
+      "quote": "这个确实嗯不太是我的菜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 459.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 459.334
+      }
+    },
+    {
+      "title": "天使降临之塔",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "建筑诡计中规中矩，前半段缓慢，后半段有所改善。",
+      "quote": "这是一个中规中矩的建筑轨迹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 468.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 468.55
+      }
+    },
+    {
+      "title": "游园惊梦",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "民国梨园背景，故事趣味胜过诡计。",
+      "quote": "故事有意思，更胜诡迹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 476.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 476.55
+      }
+    },
+    {
+      "title": "土楼杀人事件",
+      "author": "青稞",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "建筑诡计复杂却不够出挑，阅读感受有些无聊。",
+      "quote": "我觉得是有点点无聊的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 485.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 495.398
+      }
+    },
+    {
+      "title": "日月星山事件",
+      "author": "青稞",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比此前两本有趣，有些笑点，但爱情戏偏多且诡计撞梗。",
+      "quote": "看起来还是略略开心的。但是呢这本书的轨迹有一点点撞梗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 518.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 531.142
+      }
+    },
+    {
+      "title": "钟塔杀人事件",
+      "author": "青稞",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为此前读过的作品提及，趣味性不及本次阅读的新作。",
+      "quote": "还有之前看的那个中台有意思多了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 518.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 518.758
+      }
+    }
+  ]
+}

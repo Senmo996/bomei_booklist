@@ -1,0 +1,359 @@
+{
+  "bvid": "BV1HvRDYWELe",
+  "title": "baka推理？3月月度复盘来了，本月15本！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-04-05",
+  "pubdate": 1743815045,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 586,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "怪屋谜案2",
+      "author": "雨穴",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "平面图推理环环相扣，两套解答都令人惊叹。",
+      "quote": "当之无愧的神奇之书，嗯，非常推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 12.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 60.742
+      }
+    },
+    {
+      "title": "维度",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "四条故事线交织巧妙，适合科幻和推理爱好者。",
+      "quote": "比较推荐喜欢科幻啊，喜欢推理的小伙伴来看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 93.414
+      }
+    },
+    {
+      "title": "繁华将世",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "远超预期，文笔浓烈凝练，伏笔和掩护巧妙。",
+      "quote": "那总体我还是比较推荐这本书的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 110.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 155.238
+      }
+    },
+    {
+      "title": "为了华丽的没落",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "阅读过程欢乐，多重解答令人折服，是本月最大惊喜。",
+      "quote": "看得我脱帽致敬，非常推荐大家看这本书啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 168.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 201.51
+      }
+    },
+    {
+      "title": "三崎黑鸟馆白鸟馆连续密室杀人",
+      "author": "仓阪鬼一郎",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "完全不对个人胃口，为无聊诡计牺牲了可读性。",
+      "quote": "我是一点都不喜欢他",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 222.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.398
+      }
+    },
+    {
+      "title": "白马山庄谜案",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍童谣字谜、密室和多重解答，肯定早期创作诚意。",
+      "quote": "早期的东野呢可以看出他对本革的一个诚意",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 246.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 246.726
+      }
+    },
+    {
+      "title": "柠檬与杀人狂",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "虽然宣传元素齐全，但人物极端扭曲，读感不佳。",
+      "quote": "但你要是觉得有了这些元素，就是好看的书，那就大错特错了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 268.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 283.526
+      }
+    },
+    {
+      "title": "遗物整理师",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "记录孤独死现场，逼真的模型与真实经历令人震撼。",
+      "quote": "正是因为真实，它才让人震撼",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 295.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 354.918
+      }
+    },
+    {
+      "title": "吸血狗不会叫扰",
+      "author": "市川忧人",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "四星",
+      "reason": "前期流畅，解答冗长，设定出现太晚，因封面加星。",
+      "quote": "我还是给他加了一星，给了一个四星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 354.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 394.086
+      }
+    },
+    {
+      "title": "蓝玫瑰不会安眠",
+      "author": "市川忧人",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为同系列作品比较，认为不及本月读的这一本。",
+      "quote": "我觉得是比蓝玫瑰要好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 371.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 371.846
+      }
+    },
+    {
+      "title": "2024年中国悬疑推理小说精选",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "全程皱眉，备受称赞的篇目也让人困倦或觉得离奇。",
+      "quote": "全程皱眉读完了一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 414.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 414.95
+      }
+    },
+    {
+      "title": "死神广播",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回忆曾在这本书里看到类似的离奇剧情。",
+      "quote": "我印象里好像在死神广播里也看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 435.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 435.878
+      }
+    },
+    {
+      "title": "宛如碧风吹过",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "七分",
+      "reason": "案件有趣却写得平淡，阅读时昏昏欲睡。",
+      "quote": "这也是一个七分的作品吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 454.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 454.79
+      }
+    },
+    {
+      "title": "避难所终末杀人",
+      "author": "三津田信三",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "因设定类似《方舟》而阅读，读后极度失望。",
+      "quote": "因为我相信他绝不会写出更差的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 488.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 488.806
+      }
+    },
+    {
+      "title": "方舟",
+      "author": "夕木春央",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《避难所终末杀人》的设定类比提及。",
+      "quote": "这个设定是跟方舟很类似很类似的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 488.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 488.806
+      }
+    },
+    {
+      "title": "掟上今日子的备忘录",
+      "author": "西尾维新",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍遗忘侦探与盗窃案件，觉得最后的连案浪漫。",
+      "quote": "那最后一个连案比较浪漫啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 512.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 514.726
+      }
+    },
+    {
+      "title": "海昏",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "刘贺的经历颇具传奇性，但历史类书籍不合个人口味。",
+      "quote": "但是历史类的书籍可能真的不太适合我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 545.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 560.774
+      }
+    },
+    {
+      "title": "七个会议",
+      "author": "池井户润",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "写得很好，职场人士必读，推理元素较弱。",
+      "quote": "职场打工人社处必读书目，嗯，他写的还是非常好的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 567.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 567.366
+      }
+    }
+  ]
+}

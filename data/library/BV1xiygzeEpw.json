@@ -1,0 +1,149 @@
+{
+  "bvid": "BV1xiygzeEpw",
+  "title": "欧美悬疑真实测评｜从夯到拉-推荐&避雷",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-11-22",
+  "pages": [
+    {
+      "page": 1,
+      "duration": 333,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "都是她的错",
+      "author": "安德烈娅·马拉",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "顶级",
+      "reason": "这期最看好的一本。易读、反转强，吸引力主要来自悬疑，而非逻辑推演。",
+      "quote": "总体的评级我会给到一个顶级",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 17.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.942
+      }
+    },
+    {
+      "title": "只剩你一个",
+      "author": "赖利·萨杰",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比《都是她的错》的反转风格。",
+      "quote": "有一点点类似只剩你一个的那种感觉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 31.846
+      }
+    },
+    {
+      "title": "读心谜咒",
+      "author": "约翰·韦尔登",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "顶级",
+      "reason": "古典本格结合现代刑侦，剧情紧凑，感情线分寸恰当。",
+      "quote": "总体上还是可以达到一个顶级",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 54.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 80.87
+      }
+    },
+    {
+      "title": "傀儡杀意",
+      "author": "M.W.克雷文",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "人上人",
+      "reason": "读起来轻松，结尾的抉择有看点，反转和推理并非强项。",
+      "quote": "我觉得这本书还是可以值得一看的",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 107.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 122.95
+      }
+    },
+    {
+      "title": "凶手就在聊天记录中",
+      "author": "珍妮丝·哈利特",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "NPC",
+      "reason": "推理性强，但人物多，梳理邮件中的信息差很费力。她认为喜欢这种形式的读者可能很享受。",
+      "quote": "可能喜欢这个风格的人会很喜欢，但是我不喜欢这个风格",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 146.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 254.694
+      }
+    },
+    {
+      "title": "相之手",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比《凶手就在聊天记录中》的阅读难度。",
+      "quote": "完全不输相之手",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 159.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 159.494
+      }
+    },
+    {
+      "title": "植物学家的致意",
+      "author": "M.W.克雷文",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "？",
+      "reason": "反转冲击大，但对解答和推理性有保留；04:58 的画面总评为问号，未明确劝退。",
+      "quote": "他推理性。如果你说他有的话，嗯，总之它不是一个古典本格的一个作品",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 269.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 315.206
+      }
+    }
+  ]
+}

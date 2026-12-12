@@ -1,0 +1,207 @@
+{
+  "bvid": "BV1sw411J73k",
+  "title": "一月推理书籍开箱 第二弹",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-14",
+  "pubdate": 1705164603,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 349,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "金色梦乡",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "初读时毫不犹豫给出五星，认为非常值得重读。",
+      "quote": "但是当时看完的时候毫不犹豫打出了一个五行",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 14.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 31.622
+      }
+    },
+    {
+      "title": "相亲中毒",
+      "author": "秋吉理香子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢相亲题材，很期待阅读，但对作品水准尚无把握。",
+      "quote": "我肯定会很爱读水准不一定有保障吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 55.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 79.462
+      }
+    },
+    {
+      "title": "亡者在放学后归来",
+      "author": "秋吉理香子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍的校园推理作品，篇幅较短。",
+      "quote": "是说是新生代校园推理代表作，也是很薄的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 55.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 79.462
+      }
+    },
+    {
+      "title": "迷路庄的惨剧",
+      "author": "横沟正史",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "原有藏书品相不佳，重新购入品相较好的版本。",
+      "quote": "一个就是麋鹿庄的惨剧，横沟正史的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 105.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 105.542
+      }
+    },
+    {
+      "title": "恶魔的拍球歌",
+      "author": "横沟正史",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾收藏时提到这本书的品相也不太好。",
+      "quote": "恶魔的拍球歌应该是那本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 122.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 122.726
+      }
+    },
+    {
+      "title": "寒鸦女郎",
+      "author": "杰克·福翠尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推理启蒙读物，建议感兴趣者选读，但认为人物较符号化。",
+      "quote": "伙伴可以读买一本寒寒鸦女郎看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 138.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 233.702
+      }
+    },
+    {
+      "title": "逃出13号牢房",
+      "author": "杰克·福翠尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是非常经典的越狱故事，初读十分过瘾。",
+      "quote": "非常好，非常经典的一个越狱的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 184.582
+      }
+    },
+    {
+      "title": "外科医生",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未读过作者作品，准备从这部系列首作开始。",
+      "quote": "所以我就先从这一本开始看起",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 271.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 282.854
+      }
+    },
+    {
+      "title": "写给孩子的野生鸟类大百科",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为宝宝购入的鸟类科普读物。",
+      "quote": "一个是写给孩子的野生鸟类大百科",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 325.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 325.606
+      }
+    },
+    {
+      "title": "DK自然双语词汇1000",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为宝宝购入的双语读物，打算当作图片书看。",
+      "quote": "但是咱不走计娃路线，就当看图片玩吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 325.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 333.958
+      }
+    }
+  ]
+}

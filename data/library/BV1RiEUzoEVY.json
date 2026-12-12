@@ -1,0 +1,340 @@
+{
+  "bvid": "BV1RiEUzoEVY",
+  "title": "【互动高光】国产推理小说推荐与签名活动",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-05-19",
+  "pubdate": 1747612540,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 478,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "西游记",
+      "author": "陈渐",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "希望大家支持，认为是非常好的作品。",
+      "quote": "我希望大家能够支持一下，这都是我觉得非常好的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 74.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 74.534
+      }
+    },
+    {
+      "title": "女神",
+      "author": "王稼骏",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为作者成就被低估，明确推荐此作。",
+      "quote": "我就推荐女神了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 99.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 99.526
+      }
+    },
+    {
+      "title": "金木花园",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "介绍新生代作家时建议大家关注。",
+      "quote": "金木花园我觉得都大家都可以关注一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 114.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 114.47
+      }
+    },
+    {
+      "title": "谜托邦4：故事新编",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为收录的案件也很不错。",
+      "quote": "弥多邦四故事新编里面，它的那个案子也很不错啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 146.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 223.494
+      }
+    },
+    {
+      "title": "谜托邦3：设定系",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐国产设定系合集，尤其喜欢末篇的核心诡计。",
+      "quote": "这几天推荐给大家在弥多邦三设定系里面",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 165.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 223.494
+      }
+    },
+    {
+      "title": "幽灵侦探的反向密室",
+      "author": "唐璜",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍设定系合集时讲述这篇短篇的设定。",
+      "quote": "一篇叫幽灵侦探的反向密室",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 179.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 179.174
+      }
+    },
+    {
+      "title": "再见，海的女儿",
+      "author": "唐璜",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "合集里最推荐的一篇，核心诡计非常惊艳。",
+      "quote": "那我最推荐的呢是最后一篇就是唐黄老师的再见海的女儿",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 192.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 192.55
+      }
+    },
+    {
+      "title": "相只手",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用其中的诡计类比《再见，海的女儿》。",
+      "quote": "他没有看过相只手的前提下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 206.15
+      },
+      "evidence": {
+        "page": 1,
+        "start": 206.15
+      }
+    },
+    {
+      "title": "谜托邦1：中国女侦探",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为前两册水准都很不错。",
+      "quote": "这两本的水准也是很不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 223.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 223.494
+      }
+    },
+    {
+      "title": "谜托邦2：我的日常之谜",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为前两册水准都很不错。",
+      "quote": "这两本的水准也是很不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 223.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 223.494
+      }
+    },
+    {
+      "title": "摩天轮",
+      "author": "李海波",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "介绍合集时表示个人比较喜欢这篇作品。",
+      "quote": "我个人比较喜欢李海波老师的这个摩天轮",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 241.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 241.702
+      }
+    },
+    {
+      "title": "无五有香",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍现场可购买的亲签作品时提及。",
+      "quote": "华老师金签的就买无五有香",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 246.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 246.982
+      }
+    },
+    {
+      "title": "侠盗的遗产",
+      "author": "时晨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍华老师及作者可签名的书目时提及。",
+      "quote": "有石珍老师的四本书，侠盗的遗产",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 269.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 435.942
+      }
+    },
+    {
+      "title": "侦探往事",
+      "author": "时晨",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍现场可签名的四本作品时提及。",
+      "quote": "侦探往事这四本是可以做吐签的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 269.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 451.718
+      }
+    },
+    {
+      "title": "水浒猎人",
+      "author": "时晨",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回应武侠创作提问，谈及出版经历及修订可能。",
+      "quote": "但是水浒猎人他可能会再改或者是做一个修订版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 326.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 350.63
+      }
+    },
+    {
+      "title": "重人山事件",
+      "author": "时晨",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "直播结束前列举可提供签名的作品。",
+      "quote": "侠盗的遗产，重人山事件黑妖怪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 435.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 435.942
+      }
+    },
+    {
+      "title": "黑曜馆事件",
+      "author": "时晨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "直播结束前列举可提供签名的作品。",
+      "quote": "侠盗的遗产，重人山事件黑妖怪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 435.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 435.942
+      }
+    }
+  ]
+}

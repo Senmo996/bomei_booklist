@@ -1,0 +1,1784 @@
+{
+  "bvid": "BV1jH4y1N79Q",
+  "title": "【423帮你选书】近期78本推理小说全推荐！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-04-20",
+  "pubdate": 1713551706,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 998,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "名侦探的献祭",
+      "author": "白井智之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "新本格佳作，逻辑扎实，非常值得一看。",
+      "quote": "但是它里面的逻辑还是非常扎实的，值得一看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 28.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 28.39
+      }
+    },
+    {
+      "title": "献给名侦探的甜美死亡",
+      "author": "方丈贵惠",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "龙泉家系列第三作，建议按顺序阅读。",
+      "quote": "龙泉家族第三座建议按系列顺序来阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 42.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 45.958
+      }
+    },
+    {
+      "title": "密室狂乱时代的杀人事件",
+      "author": "鸭崎暖炉",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常优秀，专注于密室成因。",
+      "quote": "非常非常优秀的密室作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 50.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 50.822
+      }
+    },
+    {
+      "title": "密室黄金时代的杀人事件",
+      "author": "鸭崎暖炉",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与续作都很好，两本关联不大。",
+      "quote": "这两本都很好，两本关联不大",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 60.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 64.134
+      }
+    },
+    {
+      "title": "玻璃之锤",
+      "author": "贵志祐介",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为经典密室作品列入推荐书单。",
+      "quote": "玻璃之锤没什么好说的了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 75.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 75.654
+      }
+    },
+    {
+      "title": "希腊棺材之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "逻辑极为缜密，推理读者必看。",
+      "quote": "甚至只要看推理的都一定要看这一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 78.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 78.95
+      }
+    },
+    {
+      "title": "眼球堂谜案",
+      "author": "周木律",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "暴风雪山庄模式，处女作表现水准之上。",
+      "quote": "我觉得在水准之上",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 92.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.814
+      }
+    },
+    {
+      "title": "双月城的惨剧",
+      "author": "加贺美雅之",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "构想宏大，密室精彩，期待不宜过高。",
+      "quote": "他的这个密室还是很精彩的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 101.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 110.214
+      }
+    },
+    {
+      "title": "乱神馆记之蝶梦",
+      "author": "水天一色",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "一直非常喜欢的国产推理，值得一看。",
+      "quote": "我一直非常喜欢的一本国推",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 112.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 117.446
+      }
+    },
+    {
+      "title": "失去过去与未来的犯罪",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "一直强烈推荐的科幻推理。",
+      "quote": "失去过去，未来的犯罪不用多说了，我一直强退的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 135.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 135.654
+      }
+    },
+    {
+      "title": "破烂回收店",
+      "author": "小林泰三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "猎奇恐怖科幻作品中水准更高。",
+      "quote": "破烂回收店水准更高一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 139.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 142.438
+      }
+    },
+    {
+      "title": "药篮块水果毯",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《破烂回收店》并列介绍的猎奇科幻作品。",
+      "quote": "中篇和短篇都是猎奇恐怖科幻这个类型的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 139.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 142.438
+      }
+    },
+    {
+      "title": "毒花束",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "前期铺垫冗长，后期反转不错且有恐怖感。",
+      "quote": "但是后面的反转还是O的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 150.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 152.678
+      }
+    },
+    {
+      "title": "恐怖呢喃",
+      "author": "贵志祐介",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "以虫子和蜘蛛制造生理性恐怖。",
+      "quote": "生理性的恐怖，它有很多虫子和蜘蛛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 159.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 161.158
+      }
+    },
+    {
+      "title": "黑暗之家",
+      "author": "贵志祐介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为心理恐怖作品介绍。",
+      "quote": "黑暗之家，心理性的恐怖",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 164.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 164.294
+      }
+    },
+    {
+      "title": "贪婪之羊",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "个人不太喜欢，因简体版口碑尚可而收录。",
+      "quote": "这个作品其实我不是特别喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 167.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 168.582
+      }
+    },
+    {
+      "title": "黑暗之羊",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为续作提及，个人认为优于前作。",
+      "quote": "我觉得他的续作黑暗这样更好一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 168.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 168.582
+      }
+    },
+    {
+      "title": "老风之母",
+      "author": "栉木理宇",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "前半恐怖描写非常出色，后半推理较弱。",
+      "quote": "前半本书只写了恐怖部分，写的非常非常的好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 178.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 178.822
+      }
+    },
+    {
+      "title": "很久很久以前2",
+      "author": "青柳碧人",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "延续作者一贯风格，认为一定要收。",
+      "quote": "就是他一贯的风格了，没什么好说的，一定要收",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 201.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 201.158
+      }
+    },
+    {
+      "title": "人生副本",
+      "author": "布莱克·克劳奇",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "设定有趣，完成度很不错。",
+      "quote": "它的设定非常的有趣，而且完成度也很不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 207.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 207.782
+      }
+    },
+    {
+      "title": "弹丸论破雾切1",
+      "author": "北山猛邦",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列中个人特别推荐的三册之一。",
+      "quote": "我个人推荐的是第一本第五本和第七本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 248.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 248.166
+      }
+    },
+    {
+      "title": "弹丸论破雾切5",
+      "author": "北山猛邦",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "密室极为精彩，足以列入十大密室。",
+      "quote": "第五本中的密室，绝了，绝对可以称得上是十大密室之一",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 248.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 248.166
+      }
+    },
+    {
+      "title": "弹丸论破雾切7",
+      "author": "北山猛邦",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列中特别推荐的一册，建议看电子版。",
+      "quote": "我个人推荐的是第一本第五本和第七本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 248.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 248.166
+      }
+    },
+    {
+      "title": "少年检阅官",
+      "author": "北山猛邦",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢末日设定，建议先读本书。",
+      "quote": "我一直也很强推的少年检阅观和少女音乐盒",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 267.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 267.046
+      }
+    },
+    {
+      "title": "少女音乐盒",
+      "author": "北山猛邦",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "强推末日设定，建议读完《少年检阅官》再读。",
+      "quote": "我一直也很强推的少年检阅观和少女音乐盒",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 267.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 267.046
+      }
+    },
+    {
+      "title": "千年图书馆",
+      "author": "北山猛邦",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "补充推荐的北山猛邦作品。",
+      "quote": "就是千年图书馆，也是北山蒙放的，也是推荐大家入的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 281.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 281.99
+      }
+    },
+    {
+      "title": "梦中的暗杀者",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "对话烧脑，阅读吃力，庞大构想适合死忠粉。",
+      "quote": "建议小林的死忠粉再入",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 288.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 308.582
+      }
+    },
+    {
+      "title": "气球人",
+      "author": "陈浩基",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "写得非常好的短篇合集。",
+      "quote": "他写的这个气球人写非常非常的好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 311.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.43
+      }
+    },
+    {
+      "title": "六小时后你会死",
+      "author": "高野和明",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "很喜欢这部治愈系短篇连作，尤其推荐女生。",
+      "quote": "我很喜欢。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 319.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 324.614
+      }
+    },
+    {
+      "title": "人类灭绝",
+      "author": "高野和明",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来说明高野和明不同作品的受众差异。",
+      "quote": "比较喜欢他写的什么人类灭绝",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 325.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 325.99
+      }
+    },
+    {
+      "title": "消失的13级台阶",
+      "author": "高野和明",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与治愈系作品作阅读偏好对比。",
+      "quote": "人类灭绝、消失13级台阶的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 325.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 325.99
+      }
+    },
+    {
+      "title": "追诉时效倒计时",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "《第三时效》再版，个人认为是作者短篇最高作。",
+      "quote": "这本书是超级超级强推，它是第三时效在版的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 340.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 340.358
+      }
+    },
+    {
+      "title": "终身验尸官",
+      "author": "横山秀夫",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "《临场》再版，内容可靠，更喜欢旧版封面。",
+      "quote": "恒山秀肤不会让你失望的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 356.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 366.406
+      }
+    },
+    {
+      "title": "永远的仔",
+      "author": "天童荒太",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "五册讲述一个故事的社会派巨作，氛围压抑。",
+      "quote": "社会派剧组，这个一套是五本，是写的一个故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 376.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 376.646
+      }
+    },
+    {
+      "title": "寒夜无声",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是今年读到的最佳国产社会派作品。",
+      "quote": "我我今年读到的最优秀的国推社会派作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 385.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 392.646
+      }
+    },
+    {
+      "title": "那些得不到保护的人",
+      "author": "中山七里",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "社会派写得不错，明确推荐。",
+      "quote": "写的也不错，很推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 400.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 400.998
+      }
+    },
+    {
+      "title": "界限游戏",
+      "author": "中山七里",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为写得太差，明确不推荐。",
+      "quote": "但是界限游戏写的太差",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 400.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 400.998
+      }
+    },
+    {
+      "title": "沉睡的人鱼之家",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人喜欢，虽评价两极分化仍建议辩证阅读。",
+      "quote": "这本书我个人是喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 411.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 412.902
+      }
+    },
+    {
+      "title": "拨开迷雾",
+      "author": "雫井脩介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前已经推荐过的社会派作品。",
+      "quote": "不开迷雾和希希望之嘴之前都推荐过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 426.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 426.246
+      }
+    },
+    {
+      "title": "希望之罪",
+      "author": "雫井脩介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前已推荐过的雫井脩介作品。",
+      "quote": "不开迷雾和希希望之嘴之前都推荐过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 426.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 426.246
+      }
+    },
+    {
+      "title": "邻居",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾此前推荐过的社会派作品。",
+      "quote": "之前都推荐过了，不多说了，包括下面的邻居也是",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 426.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 426.246
+      }
+    },
+    {
+      "title": "一生悬命",
+      "author": "陆春吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "第二档国产社会派，表现不错，可以一读。",
+      "quote": "但是也不错的，可以一读的一生玄命",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 438.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 438.79
+      }
+    },
+    {
+      "title": "宽恕之城",
+      "author": "雷米",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "篇幅偏厚，建议读过相关作品后再读。",
+      "quote": "这个就有点太厚了，其实也是OK的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 445.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 445.894
+      }
+    },
+    {
+      "title": "人鱼",
+      "author": "雷米",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《宽恕之城》的关联作品提及。",
+      "quote": "和人鱼也有联系",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 445.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 445.894
+      }
+    },
+    {
+      "title": "恶魔少年",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "少年犯罪题材，写得非常好。",
+      "quote": "恶魔少年他写的非常好，这个很推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 456.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 482.47
+      }
+    },
+    {
+      "title": "彷徨之刃",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是东野圭吾非常优秀的作品，不容错过。",
+      "quote": "这本我觉得东野圭屋非常优秀的一篇作品啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 456.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 501.862
+      }
+    },
+    {
+      "title": "长夜难明",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "个人不喜欢，并明确表示不推荐。",
+      "quote": "另外这两本一言难尽，我不推荐了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 509.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 515.398
+      }
+    },
+    {
+      "title": "双星新万装",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "与《长夜难明》一起被明确劝退。",
+      "quote": "另外这两本一言难尽，我不推荐了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 509.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 515.398
+      }
+    },
+    {
+      "title": "假面游戏",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "个人不太喜欢，但至少读完不觉得浪费时间。",
+      "quote": "这三本我不是很喜欢长夜难鸣双星新万装和假面游戏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 509.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 509.67
+      }
+    },
+    {
+      "title": "深渊回响",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "强烈推荐的精神科医生手记。",
+      "quote": "深渊回响是精神科医生的手机，这个非常推荐强烈推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 530.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 530.79
+      }
+    },
+    {
+      "title": "恶行",
+      "author": "费迪南德·冯·席拉赫",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "律师手记，篇幅短小，反转精彩。",
+      "quote": "然后他的反转也比较精彩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 530.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 538.63
+      }
+    },
+    {
+      "title": "百川听",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "多次推荐，纪实写作融入作者个人感悟。",
+      "quote": "百川听不多说了，推荐过无数次了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 538.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 538.63
+      }
+    },
+    {
+      "title": "恶魔之家",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "纯纪实记录，真实事件令人愤怒，阅读冲击强。",
+      "quote": "但恶魔之家就是纯纪时，就是纯流水账记录",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 538.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 551.974
+      }
+    },
+    {
+      "title": "被抹去的一家",
+      "author": "丰田正义",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍涉及极端精神控制的真实案件。",
+      "quote": "这个故事其实讲的是一种精神控制",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 569.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 571.846
+      }
+    },
+    {
+      "title": "桶川跟踪狂杀人事件",
+      "author": "清水洁",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍清水洁的纪实作品，仅提及豆瓣评分。",
+      "quote": "统川跟踪狂杀事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 578.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 578.886
+      }
+    },
+    {
+      "title": "足利女童连续失踪事件",
+      "author": "清水洁",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与桶川事件并列提及，仅介绍外部评分。",
+      "quote": "足赁同连续杀失踪事件都是清水节的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 578.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 578.886
+      }
+    },
+    {
+      "title": "李淼罪案",
+      "author": "李淼",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收录日本真实案件，包括《被抹去的一家》相关案件。",
+      "quote": "摘录了一些日本的一些真实案例",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 588.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 592.87
+      }
+    },
+    {
+      "title": "推理词典",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为工具书足够实用，新手需注意剧透。",
+      "quote": "我个人还是觉得当当那个工具书还是很够的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 600.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 607.654
+      }
+    },
+    {
+      "title": "推理大无限",
+      "author": "陆秋槎",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "结合哲学、心理学等领域拓展推理思考。",
+      "quote": "结合了哲学啊、解辛心理学等等很多很多的扩展",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 611.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 611.942
+      }
+    },
+    {
+      "title": "谁杀死了罗杰·艾克罗伊德？",
+      "author": "皮埃尔·巴亚",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "建议读完《罗杰疑案》再看，注意大量剧透。",
+      "quote": "这本书建议你看了罗辑一样就可以看了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 621.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 630.278
+      }
+    },
+    {
+      "title": "罗杰疑案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍相关评论书时提及，建议先读原作。",
+      "quote": "就是阿加莎罗杰一案的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 623.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 623.654
+      }
+    },
+    {
+      "title": "凝视深渊",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "以具体案例讲解犯罪侧写，非常值得深入阅读。",
+      "quote": "我觉得非常值得大家深入的来看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 646.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 686.438
+      }
+    },
+    {
+      "title": "法医之书",
+      "author": "秦明",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列入推荐的秦明法医学工具书。",
+      "quote": "下面秦明的两本法医之书逝者之书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 690.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 690.598
+      }
+    },
+    {
+      "title": "逝者之书",
+      "author": "秦明",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与《法医之书》一起列入工具书推荐。",
+      "quote": "下面秦明的两本法医之书逝者之书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 690.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 690.598
+      }
+    },
+    {
+      "title": "尸变图鉴",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前展示过，介绍自然条件下的尸体变化。",
+      "quote": "尸变图鉴之前给大家也展示过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 695.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 695.75
+      }
+    },
+    {
+      "title": "侦探小说之谜",
+      "author": "江户川乱步",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "结合小说案例分析诡计，剧透较多，不适合新手。",
+      "quote": "他会举一些具体的小说里面的案例。所以这本不建议新手来",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 703.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 703.654
+      }
+    },
+    {
+      "title": "书与钥匙的季节",
+      "author": "米泽穗信",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "图书馆主题日常推理，个人更喜欢这部。",
+      "quote": "我个人喜欢这本胜国喜欢小市民系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 724.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 724.646
+      }
+    },
+    {
+      "title": "外科医生",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "欧美悬疑中的佼佼者，写得非常好。",
+      "quote": "外科医生欧美悬疑里的佼佼者写的非常好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 734.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 734.79
+      }
+    },
+    {
+      "title": "罪恶不赦",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "欧美悬疑作品，线索庞杂，阅读强度偏高。",
+      "quote": "线索太庞杂了，读起来略略有点累",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 740.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 746.694
+      }
+    },
+    {
+      "title": "与他共谋",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "近期新读的欧美佳作，非常好看。",
+      "quote": "也非常非常的好看，也是一本不错的欧美佳作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 751.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 751.206
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认可作者的历史推理，建议等四册套装。",
+      "quote": "也可以等到双十一买四本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 758.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 776.774
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记3",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍第三部的电子版及简体版出版进度。",
+      "quote": "早就出了出到第三步了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 760.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 760.614
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记4",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及第四部的预计出版时间及套装购买建议。",
+      "quote": "然后四呢应该是在5月份出",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 766.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 766.598
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记2",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍四册套装时提及第二部。",
+      "quote": "1234的大圈套了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 775.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 775.206
+      }
+    },
+    {
+      "title": "黑牢城",
+      "author": "米泽穗信",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "历史推理非常好看，不熟悉日本历史也能读。",
+      "quote": "黑捞城超级好看的历史推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 793.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 793.414
+      }
+    },
+    {
+      "title": "玻璃长颈鹿",
+      "author": "加纳朋子",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7分",
+      "reason": "略低于预期，温情治愈，适合女生阅读。",
+      "quote": "七分的水准吧，它也是有点治愈性，有点温情的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 802.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 812.55
+      }
+    },
+    {
+      "title": "幻觉侦探",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "个人未能感受到作品魅力，虽口碑较高。",
+      "quote": "我不太喜欢这一篇，但是他的口碑还挺高的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 818.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 821.254
+      }
+    },
+    {
+      "title": "十二楼谜案",
+      "author": "宁航一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听说口碑较好，非常想看，尚未阅读。",
+      "quote": "其实我没有看过这本，我是非常想看的，还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 831.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 848.71
+      }
+    },
+    {
+      "title": "五个失踪的少年",
+      "author": "宁航一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "6.5分",
+      "reason": "已经读过，个人感觉尚可。",
+      "quote": "我觉得还还ok就是6点5分的水准",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 831.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 838.054
+      }
+    },
+    {
+      "title": "七剑书",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "剧情好看，阅读轻松不累。",
+      "quote": "其实它也蛮好看的，就是读起来不累的那种",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 854.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 857.67
+      }
+    },
+    {
+      "title": "周四推理俱乐部",
+      "author": "理查德·奥斯曼",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "舒适推理，节奏很慢，适合喜欢慢节奏的读者。",
+      "quote": "可以尝试读一读，因为他的速度真的太慢了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 862.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 873.67
+      }
+    },
+    {
+      "title": "这一切纯属偶然",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是一本很有趣的新作。",
+      "quote": "这一切纯属偶然也很有趣的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 882.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 882.438
+      }
+    },
+    {
+      "title": "大唐狄公案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补充提及上海译文出版的十五册套装。",
+      "quote": "这个平时我也经常说15套15本一套的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 887.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 891.91
+      }
+    },
+    {
+      "title": "The Book",
+      "author": "乙一",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "乙一与JOJO的联动作，评价不错。",
+      "quote": "跟jojo的联动的the book也还是不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 896.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 896.998
+      }
+    },
+    {
+      "title": "提升器计划",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "不太看好这部新书，个人不喜欢。",
+      "quote": "我不怎么看好，我不怎么喜欢这本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 909.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 909.67
+      }
+    },
+    {
+      "title": "不可以：消失的尸体",
+      "author": "道尾秀介",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7.5分",
+      "reason": "系列第二作，图片推理形式新颖。",
+      "quote": "我觉得大概有7点5分的水准",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 919.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 919.366
+      }
+    },
+    {
+      "title": "饿狼之夜",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "水准不错，没有收藏需求可以只买这本。",
+      "quote": "可以只收饿狼之夜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 929.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 937.03
+      }
+    },
+    {
+      "title": "亡灵之舞",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "水准明显低于前作，建议非收藏读者跳过。",
+      "quote": "但亡灵之舞稍差了不止一点半点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 929.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 929.414
+      }
+    },
+    {
+      "title": "杜子春的失败",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "更喜欢这部，结合芥川龙之介小说的延伸很有趣。",
+      "quote": "但我个人其实更喜欢杜子春的失败",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 941.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 949.542
+      }
+    },
+    {
+      "title": "看海的人",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "接近纯科幻，推荐给科幻爱好者。",
+      "quote": "那看海的人和逃离未来，喜欢科幻的小伙伴可以冲一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 941.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 959.782
+      }
+    },
+    {
+      "title": "逃离未来",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "基本属于纯科幻，推荐科幻爱好者阅读。",
+      "quote": "那看海的人和逃离未来，喜欢科幻的小伙伴可以冲一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 941.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 959.782
+      }
+    },
+    {
+      "title": "瓶装地狱",
+      "author": "梦野久作",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认可作品水准，但难以理解，不建议普通读者购买。",
+      "quote": "就算他分数再高，我也不是很建议大家买了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 963.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 964.742
+      }
+    },
+    {
+      "title": "脑髓地狱",
+      "author": "梦野久作",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "多年只读了几页，除深度爱好者外不太推荐。",
+      "quote": "脑髓地狱，我读了20年，我我就读了几页",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 973.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 973.862
+      }
+    }
+  ]
+}

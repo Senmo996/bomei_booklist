@@ -1,0 +1,302 @@
+{
+  "bvid": "BV1sa9oBKEJ6",
+  "title": "原来社会派的抄袭不叫抄袭吗？？？",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-05-03",
+  "pubdate": 1777792945,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 413,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "暹罗连体人之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "死前留言堪称教科书，逻辑推演和切入点极妙。",
+      "quote": "这个细微的切入点太妙了，我个人非常的喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 18.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 76.326
+      }
+    },
+    {
+      "title": "冥海花",
+      "author": "吴昉",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "武侠推理佳作，推理密度高，除个别漏洞外解答出色。",
+      "quote": "比较推荐这一本。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 89.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 103.718
+      }
+    },
+    {
+      "title": "法国粉末之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "物证排除法极精彩，但阅读艰涩，最终推理不够严密。",
+      "quote": "这本书是让我又爱又恨的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 107.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 107.302
+      }
+    },
+    {
+      "title": "中国橘子之谜",
+      "author": "埃勒里·奎因",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "质疑其密室榜单资格，认为是国名系列最差作品。",
+      "quote": "不愧是国民系列最拉的作品，名不虚传",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 107.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 395.302
+      }
+    },
+    {
+      "title": "蓝色旅行箱的一半",
+      "author": "近藤史惠",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最大惊喜，短篇连作感人治愈又充满力量。",
+      "quote": "真的看哭了，超级治愈又充满力量的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 179.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 192.902
+      }
+    },
+    {
+      "title": "牺牲",
+      "author": "近藤史惠",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢这部作品，因此继续阅读作者的其他书。",
+      "quote": "我是因为金藤实惠的牺牲，我超级喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 179.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 179.494
+      }
+    },
+    {
+      "title": "活在真空里",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，质疑存在抄袭融梗，写作水平也不佳。",
+      "quote": "就算是你真的没看过，我也得说你写的也不行",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 213.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 228.422
+      }
+    },
+    {
+      "title": "他的契约",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "采用十四个视角展开悬疑故事，总体阅读流畅。",
+      "quote": "总体还是比较流畅的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 244.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 244.358
+      }
+    },
+    {
+      "title": "古动",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为作为社会派推理作品完全不合格。",
+      "quote": "在我这儿完全不过关的收会派作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 253.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 253.51
+      }
+    },
+    {
+      "title": "喜鹊谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "推凶缺乏说服力，古典感不足，写作风格模式化。",
+      "quote": "我感觉凶手的推出非常的自说自话",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 262.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 262.342
+      }
+    },
+    {
+      "title": "11/22/63",
+      "author": "斯蒂芬·金",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "漂流书目，介绍了时空穿梭与阻止肯尼迪遇刺的设定。",
+      "quote": "这本书是一个漂流书目，所以我就不做过多的评价了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 296.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 296.902
+      }
+    },
+    {
+      "title": "生命式",
+      "author": "村田沙耶香",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "3.5星",
+      "reason": "另类且有趣的短篇集，首篇令人反胃。",
+      "quote": "它是一个挺有趣的短篇集",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 315.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 315.526
+      }
+    },
+    {
+      "title": "紫阳花日记",
+      "author": "渡边淳一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "夫妻间的心理博弈非常好看，可惜推理意味稍欠。",
+      "quote": "他有一点夫妻碟中谍的感觉，非常好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 329.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 343.398
+      }
+    },
+    {
+      "title": "我不服",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "聚焦陷入困境的小人物，情节一波三折，容易读。",
+      "quote": "一波三折很容易读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 354.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 354.534
+      }
+    },
+    {
+      "title": "来电疑云",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "核心梗不过关，结尾处理也十分离奇。",
+      "quote": "这个书真的是嗯不是很推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 371.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 371.526
+      }
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "bvid": "BV1ysN1zhEva",
+  "title": "黑榜！这绝不是反向安利！南大不是第一，夕木春央上榜",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-06-21",
+  "pubdate": 1750509430,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 341,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "南大命案追凶",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "黑榜第二名，文风陈旧，追凶缺乏逻辑，结局离奇。",
+      "quote": "毫无逻辑的击胸过程，极为离奇的结局",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 241.606
+      }
+    },
+    {
+      "title": "RPG",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "黑榜第十名，篇幅虽短却极为冗长，内容拖沓。",
+      "quote": "非常非常的冗长，不好看。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 28.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.59
+      }
+    },
+    {
+      "title": "求婚的密室",
+      "author": "笹泽左保",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "黑榜第九名，关键元素似曾相识，除封面外一无是处。",
+      "quote": "这本书也是除了封面一无是处的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 56.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.27
+      }
+    },
+    {
+      "title": "幻觉侦探",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "黑榜第八名，设定未发挥作用，文笔、剧情和人物均差。",
+      "quote": "文笔也贼差，剧情稀碎，人物低至，设定无用，整体拉胯。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 77.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 86.278
+      }
+    },
+    {
+      "title": "我杀死的男人回来了",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "黑榜第七名，文笔结构混乱，剧情依靠巧合，缺乏推理。",
+      "quote": "这文笔这结构一塌糊涂，基剧情基本靠巧合往下推进，毫无推理。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 97.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 107.59
+      }
+    },
+    {
+      "title": "玻璃长颈鹿",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "黑榜第六名，青春伤痛文学色彩浓厚，烂尾难以忍受。",
+      "quote": "青春伤痛文学就算了，烂尾真的是非常难忍。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 139.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 143.942
+      }
+    },
+    {
+      "title": "逐星记",
+      "author": "陆烨华",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "黑榜第五名，认为作品像未成熟的习作，险些因此退坑。",
+      "quote": "习作请勿发表，真的会退坑的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 152.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 156.966
+      }
+    },
+    {
+      "title": "春日之书",
+      "author": "陆烨华",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读后改观，认可陆烨华也有很好的作品。",
+      "quote": "发现老师还是有很好的作品。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 161.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.398
+      }
+    },
+    {
+      "title": "皇帝的咒语",
+      "author": "呼延云",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "黑榜第四名，叙述故弄玄虚，结尾推理突兀，评价极低。",
+      "quote": "就这本真的是难看到不忍直视",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 168.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 190.182
+      }
+    },
+    {
+      "title": "十戒",
+      "author": "夕木春央",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "黑榜第三名，文笔剧情糟糕，核心构思差，故事无聊。",
+      "quote": "文笔剧情一塌糊涂不说，梗也很差呀。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 201.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 218.374
+      }
+    },
+    {
+      "title": "方舟",
+      "author": "夕木春央",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确认为非常好看，读完便迫不及待阅读同系列作品。",
+      "quote": "方舟非常的好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 201.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 201.382
+      }
+    },
+    {
+      "title": "萧敬",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "黑榜第一名，人物行为欠说服力，社会派创作完成度低。",
+      "quote": "这个作品从社会派的角度来说，真的是完成的不尽人意。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 273.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 300.454
+      }
+    },
+    {
+      "title": "奇迹降临之前",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "回顾往年极差阅读体验，作为衡量黑榜作品的参照。",
+      "quote": "像奇迹降临之前那样让我雷到天际的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 310.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 310.118
+      }
+    }
+  ]
+}

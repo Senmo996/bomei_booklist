@@ -1,0 +1,530 @@
+{
+  "bvid": "BV1mCrCBTEqv",
+  "title": "12月复盘虽迟但到！这个月都是宝藏",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-01-16",
+  "pubdate": 1768572487,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 464,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "炼金术师的消失",
+      "author": "绀野天龙",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度最大惊喜，建筑诡计和双重解答堪称完美。",
+      "quote": "无论是维解答还是真解答，我都认得下，非常非常的喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 20.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 31.526
+      }
+    },
+    {
+      "title": "死刑今夜执行",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度国推第一名，尤其喜欢同名短篇。",
+      "quote": "这是今年我的国推第一名",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 46.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 46.726
+      }
+    },
+    {
+      "title": "13·67",
+      "author": "陈浩基",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "心中国推标杆，评价高于本年度国推第一名。",
+      "quote": "我心中仅次于1367的一个国推作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 46.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 46.726
+      }
+    },
+    {
+      "title": "倒天流杀人事件",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，计划2026年开年优先读。",
+      "quote": "我会在26年的开年第一时间去看倒天流",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 46.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 46.726
+      }
+    },
+    {
+      "title": "密室偏爱时代的谋杀事件",
+      "author": "鸭崎暖炉",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "九个密室各有想法，部分解答难接受但总体很不错。",
+      "quote": "每个密室都很有想法，没有滥竽充数的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 67.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 91.718
+      }
+    },
+    {
+      "title": "不会振翅的信天翁",
+      "author": "七河迦南",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "初读体验糟糕，重读后惊叹于诡计之强。",
+      "quote": "我甚至想打出五星非常强的一个轨迹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 105.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 125.35
+      }
+    },
+    {
+      "title": "照耀七海的星星",
+      "author": "七河迦南",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "个人不太喜欢，但强调必须在信天翁之前阅读。",
+      "quote": "照耀七海的星星，我是不怎么喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 108.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 108.486
+      }
+    },
+    {
+      "title": "虚构推理",
+      "author": "城平京",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望的作品，列入年度黑榜。",
+      "quote": "年度黑榜有你一喜吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 144.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 148.198
+      }
+    },
+    {
+      "title": "花非花雾非雾",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "叙述性诡计社刊，能看出作者的诚意。",
+      "quote": "是能够看出作者的诚意的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 157.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 157.766
+      }
+    },
+    {
+      "title": "死后游戏",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "首次阅读该作者的作品，带有互动解谜元素。",
+      "quote": "有互动解谜的一个国推的悬疑类的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 165.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 167.334
+      }
+    },
+    {
+      "title": "上瘾谜题",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "逻辑推理和伏笔出色，但不适合反感猎奇的读者。",
+      "quote": "上瘾谜题，这个我还是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 176.582
+      }
+    },
+    {
+      "title": "阿加莎解谜书",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "前一晚做过的解谜书，用来类比逻辑谜题。",
+      "quote": "前一晚我做了非常久的阿加莎解谜书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 179.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 179.622
+      }
+    },
+    {
+      "title": "日本的黑雾",
+      "author": "松本清张",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "阅读有难度却不可不读，揭露的现实令人震撼。",
+      "quote": "非常难度，却又不可不读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 229.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 234.694
+      }
+    },
+    {
+      "title": "G弦上的咏叹调",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "文笔绝佳，细腻呈现中年人的遗憾与失落。",
+      "quote": "错阿姨真的文笔绝佳",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 262.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 264.518
+      }
+    },
+    {
+      "title": "无尽的雨",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "合集风格不太统一，不算作者的代表作。",
+      "quote": "风格不算很统一，也不是这个作家的代表作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 294.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 294.118
+      }
+    },
+    {
+      "title": "风眼",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "夫妻档合著的时空循环故事，节奏快且轻松好读。",
+      "quote": "节奏非常快，也比较轻松好读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 306.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 307.654
+      }
+    },
+    {
+      "title": "开端",
+      "author": "祈祷君",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《风眼》的时空循环设定。",
+      "quote": "跟开端很像的时空循环类作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 307.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 307.654
+      }
+    },
+    {
+      "title": "红帆船",
+      "author": "西村京太郎",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "被低估的作品，不在场证明复杂烧脑但值得读。",
+      "quote": "但是看来还是会觉得非常值得",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 327.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 339.334
+      }
+    },
+    {
+      "title": "七个证人",
+      "author": "西村京太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍西村京太郎三大杰作时提及。",
+      "quote": "7个证人和杀戮的双曲线并称为西村的三大杰作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 328.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 328.326
+      }
+    },
+    {
+      "title": "杀戮的双曲线",
+      "author": "西村京太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍西村京太郎三大杰作时提及。",
+      "quote": "杀戮的双曲线并称为西村的三大杰作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 328.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 328.326
+      }
+    },
+    {
+      "title": "消失的船员",
+      "author": "西村京太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与同封面的《红帆船》比较，认为逊色很多。",
+      "quote": "它比消失的船员好看很多",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 339.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 339.334
+      }
+    },
+    {
+      "title": "爱、鸡尾酒和生化危机",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "四个短篇短小精悍，尤其喜欢最后一篇。",
+      "quote": "非常短小精悍的四个短片，我喜欢最后一一篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 352.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 352.39
+      }
+    },
+    {
+      "title": "浓雾号角",
+      "author": "雷·布拉德伯里",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "四星",
+      "reason": "几乎篇篇好看，童话与科幻交融，孤独又浪漫。",
+      "quote": "后来觉得既然摇摆的话，那就肯定是四星了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 359.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 359.334
+      }
+    },
+    {
+      "title": "忌物堂鬼谈",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "没有推理却意外好看，恐怖氛围很强。",
+      "quote": "意外的好看，就是我被吓得够呛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 395.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 397.094
+      }
+    },
+    {
+      "title": "新首尔公园软糖嘉年华",
+      "author": "赵艺恩",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "觉得不知所云，个人无法理解作品的好评。",
+      "quote": "这本完全就是不知所云，可能就是我没有get到的一本吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 404.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 404.87
+      }
+    },
+    {
+      "title": "骨与肉",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍为偏血腥、引发生理恐怖的新书。",
+      "quote": "骨与肉是生理性的恐怖，比较血腥的那种",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 418.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 418.63
+      }
+    },
+    {
+      "title": "奇风岁月",
+      "author": "罗伯特·麦卡蒙",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢，慢节奏带来独特满足感，非推理读者也适合。",
+      "quote": "我看完了也是非常喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 427.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 434.374
+      }
+    }
+  ]
+}

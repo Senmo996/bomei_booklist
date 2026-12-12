@@ -1,0 +1,90 @@
+{
+  "bvid": "BV1rGCoYVEtR",
+  "title": "探店！日本东京茑屋书店 象之首真难买呀～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-10-19",
+  "pubdate": 1729336304,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 144,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "象之首",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "探店时特意寻找并购买，另有两本用于抽奖。",
+      "quote": "买到了三本，一本自己的",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 83.558
+      }
+    },
+    {
+      "title": "可燃物",
+      "author": "米泽穗信",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "逛书店时提及该书获得三冠王。",
+      "quote": "还有米泽碎线的三棍王可燃物",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 16.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 16.39
+      }
+    },
+    {
+      "title": "三体",
+      "author": "刘慈欣",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "逛书店时提及该书非常热门。",
+      "quote": "也是非常的火啊，大流的三体三体",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 21.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 21.03
+      }
+    },
+    {
+      "title": "怪谈刑事",
+      "author": "青柳碧人",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "浏览推理书架时顺带提及。",
+      "quote": "清柳逼人怪谈形式下村真史",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 29.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 29.606
+      }
+    }
+  ]
+}

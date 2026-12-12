@@ -1,0 +1,1157 @@
+{
+  "bvid": "BV13E4m1R7wN",
+  "title": "推理书单｜大开箱！每一本都值得你码住收藏～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-07-07",
+  "pubdate": 1720289401,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 896,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "Y的悲剧",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "阅读门槛较低，故事性比《X的悲剧》更强。",
+      "quote": "相对来说阅读的难度和门槛没有那么高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 20.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 45.19
+      }
+    },
+    {
+      "title": "X的悲剧",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已有函套版，用来比较版本和故事性。",
+      "quote": "他比X的悲剧呃故事性更强一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 26.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 55.526
+      }
+    },
+    {
+      "title": "无尽的休止符",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为补齐《推理》杂志出版的套书而购入。",
+      "quote": "这是我新补的一本无尽的修止服",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 68.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 68.582
+      }
+    },
+    {
+      "title": "魔法妄想症",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍为这套书中口碑最好的一本。",
+      "quote": "这一套里面最口碑最好的叫魔法妄想症",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 73.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 73.478
+      }
+    },
+    {
+      "title": "最后一个死去的女孩",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍近期比较热门的欧美作品。",
+      "quote": "欧美最近比较火的叫最后一个死去的女孩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 76.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 76.614
+      }
+    },
+    {
+      "title": "阿加莎·克里斯蒂自传",
+      "author": "阿加莎·克里斯蒂",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐阿婆爱好者了解其生平，只爱推理者可略过。",
+      "quote": "很推荐先看这本书了解阿婆的经历",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 90.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 146.374
+      }
+    },
+    {
+      "title": "H庄园的一次午餐",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "自传附赠的毒物图纸中举例提及。",
+      "quote": "他出现在IH庄园的一次午餐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 112.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 112.23
+      }
+    },
+    {
+      "title": "致命遗产",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示自传附赠的毒物图纸时提及。",
+      "quote": "一次午餐知名遗产和山河大大街",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 112.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 112.23
+      }
+    },
+    {
+      "title": "山核桃大街",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示自传附赠的毒物图纸时提及。",
+      "quote": "知名遗产和山河大大街",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 112.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 112.23
+      }
+    },
+    {
+      "title": "雾灯",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱上下册社刊，认为装帧漂亮，价格较高。",
+      "quote": "叫做雾灯上下侧的，它的颜值还蛮高的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 185.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 185.35
+      }
+    },
+    {
+      "title": "圣母",
+      "author": "秋吉理香子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "盛赞为叙诡神作，推荐作为入坑读物。",
+      "quote": "我会推荐爱的成人诗和圣母",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 276.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 276.39
+      }
+    },
+    {
+      "title": "爱的成人式",
+      "author": "乾胡桃",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐的两本叙诡入门作品之一。",
+      "quote": "我会推荐爱的成人诗和圣母",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 276.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 276.39
+      }
+    },
+    {
+      "title": "罗杰疑案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐新手阅读，认为是阿婆最优秀的作品之一。",
+      "quote": "我真的觉得是阿加莎最优秀的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 276.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 484.006
+      }
+    },
+    {
+      "title": "荣浴物中",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "节奏好，诡计简单又经典，非常适合入门。",
+      "quote": "它的轨迹既简单，但是又很经典",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 290.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 290.95
+      }
+    },
+    {
+      "title": "时空旅行者的沙漏",
+      "author": "方丈贵惠",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人非常喜欢龙泉家系列，强烈推荐给新手。",
+      "quote": "这几本书都是我强烈推荐给新手伙伴的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 304.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.558
+      }
+    },
+    {
+      "title": "孤岛的来访者",
+      "author": "方丈贵惠",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人非常喜欢龙泉家系列，强烈推荐给新手。",
+      "quote": "这几本书都是我强烈推荐给新手伙伴的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 304.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.558
+      }
+    },
+    {
+      "title": "献给名侦探的甜美死亡",
+      "author": "方丈贵惠",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人非常喜欢龙泉家系列，强烈推荐给新手。",
+      "quote": "这几本书都是我强烈推荐给新手伙伴的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 304.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.558
+      }
+    },
+    {
+      "title": "空城计",
+      "author": "呼延云",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "选入新手推荐书单，关注医患关系与母子情感。",
+      "quote": "是我认为非常非常值得入手的一些书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 315.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 258.502
+      }
+    },
+    {
+      "title": "今昔百鬼拾遗 月",
+      "author": "京极夏彦",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢小开本尺寸及装帧，趁活动购入。",
+      "quote": "包括装置呀都非常的貌美",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 339.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 352.582
+      }
+    },
+    {
+      "title": "细红线",
+      "author": "飞鸟高",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "看到他人评价不错而购入，尚未读过该作者。",
+      "quote": "这本书也是我看到呃评价还不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 358.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 358.694
+      }
+    },
+    {
+      "title": "关键是死亡",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为补齐收藏购入，尚未阅读作者作品。",
+      "quote": "我就是买了都没有读，不知道他的水平如何",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 371.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 387.75
+      }
+    },
+    {
+      "title": "纹身",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "凑单购入，尚不清楚作品水平。",
+      "quote": "不知道这本书水平如何",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 395.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 395.974
+      }
+    },
+    {
+      "title": "阿加莎·克里斯蒂阅读攻略",
+      "author": "霜月苍",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对作者评分感到惊讶，准备作为参考资料阅读。",
+      "quote": "这本书我会当做一个参考资料去阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 411.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 530.246
+      }
+    },
+    {
+      "title": "底牌",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人认为很不错，对攻略只给两星感到惊讶。",
+      "quote": "这两个作品都是我觉得很不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 435.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 451.494
+      }
+    },
+    {
+      "title": "谋杀启事",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人认为很不错，对攻略只给两星感到惊讶。",
+      "quote": "这两个作品都是我觉得很不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 435.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 451.494
+      }
+    },
+    {
+      "title": "死亡约会",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读后觉得还不错，但不认同攻略给出的五星。",
+      "quote": "我是读过的，我是觉得还不错",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 465.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 500.838
+      }
+    },
+    {
+      "title": "阳光下的罪恶",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举阅读攻略作者给予五星的作品。",
+      "quote": "阳光大罪恶打了五星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 465.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 465.126
+      }
+    },
+    {
+      "title": "葬礼之后",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读后觉得还不错，但不认同攻略给出的五星。",
+      "quote": "还有葬女之我是读过的，我是觉得还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 465.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 500.838
+      }
+    },
+    {
+      "title": "加勒比海之谜",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举阅读攻略作者给予五星的作品。",
+      "quote": "加勒比海之谜打了五星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 474.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 474.758
+      }
+    },
+    {
+      "title": "桑苏西来客",
+      "author": "阿加莎·克里斯蒂",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举阅读攻略作者给予五星的作品。",
+      "quote": "桑苏桑苏希莱客打了五星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 474.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 474.758
+      }
+    },
+    {
+      "title": "神秘的奎因先生",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举阅读攻略作者给予五星的作品。",
+      "quote": "神秘的奎因先生打了五星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 474.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 474.758
+      }
+    },
+    {
+      "title": "五只小猪",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读后觉得还不错，但不认同攻略给出的五星。",
+      "quote": "五只小说我是读过的，还有葬女之我是读过的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 474.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 500.838
+      }
+    },
+    {
+      "title": "东方快车谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是阿婆最优秀的作品之一。",
+      "quote": "我真的觉得是阿加莎最优秀的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 484.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 484.006
+      }
+    },
+    {
+      "title": "ABC谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是阿婆最优秀的作品之一。",
+      "quote": "我真的觉得是阿加莎最优秀的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 484.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 484.006
+      }
+    },
+    {
+      "title": "无人生还",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是阿婆最优秀的作品之一，用作高评价标杆。",
+      "quote": "像东方快车无人生还，这些都没什么好说的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 484.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 500.838
+      }
+    },
+    {
+      "title": "尼罗河上的惨案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是阿婆最优秀的作品之一。",
+      "quote": "我真的觉得是阿加莎最优秀的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 484.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 484.006
+      }
+    },
+    {
+      "title": "长安的荔枝",
+      "author": "马伯庸",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入的热门作品，尚未阅读。",
+      "quote": "这两本书很火，但我从来都没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 553.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 553.446
+      }
+    },
+    {
+      "title": "太白金星有点烦",
+      "author": "马伯庸",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入的热门作品，尚未阅读。",
+      "quote": "长安的荔枝和太白金星有点烦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 553.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 553.446
+      }
+    },
+    {
+      "title": "食南之徒",
+      "author": "马伯庸",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听说有推理元素，本次没有购买。",
+      "quote": "说他那个石南之徒是有推理的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 553.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 553.446
+      }
+    },
+    {
+      "title": "长安十二时辰",
+      "author": "马伯庸",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "曾熬夜阅读，个人很喜欢。",
+      "quote": "个人还蛮喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 577.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 590.342
+      }
+    },
+    {
+      "title": "恶意",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为作品经典，选择作为送给粉丝的福利。",
+      "quote": "因为呃这本书一个是很经典",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 597.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 601.382
+      }
+    },
+    {
+      "title": "日本推理文学史",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "经读者推荐购入，准备阅读。",
+      "quote": "嗯，我就想要读一下吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 620.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 635.398
+      }
+    },
+    {
+      "title": "狩猎愉快",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "转述读者对几本推理研究著作的比较。",
+      "quote": "比其他像受利愉快呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 620.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 620.486
+      }
+    },
+    {
+      "title": "血腥谋杀",
+      "author": "朱利安·西蒙斯",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "转述读者对几本推理研究著作的比较。",
+      "quote": "血腥谋杀等等，谋杀魅影",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 635.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 635.398
+      }
+    },
+    {
+      "title": "谋杀魅影",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "转述读者对几本推理研究著作的比较。",
+      "quote": "谋杀魅影要讲的要好要细致",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 635.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 635.398
+      }
+    },
+    {
+      "title": "杀龙事件",
+      "author": "上远野浩平",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "系列第一部，轻小说风格，暂时不打算阅读。",
+      "quote": "沙龙事件是第一部",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 656.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 656.102
+      }
+    },
+    {
+      "title": "紫骸城事件",
+      "author": "上远野浩平",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及此前购入的系列第二部。",
+      "quote": "只入到了一个子害城，紫亥城是第二部",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 656.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 656.102
+      }
+    },
+    {
+      "title": "海贼岛事件",
+      "author": "上远野浩平",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "系列新出的作品，尚未买到。",
+      "quote": "然后新出的有一个海贼岛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 656.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 656.102
+      }
+    },
+    {
+      "title": "灸底草",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前买过，因活动价格更低而退购重买。",
+      "quote": "灸底草大家可能会很眼熟这本书呢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 671.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 671.302
+      }
+    },
+    {
+      "title": "乌有乡",
+      "author": "华斯比",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "设定系主题最吸引自己，准备优先阅读。",
+      "quote": "那两本虽然没读，但这个我会先读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 699.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 699.014
+      }
+    },
+    {
+      "title": "中国女侦探",
+      "author": "华斯比",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍同系列此前出版的选集，尚未阅读。",
+      "quote": "前两套呢一个叫中国女侦探",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 699.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 699.014
+      }
+    },
+    {
+      "title": "日常之谜",
+      "author": "华斯比",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍同系列此前出版的选集，尚未阅读。",
+      "quote": "还有一个叫日常之谜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 699.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 699.014
+      }
+    },
+    {
+      "title": "邪魔",
+      "author": "奥田英朗",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前买到不同版本，重新购入统一版本。",
+      "quote": "上次买的不同版本的鞋膜了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 758.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 799.654
+      }
+    },
+    {
+      "title": "仙人掌之花",
+      "author": "山本禾太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因喜欢作者的其他作品及文风而购入。",
+      "quote": "所以我对这个作家还蛮有好感的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 784.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 784.838
+      }
+    },
+    {
+      "title": "报名盒",
+      "author": "山本禾太郎",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及同套作品，读过相关短篇，喜欢作者文风。",
+      "quote": "那个短片我有看过，我还挺喜欢他的文字的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 784.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 784.838
+      }
+    },
+    {
+      "title": "小笛事件",
+      "author": "山本禾太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍山本禾太郎的其他作品时提及。",
+      "quote": "尤其是他还写了那个小迪事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 784.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 784.838
+      }
+    },
+    {
+      "title": "怪",
+      "author": "宫部美雪",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为满足包邮条件而凑单购买。",
+      "quote": "一本怪，这是凑单的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 799.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 799.654
+      }
+    },
+    {
+      "title": "一行杀人的台词",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时提及，怀疑自己已经买过。",
+      "quote": "因为我记得我这本是有的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 821.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 829.926
+      }
+    },
+    {
+      "title": "恐吓",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "低价凑单购入，提及他人评价较低。",
+      "quote": "这本书的评价很低很低，但也是凑单的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 849.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 859.878
+      }
+    },
+    {
+      "title": "晨曦将至",
+      "author": "辻村深月",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前已购买，本次活动凑单价格更低。",
+      "quote": "这本就是晨曦将至",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 869.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 869.222
+      }
+    }
+  ]
+}

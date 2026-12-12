@@ -1,0 +1,93 @@
+{
+  "bvid": "BV14J4m1n7p7",
+  "title": "挑战：浪里淘“绝版”！探店全世界100家书店No.2 苏州诚品书店",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-04-30",
+  "pubdate": 1714484968,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 114,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "首无·作祟之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是不错但近期并不热门的好书。",
+      "quote": "都确实是很不错的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 30.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 44.838
+      }
+    },
+    {
+      "title": "今昔百鬼拾遗",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是不错的书，实物比预想中轻。",
+      "quote": "都确实是很不错的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 44.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 44.838
+      }
+    },
+    {
+      "title": "救赎者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此次探店专程寻找的即将绝版书籍。",
+      "quote": "嗯，还有一本救赎者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 57.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 57.446
+      }
+    },
+    {
+      "title": "复仇者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "找到仅剩的全新库存非常开心，随即购买。",
+      "quote": "找到了这本复仇者，而且它竟然还是新的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 57.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 92.262
+      }
+    }
+  ]
+}

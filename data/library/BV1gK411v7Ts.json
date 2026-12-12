@@ -1,0 +1,625 @@
+{
+  "bvid": "BV1gK411v7Ts",
+  "title": "我与推理二十年｜欢迎来参观我的书房～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-09",
+  "pubdate": 1704778064,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 509,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "夏天，十九岁的肖像",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍岛田庄司藏书时提到可能放在家里。",
+      "quote": "或者在家里什么19岁的画像什么的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 16.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 16.134
+      }
+    },
+    {
+      "title": "埃及十字架之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾早年单独收集内蒙古版的经历。",
+      "quote": "当时埃及十4家只有内蒙古出版社出",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 143.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 143.686
+      }
+    },
+    {
+      "title": "喜鹊谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示欧美推理藏书时提及。",
+      "quote": "喜鹊谋杀案。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 176.71
+      }
+    },
+    {
+      "title": "算计",
+      "author": "米泽穗信",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "米泽穗信另放在其他书架的三本书之一。",
+      "quote": "应该只有算杰朱香五段章",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 191.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 191.942
+      }
+    },
+    {
+      "title": "追想五断章",
+      "author": "米泽穗信",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "米泽穗信另放在其他书架的三本书之一。",
+      "quote": "算杰朱香五段章，还有满怨",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 191.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 191.942
+      }
+    },
+    {
+      "title": "满愿",
+      "author": "米泽穗信",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "米泽穗信另放在其他书架的三本书之一。",
+      "quote": "还有满怨没有放过来",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 191.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 191.942
+      }
+    },
+    {
+      "title": "I的悲剧",
+      "author": "米泽穗信",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点米泽穗信尚缺的藏书时提及。",
+      "quote": "然后另外我应该还去爱的悲剧和",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 191.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 191.942
+      }
+    },
+    {
+      "title": "再见，妖精",
+      "author": "米泽穗信",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点米泽穗信尚缺的藏书时提及。",
+      "quote": "再见妖精。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 201.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 201.83
+      }
+    },
+    {
+      "title": "来自新世界",
+      "author": "贵志祐介",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍贵志祐介藏书时说明放在另一书架。",
+      "quote": "来自新世界在另外另外一个架子里",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 239.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 239.686
+      }
+    },
+    {
+      "title": "超禁忌游戏",
+      "author": "宁航一",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示国产推理书架时提及。",
+      "quote": "还有银行一的超竞技游戏啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 252.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 252.262
+      }
+    },
+    {
+      "title": "彩虹牙刷",
+      "author": "早坂吝",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍自己打印的三本早坂吝作品。",
+      "quote": "早版领的三本就是彩虹牙刷呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 259.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 259.558
+      }
+    },
+    {
+      "title": "双蛇密室",
+      "author": "早坂吝",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍自己打印的三本早坂吝作品。",
+      "quote": "彩虹牙刷呀、双神密室八圈",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 259.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 259.558
+      }
+    },
+    {
+      "title": "○○○○○○○○杀人事件",
+      "author": "早坂吝",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "以八圈简称介绍自己打印的早坂吝作品。",
+      "quote": "双神密室八圈",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 259.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 259.558
+      }
+    },
+    {
+      "title": "清明上河图密码",
+      "author": "冶文彪",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示国产推理藏书时提及。",
+      "quote": "华文推理大赛的书清明上河图密码",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 266.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 266.438
+      }
+    },
+    {
+      "title": "全职高手",
+      "author": "蝴蝶蓝",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示超级喜欢，也很欣赏封面。",
+      "quote": "我放的是全职高手，我超级喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 284.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 284.102
+      }
+    },
+    {
+      "title": "独闯天涯",
+      "author": "蝴蝶蓝",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示全职高手旁边的藏书时提及。",
+      "quote": "然这边有独闯天涯",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 290.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 290.886
+      }
+    },
+    {
+      "title": "名侦探柯南",
+      "author": "青山刚昌",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾小时候收齐八卷十六册文字版的经历。",
+      "quote": "名侦探柯南这几本书不是漫画是书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 290.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 290.886
+      }
+    },
+    {
+      "title": "乱神馆记",
+      "author": "水天一色",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示国产推理藏书时提及。",
+      "quote": "乱神管界在这边",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 302.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 302.822
+      }
+    },
+    {
+      "title": "倒田流杀人",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍乱神馆记旁边的藏书，书名转写存疑。",
+      "quote": "倒田流杀人。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 302.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 302.822
+      }
+    },
+    {
+      "title": "全部成为F",
+      "author": "森博嗣",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "森博嗣该系列中唯一读过的一本。",
+      "quote": "我只看了一本，就是全部变成F",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 424.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 424.774
+      }
+    },
+    {
+      "title": "阿里阿德涅的子弹",
+      "author": "海堂尊",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "觉得特别好看，因此收齐了海堂尊的作品。",
+      "quote": "阿里阿德尼的子弹，我觉得特别好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 439.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 439.494
+      }
+    },
+    {
+      "title": "sir，不会",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "查看被挡住的藏书时提及，转写难以还原。",
+      "quote": "试川佣人的sir，不会",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 453.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 453.51
+      }
+    },
+    {
+      "title": "杀戮之病",
+      "author": "我孙子武丸",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示书架后方被挡住的藏书时提及。",
+      "quote": "杀戮之兵啊，剪刀男",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 453.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 453.51
+      }
+    },
+    {
+      "title": "剪刀男",
+      "author": "殊能将之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示书架后方被挡住的藏书时提及。",
+      "quote": "剪刀男盘上之敌",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 453.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 453.51
+      }
+    },
+    {
+      "title": "盘上之敌",
+      "author": "北村薰",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示书架后方被挡住的藏书时提及。",
+      "quote": "盘上之敌呃，追捕",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 453.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 453.51
+      }
+    },
+    {
+      "title": "追捕",
+      "author": "西村寿行",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示书架后方被挡住的藏书时提及。",
+      "quote": "呃，追捕，然后以一的几本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 453.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 453.51
+      }
+    },
+    {
+      "title": "羔羊的盛宴",
+      "author": "米泽穗信",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示最后一个书架上的米泽穗信作品。",
+      "quote": "你泽了高阳的盛宴巡购事务所",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 462.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 462.79
+      }
+    },
+    {
+      "title": "寻狗事务所",
+      "author": "米泽穗信",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示最后一个书架上的米泽穗信作品。",
+      "quote": "高阳的盛宴巡购事务所",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 462.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 462.79
+      }
+    },
+    {
+      "title": "企鹅公路",
+      "author": "森见登美彦",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示最后一个书架的藏书时提到版本。",
+      "quote": "然后这个几鹅公路是金尖版的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 466.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 466.566
+      }
+    },
+    {
+      "title": "为何被杀",
+      "author": "高木彬光",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示高木彬光藏书时提及。",
+      "quote": "然后为何悲杀白昼的死脚",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 472.006
+      }
+    },
+    {
+      "title": "白昼的死角",
+      "author": "高木彬光",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示高木彬光藏书时提及。",
+      "quote": "白昼的死脚和破解裁判",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 472.006
+      }
+    },
+    {
+      "title": "破戒裁判",
+      "author": "高木彬光",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示高木彬光藏书时提及。",
+      "quote": "白昼的死脚和破解裁判",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 472.006
+      }
+    }
+  ]
+}

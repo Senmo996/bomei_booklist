@@ -1,0 +1,150 @@
+{
+  "bvid": "BV19J4m157Zc",
+  "title": "【熊熊荐书】第二期：“疑罪从无”书单！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-04-03",
+  "pubdate": 1712153417,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 554,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "失去的过去与未来的犯罪",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾上一期荐书节目时提及。",
+      "quote": "而上一期失去的过去与未来的犯罪就算是第一期",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 11.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 11.078
+      }
+    },
+    {
+      "title": "白川町杀人事件",
+      "author": "山本禾太郎",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "四本中最推荐，真实案件震撼人心，文字优美，前半稍冗长。",
+      "quote": "但如果让我选择一本来推荐的话，我会选择这本百川听杀人世件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 30.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 71.27
+      }
+    },
+    {
+      "title": "邻居",
+      "author": "雫井脩介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "值得一读，尤其适合关注审判长心理变化的读者。",
+      "quote": "如果想看一个审判长的一个心理变化的话，可以去读邻居这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 40.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 396.07
+      }
+    },
+    {
+      "title": "恶行",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "部分篇目探讨疑罪从无的社会影响，整体水准不错。",
+      "quote": "那这四本书都在水准之上都值得一看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 41.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 71.27
+      }
+    },
+    {
+      "title": "拨开迷雾",
+      "author": "雫井脩介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "叙事自然成熟，细水长流，是值得关注、引人思考的社会派作品。",
+      "quote": "不可多得的不应该被埋没",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 41.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 496.582
+      }
+    },
+    {
+      "title": "检察方的罪人",
+      "author": "雫井脩介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "介绍同作者此前的作品时明确称赞非常好看。",
+      "quote": "检察方的罪人，还有希望之罪，也是非常非常好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 400.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 400.87
+      }
+    },
+    {
+      "title": "希望之罪",
+      "author": "雫井脩介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确称赞非常好看，并推荐给大家。",
+      "quote": "这本书也非常好看，推荐大家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 400.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 419.462
+      }
+    }
+  ]
+}

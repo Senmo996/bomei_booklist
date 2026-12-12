@@ -1,0 +1,150 @@
+{
+  "bvid": "BV1neFfeREcr",
+  "title": "揭秘！高效阅读的好方法+实用工具app推荐🔍",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-02-01",
+  "pubdate": 1738401743,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 518,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "祈愿女神",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "三星半",
+      "reason": "实际评价为三星半，因豆瓣没有半星而打了四星。",
+      "quote": "奇缘女神的话，我正常来说应该会打出三星半",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 90.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 90.822
+      }
+    },
+    {
+      "title": "雪人",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "四星半",
+      "reason": "实际评价达到四星半，虽未达到五星神作水平。",
+      "quote": "那雪人的话，我会打出一个四星版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 90.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 100.582
+      }
+    },
+    {
+      "title": "所罗门的伪证",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "以篇幅较长的作品为例，说明按本数规划阅读的局限。",
+      "quote": "比如说你在读所罗门的伪证",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 182.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 182.502
+      }
+    },
+    {
+      "title": "柏林黄昏",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "以多线叙事为例，说明提前了解主人公有助于梳理情节。",
+      "quote": "比如说柏林黄昏这本书多线开展的千头万绪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.958
+      }
+    },
+    {
+      "title": "双叶城",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回答读者疑问时表示读到110页之后会好看。",
+      "quote": "看到110页后面就会好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 351.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 351.302
+      }
+    },
+    {
+      "title": "世界末日前的谋杀",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为客观上达不到五星，但个人非常喜欢。",
+      "quote": "那客观上讲肯定打不了五星，但是我就是很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 472.902
+      }
+    },
+    {
+      "title": "克莱因壶",
+      "author": "冈岛二人",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "认可作品客观上堪称完美，但个人明确不喜欢。",
+      "quote": "客观讲堪称完美，但是我就是不喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 478.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 478.694
+      }
+    }
+  ]
+}

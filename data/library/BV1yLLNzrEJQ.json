@@ -1,0 +1,815 @@
+{
+  "bvid": "BV1yLLNzrEJQ",
+  "title": "开箱｜423书荒看这里，推理小说一网打尽～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-04-20",
+  "pubdate": 1745159866,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 749,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "翼之暗",
+      "author": "麻耶雄嵩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "建议先读此书，尝试接受作者的崩坏式推理。",
+      "quote": "先看完有一站，觉得能够接受",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 24.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 54.79
+      }
+    },
+    {
+      "title": "夏与冬的奏鸣曲",
+      "author": "麻耶雄嵩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "崩坏程度较高，建议接受前作后再入手。",
+      "quote": "是很多人所不能接受的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 24.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 37.222
+      }
+    },
+    {
+      "title": "繁花将逝",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "四星（8分）",
+      "reason": "文笔出众，反转意外，伏线设计巧妙。",
+      "quote": "我给他豆瓣打出了一个四星的水平",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 54.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 69.126
+      }
+    },
+    {
+      "title": "树之叶",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为衡量开箱作品水准的参照。",
+      "quote": "跟树之叶差不多",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 150.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 150.566
+      }
+    },
+    {
+      "title": "一朵桔梗花",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为水准高于本次给予四星的作品。",
+      "quote": "不如一朵桔梗花和消带草一情",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 150.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 150.566
+      }
+    },
+    {
+      "title": "宵待草夜情",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为水准高于本次给予四星的作品。",
+      "quote": "不如一朵桔梗花和消带草一情",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 150.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 150.566
+      }
+    },
+    {
+      "title": "瓦斯灯",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较作品水准时提及，认为逊于开箱作品。",
+      "quote": "比瓦斯登比小一帮人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 150.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 150.566
+      }
+    },
+    {
+      "title": "小异邦人",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较作品水准时提及，认为逊于开箱作品。",
+      "quote": "比瓦斯登比小一帮人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 150.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 150.566
+      }
+    },
+    {
+      "title": "无言的肖像",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较作品水准时提及，认为逊于开箱作品。",
+      "quote": "无言的肖像都要好很多",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 160.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 160.87
+      }
+    },
+    {
+      "title": "吸血鬼不会叫嚷",
+      "author": "市川忧人",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "故事非常有趣，虽有模式化和设定后置问题。",
+      "quote": "故事讲的非常有意思",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 163.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 207.43
+      }
+    },
+    {
+      "title": "水母不会冻结",
+      "author": "市川忧人",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较系列作品时认为水准低于第五本。",
+      "quote": "还是要高于呃水母和玻璃鸟的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 194.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 194.79
+      }
+    },
+    {
+      "title": "玻璃鸟不会归来",
+      "author": "市川忧人",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较系列作品时认为水准低于第五本。",
+      "quote": "还是要高于呃水母和玻璃鸟的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 194.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 194.79
+      }
+    },
+    {
+      "title": "蓝玫瑰不会安眠",
+      "author": "市川忧人",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为与系列第五本水准相近。",
+      "quote": "它跟蓝玫瑰的水平是差不多的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 194.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 194.79
+      }
+    },
+    {
+      "title": "夏天、烟火和我的尸体",
+      "author": "乙一",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示乙一处女作的刷边版本。",
+      "quote": "夏天烟火我的尸体，这个是雨衣的处女座",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 241.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 241.254
+      }
+    },
+    {
+      "title": "漫长的告别",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示刷边版本及随书赠送的桌垫。",
+      "quote": "漫长的告别，他送了一个桌垫",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 241.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 241.254
+      }
+    },
+    {
+      "title": "肖申克的救赎",
+      "author": "斯蒂芬·金",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "开箱刷边版，明确表示非常喜欢该作品及电影。",
+      "quote": "原来我我我这么喜欢他写的作品啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 256.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 279.91
+      }
+    },
+    {
+      "title": "洞穴公案",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍古代法律与伦理思想实验，讨论道德困境。",
+      "quote": "这是一个呃法系的思想实验",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 298.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 300.838
+      }
+    },
+    {
+      "title": "真相",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因观众推荐且书籍难买而购入。",
+      "quote": "给我推荐的一本书真相",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 365.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 365.574
+      }
+    },
+    {
+      "title": "侦探什么都知道",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "适合对推理小说写作感兴趣的读者。",
+      "quote": "更适合那种对推理小说写作有兴趣的小伙伴来看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 385.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 406.534
+      }
+    },
+    {
+      "title": "魔鬼的代言人",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "系列前作水准高，对第六部简体版非常期待。",
+      "quote": "相当期待了，相当期待",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 421.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 421.606
+      }
+    },
+    {
+      "title": "第13位陪审员",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "特别点名的高水准系列前作。",
+      "quote": "水准都非常的高，尤其是第13位陪审员",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 421.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 421.606
+      }
+    },
+    {
+      "title": "圈套",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "特别点名的高水准系列前作。",
+      "quote": "尤其是第13位陪审员圈套和骗局",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 421.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 421.606
+      }
+    },
+    {
+      "title": "骗局",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "特别点名的高水准系列前作。",
+      "quote": "尤其是第13位陪审员圈套和骗局",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 421.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 421.606
+      }
+    },
+    {
+      "title": "三棱死亡救赎",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入时空穿梭题材国推，介绍口碑及案件设定。",
+      "quote": "三棱死亡救赎这本书也是最近比较火的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 447.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 447.238
+      }
+    },
+    {
+      "title": "咒语",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比时空穿梭诡计。",
+      "quote": "类似咒语这个时空穿梭轨迹的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 447.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 447.238
+      }
+    },
+    {
+      "title": "四叶草",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱喜马拉雅原创悬疑小说大赛获奖作品。",
+      "quote": "一个是四叶草，这也是喜马拉雅",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 536.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 536.742
+      }
+    },
+    {
+      "title": "出走的春天",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因朋友推荐而选购的国产悬疑小说。",
+      "quote": "出走的春天，这本书也是被伙伴安利推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 545.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 545.382
+      }
+    },
+    {
+      "title": "七个会议",
+      "author": "池井户润",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对日本职场题材产生兴趣，趁库存尚有时购入。",
+      "quote": "我对这个题材很感兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 573.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 589.286
+      }
+    },
+    {
+      "title": "再见，神明",
+      "author": "麻耶雄嵩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "粉丝赠送的福利书，整体评价水准很高。",
+      "quote": "伙伴给我的投喂水准都特别的高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 642.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 655.27
+      }
+    },
+    {
+      "title": "金永师的记忆",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "粉丝赠送的福利书，整体评价水准很高。",
+      "quote": "伙伴给我的投喂水准都特别的高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 646.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 655.27
+      }
+    },
+    {
+      "title": "麦卡托如是说",
+      "author": "麻耶雄嵩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "粉丝赠送的福利书，整体评价水准很高。",
+      "quote": "伙伴给我的投喂水准都特别的高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 646.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 655.27
+      }
+    },
+    {
+      "title": "六个说谎的大学生",
+      "author": "浅仓秋成",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "粉丝赠送的福利书，整体评价水准很高。",
+      "quote": "伙伴给我的投喂水准都特别的高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 646.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 655.27
+      }
+    },
+    {
+      "title": "头号书迷",
+      "author": "斯蒂芬·金",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前寄给粉丝的书因对方已有而被寄回。",
+      "quote": "斯蒂芬金的头号舒尼又回到我手里了呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 674.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 717.446
+      }
+    },
+    {
+      "title": "乱神馆记之蝶梦",
+      "author": "水天一色",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝寄来的旧版本。",
+      "quote": "这有一个乱神馆祭蝶梦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 693.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 693.926
+      }
+    },
+    {
+      "title": "白色长廊下",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝赠书，提及自己也没有此书。",
+      "quote": "然后这个是白色长廊下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 693.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 693.926
+      }
+    },
+    {
+      "title": "新人性的证明",
+      "author": "森村诚一",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱粉丝赠书时提及。",
+      "quote": "这边我也没有新人性的证明",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 693.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 693.926
+      }
+    },
+    {
+      "title": "幽灵",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝寄来的旧版本。",
+      "quote": "然后是老版本的幽灵复仇者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 708.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 708.102
+      }
+    },
+    {
+      "title": "复仇者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝寄来的旧版本。",
+      "quote": "老版本的幽灵复仇者、救赎者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 708.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 708.102
+      }
+    },
+    {
+      "title": "救赎者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝寄来的旧版本。",
+      "quote": "复仇者、救赎者，还有一个警察",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 708.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 708.102
+      }
+    },
+    {
+      "title": "警察",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝寄来的旧版本。",
+      "quote": "还有一个警察。因为现在出新版了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 708.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 708.102
+      }
+    },
+    {
+      "title": "知更鸟",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是尤·奈斯博系列中特别强的作品。",
+      "quote": "这两本是在尤奈斯博系列里也是特别强的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 717.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 717.446
+      }
+    },
+    {
+      "title": "雪人",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是尤·奈斯博系列中特别强的作品。",
+      "quote": "这两本是在尤奈斯博系列里也是特别强的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 717.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 717.446
+      }
+    }
+  ]
+}

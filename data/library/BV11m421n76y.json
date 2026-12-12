@@ -1,0 +1,227 @@
+{
+  "bvid": "BV11m421n76y",
+  "title": "99读书人新出了一套黄金时代6本！真的好貌美～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-03-28",
+  "pubdate": 1711611068,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 300,
+      "source": "SenseVoice"
+    }
+  ],
+  "intro_kind": "开箱",
+  "items": [
+    {
+      "title": "斯坦顿红宅之谜",
+      "author": "A.A.米尔恩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍，知名度较高，篇幅较短，预计好读。",
+      "quote": "这本书不是很厚，应该还比较好读。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 54.63
+      }
+    },
+    {
+      "title": "火焰缤纷的迷宫",
+      "author": "托马斯·W.汉肖",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前没有听说过，开箱时觉得篇幅较短。",
+      "quote": "这本书我就完全没有听说了。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 59.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 61.254
+      }
+    },
+    {
+      "title": "古怪的新房客",
+      "author": "玛丽·贝洛克·朗兹",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "前三本中简介最吸引她，尚未给出读后评价。",
+      "quote": "这个介绍相对来说是这三本里现在最吸引我的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 72.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 97.094
+      }
+    },
+    {
+      "title": "桑戴克的王牌",
+      "author": "R.奥斯汀·弗里曼",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍反叙式推理及逐步还原犯罪过程的趣味。",
+      "quote": "就悬疑的趣味就在于对犯罪过程的逐步揭露和层层还原吧。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 106.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 126.214
+      }
+    },
+    {
+      "title": "消失的目击证人",
+      "author": "安娜·凯瑟琳·格林",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍作者首部推理作品及其文学史地位。",
+      "quote": "这本书可以算是侦探小说的奠基石",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 140.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 150.278
+      }
+    },
+    {
+      "title": "漫长的告别",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "文学性较强，阅读过程漫长，但读完仍觉得非常好看。",
+      "quote": "当然我读完了还是觉得非常好看的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 175.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.278
+      }
+    },
+    {
+      "title": "诗人",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为文学性较强、阅读较慢但读完觉得好看的例子。",
+      "quote": "都是有这个问题。当然我读完了还是觉得非常好看的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.278
+      }
+    },
+    {
+      "title": "丝绸之路密码1",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "豆瓣评分高但评价人数少，计划补读古风推理。",
+      "quote": "所以我并不知道他是好是坏。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 213.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 213.318
+      }
+    },
+    {
+      "title": "丝绸之路密码2",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与第一、三册一起开箱，计划亲自阅读后判断。",
+      "quote": "所以我就想说自己读一下，看看他到底什么情况。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 213.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 227.366
+      }
+    },
+    {
+      "title": "丝绸之路密码3",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "三册均列入古风推理待读范围，尚无实际评价。",
+      "quote": "所以我想一起读一下。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 213.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 261.606
+      }
+    },
+    {
+      "title": "西游记",
+      "author": "吴承恩",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《丝绸之路密码》时引用宣传语提及。",
+      "quote": "西游记之后更真实、更凶险也更诡秘的大唐西域历险记。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 255.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 255.75
+      }
+    }
+  ]
+}

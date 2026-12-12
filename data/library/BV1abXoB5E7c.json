@@ -1,0 +1,1024 @@
+{
+  "bvid": "BV1abXoB5E7c",
+  "title": "超超超巨型推理小说开箱！桌面完全堆不下",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-03-30",
+  "pubdate": 1774834268,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 1036,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "黄土馆事件",
+      "author": "阿津川辰海",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "本月最期待的新书，尚未阅读。",
+      "quote": "这是我这个月最期待的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 18.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 27.654
+      }
+    },
+    {
+      "title": "父亲的复仇",
+      "author": "呼延云",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "《真相推理师：复仇》再版，节奏快，适合入门。",
+      "quote": "因为我很喜欢这个书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 20.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 501.862
+      }
+    },
+    {
+      "title": "红莲馆事件",
+      "author": "阿津川辰海",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍馆系列四重奏的前作。",
+      "quote": "一部是红色的红莲馆",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 27.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 27.654
+      }
+    },
+    {
+      "title": "苍海馆事件",
+      "author": "阿津川辰海",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍馆系列前作，另购入作者签名版。",
+      "quote": "就这个沧海馆事件给大家看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 27.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 398.918
+      }
+    },
+    {
+      "title": "设局",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比《父亲的复仇》的爽文风格。",
+      "quote": "有点类似于呃社局和化工女王的逆袭",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 45.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 45.958
+      }
+    },
+    {
+      "title": "化工女王的逆袭",
+      "author": "燕垒生",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比《父亲的复仇》的爽文风格。",
+      "quote": "社局和化工女王的逆袭",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 45.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 45.958
+      }
+    },
+    {
+      "title": "所有玩过的人",
+      "author": "时晨",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "熬夜读完并打出五星，还为作者拉票。",
+      "quote": "也是我熬夜看完怒打五行的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 66.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 66.086
+      }
+    },
+    {
+      "title": "韩丽",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示的欧美作品，尚未读过。",
+      "quote": "这一本是一个欧美作品，叫做韩丽",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 95.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.366
+      }
+    },
+    {
+      "title": "野兽必死",
+      "author": "尼古拉斯·布莱克",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍布莱克的经典作品及不同版本。",
+      "quote": "野兽必死和世灭之壳",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 109.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 109.574
+      }
+    },
+    {
+      "title": "死亡之壳",
+      "author": "尼古拉斯·布莱克",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍布莱克的经典作品及其不同译名。",
+      "quote": "也被翻译成死亡之壳",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 109.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 109.574
+      }
+    },
+    {
+      "title": "皇帝的鼻烟壶",
+      "author": "约翰·迪克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "特别喜欢，列为卡尔五大神作之一。",
+      "quote": "我特别喜欢这一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 127.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 141.478
+      }
+    },
+    {
+      "title": "犹大之窗",
+      "author": "约翰·迪克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "评价高于自己特别喜欢的《皇帝的鼻烟壶》。",
+      "quote": "皇帝的鼻烟壶仅次于犹大之窗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 127.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 127.558
+      }
+    },
+    {
+      "title": "三口棺材",
+      "author": "约翰·迪克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列为评价高于《皇帝的鼻烟壶》的神作。",
+      "quote": "三口棺材的神作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 141.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 141.478
+      }
+    },
+    {
+      "title": "燃烧的法庭",
+      "author": "约翰·迪克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "他人评价很高，UP主自己感觉一般。",
+      "quote": "但这本书我一般啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 146.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 146.534
+      }
+    },
+    {
+      "title": "四种物证",
+      "author": "约翰·迪克森·卡尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "有别于卡尔常见的密室风格，阅读有一定难度。",
+      "quote": "这本书阅读起来是有点难度的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 146.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 176.518
+      }
+    },
+    {
+      "title": "天方夜谭谋杀案",
+      "author": "约翰·迪克森·卡尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "觉得故事搞笑荒诞，读起来挺有意思。",
+      "quote": "这本书其实还挺有意思的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 193.318
+      }
+    },
+    {
+      "title": "绿胶囊之谜",
+      "author": "约翰·迪克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为水准不错，另介绍了纸张和装帧。",
+      "quote": "这两本的水准也不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 196.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 196.486
+      }
+    },
+    {
+      "title": "普雷格庄园谜案",
+      "author": "约翰·迪克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及旧译名《瘟疫庄》，认为水准不错。",
+      "quote": "这本书原名叫做瘟疫庄",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 196.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 196.486
+      }
+    },
+    {
+      "title": "脑髓地狱",
+      "author": "梦野久作",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "特价购入日本四大奇书之一，赞赏装帧和价格。",
+      "quote": "这个是我买的一个特价款的恼水地狱",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 224.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 224.166
+      }
+    },
+    {
+      "title": "杀人游戏",
+      "author": "雷钧",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是国产推理短篇中本格程度很高的作品集。",
+      "quote": "国推短片里面本格程度很高的一本水准都不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 253.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 256.39
+      }
+    },
+    {
+      "title": "耳中人",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "中国奇谭图像书单册，有中式微恐风格，准备阅读。",
+      "quote": "耳中人。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 306.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 306.342
+      }
+    },
+    {
+      "title": "小雪",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "中国奇谭图像书单册，准备优先阅读。",
+      "quote": "我现在准备想看的是那个小雪和尔中人这两篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 324.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 355.942
+      }
+    },
+    {
+      "title": "三郎",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示中国奇谭图像书单册。",
+      "quote": "三郎。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 344.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 344.518
+      }
+    },
+    {
+      "title": "大鸟",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示中国奇谭图像书单册。",
+      "quote": "这个是大鸟。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 345.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 345.958
+      }
+    },
+    {
+      "title": "拜山",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示中国奇谭图像书，提及封面诡异。",
+      "quote": "然后拜山它的封面设计就是",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 350.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 350.47
+      }
+    },
+    {
+      "title": "刑篇",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示中国奇谭图像书时提及，书名待核。",
+      "quote": "比较诡异的刑篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 355.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 355.942
+      }
+    },
+    {
+      "title": "大贵人",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后展示的中国奇谭图像书单册。",
+      "quote": "最后一个是大贵人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 355.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 355.942
+      }
+    },
+    {
+      "title": "长安一〇八案：龙首劫",
+      "author": "廖舒波",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示系列第二本，尚不清楚是否延续法庭辩论。",
+      "quote": "长安108案龙首杰",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 372.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 372.454
+      }
+    },
+    {
+      "title": "皮肤沙",
+      "author": "廖舒波",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾长安一〇八案系列前作，具体书名待核。",
+      "quote": "之前的一本叫做皮肤沙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 372.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 372.454
+      }
+    },
+    {
+      "title": "饿的",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示购入的签名刷边版，书名听写不清。",
+      "quote": "饿的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 425.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 425.702
+      }
+    },
+    {
+      "title": "百鬼夜行·阳",
+      "author": "京极夏彦",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已有旧版刷边本，又购入二版刷边本。",
+      "quote": "这个百鬼夜行阴阳",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 460.71
+      }
+    },
+    {
+      "title": "百鬼夜行·阴",
+      "author": "京极夏彦",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与阳册一起介绍，补购二版刷边本。",
+      "quote": "这个百鬼夜行阴阳",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 460.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 460.71
+      }
+    },
+    {
+      "title": "他的契约",
+      "author": "蔡骏",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示蔡骏新书签名刷边版，喜欢猫咪刷边。",
+      "quote": "他的契约，这是蔡俊老师的一本铅本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 488.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 488.134
+      }
+    },
+    {
+      "title": "鬼笑石",
+      "author": "呼延云",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及已经收藏了作者亲签版。",
+      "quote": "我已经有他的那个鬼笑时的亲签了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 514.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 514.982
+      }
+    },
+    {
+      "title": "空城计",
+      "author": "呼延云",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回忆自己也收藏了这本书的亲签版。",
+      "quote": "空城计的亲亲",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 521.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 521.542
+      }
+    },
+    {
+      "title": "黄油",
+      "author": "柚木麻子",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍近期热门作品及随书附赠的周边。",
+      "quote": "黄油是最近爆火的一个现象级的一个呃作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 537.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 537.03
+      }
+    },
+    {
+      "title": "生命",
+      "author": "村田沙耶香",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友多次推荐后购入，准备阅读，书名待核。",
+      "quote": "生命是酸甜沙椰香的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 559.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 559.526
+      }
+    },
+    {
+      "title": "吹小号的天鹅",
+      "author": "E.B.怀特",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为怀特的童话特别好看，很适合孩子阅读。",
+      "quote": "童话也是特别好看的，很适合孩子来看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 583.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 595.846
+      }
+    },
+    {
+      "title": "精灵鼠小弟",
+      "author": "E.B.怀特",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为怀特的童话特别好看，很适合孩子阅读。",
+      "quote": "童话也是特别好看的，很适合孩子来看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 583.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 595.846
+      }
+    },
+    {
+      "title": "夏洛的网",
+      "author": "E.B.怀特",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为怀特的童话特别好看，很适合孩子阅读。",
+      "quote": "童话也是特别好看的，很适合孩子来看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 583.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 595.846
+      }
+    },
+    {
+      "title": "远视",
+      "author": "郭沛文",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "期待长沙三部曲收官作，尚在考虑阅读顺序。",
+      "quote": "然后这个远视它的这个封面风格跟刹那是一脉相承的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 603.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 667.59
+      }
+    },
+    {
+      "title": "刹那",
+      "author": "郭沛文",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读过后觉得超级好看，后文再次肯定。",
+      "quote": "之前我看过他的菜卖超级好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 608.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 608.998
+      }
+    },
+    {
+      "title": "鹌鹑",
+      "author": "郭沛文",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "长沙三部曲中的一本，尚未购入，计划补买。",
+      "quote": "那鹌鹑这本书我都没有，我得买一个鹌鹑",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 628.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 628.07
+      }
+    },
+    {
+      "title": "扮鬼脸",
+      "author": "宫部美雪",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "超级喜欢其独特的灵异恐怖风格，适合入门。",
+      "quote": "因为我超级喜欢这一本公夫美雪的扮鬼脸",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 682.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 682.406
+      }
+    },
+    {
+      "title": "所罗门的伪证",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列为自己很喜欢的宫部美雪长篇作品。",
+      "quote": "我也很喜欢他的作品，包括像很厚的所罗门的伪装",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 691.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 691.622
+      }
+    },
+    {
+      "title": "模仿犯",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列为自己很喜欢的宫部美雪长篇作品。",
+      "quote": "包括像很厚的所罗门的伪装和模仿范",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 691.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 691.622
+      }
+    },
+    {
+      "title": "继父",
+      "author": "宫部美雪",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "风格独特又带有喜剧色彩，适合入门阅读。",
+      "quote": "典型风格的作品，但是却很适合",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 726.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 726.374
+      }
+    },
+    {
+      "title": "魔女嘉莉",
+      "author": "斯蒂芬·金",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示斯蒂芬·金的两部知名作品之一。",
+      "quote": "史蒂芬金魔女佳丽和乐园",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 750.15
+      },
+      "evidence": {
+        "page": 1,
+        "start": 750.15
+      }
+    },
+    {
+      "title": "乐园",
+      "author": "斯蒂芬·金",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示斯蒂芬·金的两部知名作品之一。",
+      "quote": "史蒂芬金魔女佳丽和乐园",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 750.15
+      },
+      "evidence": {
+        "page": 1,
+        "start": 750.15
+      }
+    },
+    {
+      "title": "我是异类，你是怪物",
+      "author": "白井智之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "强烈推荐其中的《天使与怪物》，未评价全书。",
+      "quote": "我强烈强烈推荐所有人都去读这一篇天使与怪物",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 759.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 780.646
+      }
+    },
+    {
+      "title": "上瘾谜题",
+      "author": "白井智之",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾其中改变自己对作者看法的一篇短篇。",
+      "quote": "上瘾谜题里面的上瘾侦探",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 780.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 780.646
+      }
+    },
+    {
+      "title": "乐园是侦探不在的地方",
+      "author": "斜线堂有纪",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示囤购的精装版。",
+      "quote": "乐园是侦探不在的地方",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 820.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 820.71
+      }
+    },
+    {
+      "title": "I的悲剧",
+      "author": "米泽穗信",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示囤购的精装版。",
+      "quote": "这也是我囤的哀的杯具",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 834.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 834.246
+      }
+    }
+  ]
+}

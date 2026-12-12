@@ -1,0 +1,644 @@
+{
+  "bvid": "BV1u4421A7gu",
+  "title": "1月推理月度复盘！这个月有点进步是在欧美读了三本，可喜可贺～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-02-04",
+  "pubdate": 1706976593,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 607,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "外科医生",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第一，节奏快、悬念强，医学描写极具真实感。",
+      "quote": "节奏快，悬念强",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 15.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 18.214
+      }
+    },
+    {
+      "title": "气球人",
+      "author": "陈浩基",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第二，设定有趣，尤其喜欢后期篇目。",
+      "quote": "陈浩基真的是国推第一人，很有趣的设定系推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 51.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 52.838
+      }
+    },
+    {
+      "title": "乱步异人馆",
+      "author": "江户川乱步",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第三，气氛妖异诡谲，兼具戏剧性与合理推断。",
+      "quote": "既充满妖异，诡谲的气氛又有着合心合理的推断",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 86.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 98.15
+      }
+    },
+    {
+      "title": "6小时后你会死",
+      "author": "高野和明",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最惊喜，推理较弱却令人感动落泪。",
+      "quote": "本月最惊喜，6小时后你会死",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 117.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 117.542
+      }
+    },
+    {
+      "title": "消失的13级台阶",
+      "author": "高野和明",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较作者其他作品时表示读感平平，内心没有波澜。",
+      "quote": "还是嗯人类灭绝，我都觉得平平",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 125.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 125.222
+      }
+    },
+    {
+      "title": "人类灭绝",
+      "author": "高野和明",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较作者其他作品时表示读感平平，内心没有波澜。",
+      "quote": "还是嗯人类灭绝，我都觉得平平",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 125.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 125.222
+      }
+    },
+    {
+      "title": "亡者在放学后归来",
+      "author": "秋吉理香子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，认为是作者最差的一本，特别无聊。",
+      "quote": "秋吉李箱子最差的一本特别无聊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 161.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 161.958
+      }
+    },
+    {
+      "title": "敲响密室之门",
+      "author": "青崎有吾",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "动机比较雷，最喜欢同名篇，但诡计已被大量借用。",
+      "quote": "虽然整本书的动机都比较雷",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 168.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 179.974
+      }
+    },
+    {
+      "title": "图书馆之谜",
+      "author": "青崎有吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为动机设计的负面例子提及。",
+      "quote": "你只要不写图书馆那样的动机",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 179.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 179.974
+      }
+    },
+    {
+      "title": "敲响密室之门2",
+      "author": "青崎有吾",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与第一本水准接近，稍微逊色。",
+      "quote": "跟上一本的水准差不多嗯，稍微差一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 193.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 193.958
+      }
+    },
+    {
+      "title": "企鹅公路",
+      "author": "森见登美彦",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "解谜成分很少，整体比较无聊。",
+      "quote": "这本书比较无聊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 199.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 209.798
+      }
+    },
+    {
+      "title": "叛逆女儿，完美母亲",
+      "author": "凑佳苗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "主题统一，整体性强，尤其赞赏第二篇的结构和误导。",
+      "quote": "它是凑家苗的水准之作，可以看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 213.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 215.142
+      }
+    },
+    {
+      "title": "金色梦乡",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "重读依然好看，亲情、爱情和友情令人治愈。",
+      "quote": "金色梦乡也是复读的一本，这个还是很好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 246.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 246.566
+      }
+    },
+    {
+      "title": "傲慢与善良",
+      "author": "辻村深月",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "善于娓娓道来，具有社会现实色彩，更推荐男性阅读。",
+      "quote": "傲慢与善良更推荐男生阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 274.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 274.918
+      }
+    },
+    {
+      "title": "相亲中毒",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人很喜欢，相亲中的奇葩经历和伎俩趣味性强。",
+      "quote": "趣味性更强，适合女生阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 274.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 309.542
+      }
+    },
+    {
+      "title": "火车",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于比较《傲慢与善良》的剧情与水准。",
+      "quote": "但这本跟火车完全是没法比的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 301.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 301.51
+      }
+    },
+    {
+      "title": "亡灵之舞",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "不可能犯罪短篇全集下册，整体不如上册。",
+      "quote": "整体不如饿狼之夜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 327.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 329.254
+      }
+    },
+    {
+      "title": "饿狼之夜",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为对比提及，整体优于《亡灵之舞》。",
+      "quote": "整体不如饿狼之夜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 329.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 329.254
+      }
+    },
+    {
+      "title": "一生悬命",
+      "author": "陆春吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "社会派佳作，文笔流畅、节奏好，遗憾是梗较老。",
+      "quote": "国推中的社会派佳作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 338.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 346.982
+      }
+    },
+    {
+      "title": "长夜难明：双星",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "辜负期待，诡计老套，人物动机和生活常识存在问题。",
+      "quote": "长夜难明双星，对不起我对他的期待",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 338.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 369.702
+      }
+    },
+    {
+      "title": "谋杀夏天",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为属于国产推理的一般水准。",
+      "quote": "这个绝对就是国推的一般水准了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 338.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 412.806
+      }
+    },
+    {
+      "title": "宽恕之城",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "强烈推荐，故事密度适宜，动作和对话刻画人物动人。",
+      "quote": "读者已经泪流满面了，强烈推荐的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 338.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 453.254
+      }
+    },
+    {
+      "title": "人鱼",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到读过此书再读《宽恕之城》体验更好。",
+      "quote": "如果你读过心理罪和人鱼的话，感受会更好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 424.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 424.486
+      }
+    },
+    {
+      "title": "被诅咒的木乃伊",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "跨界联动有新意，但故事本身没什么意思。",
+      "quote": "但是其实故事本身是没什么意思的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 463.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 463.686
+      }
+    },
+    {
+      "title": "加有巧克力",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "偏少年文学，推荐十岁左右的孩子阅读。",
+      "quote": "这本书推荐10岁左右的孩子读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 490.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 491.686
+      }
+    },
+    {
+      "title": "老风",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是弥托邦最好看的一本，前半极佳，后半转为无聊。",
+      "quote": "弥托邦最好看的一本推理，前半本好看到爆炸",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 499.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 500.71
+      }
+    },
+    {
+      "title": "黑屋吊影",
+      "author": "贵志祐介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比前一本书前半段的恐怖氛围。",
+      "quote": "就是黑屋吊影的那个味儿",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 500.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 500.71
+      }
+    },
+    {
+      "title": "蒸汽之虎",
+      "author": "霞流一",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "完全不能接受解答，也无法体会其中的幽默。",
+      "quote": "我完全不能接受，也get不到幽默点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 527.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 527.846
+      }
+    },
+    {
+      "title": "首断地藏",
+      "author": "霞流一",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "回顾读过的三本霞流一作品，明确表示都不喜欢。",
+      "quote": "不喜欢这本书已经进进这个作家已经进入了我的雷榜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 527.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 541.734
+      }
+    },
+    {
+      "title": "骆驼杀人",
+      "author": "霞流一",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "回顾读过的三本霞流一作品，明确表示都不喜欢。",
+      "quote": "不喜欢这本书已经进进这个作家已经进入了我的雷榜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 527.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 541.734
+      }
+    },
+    {
+      "title": "大无限",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推理评论集，主观评述不错，适合与《推理试点》互补。",
+      "quote": "我觉得还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 548.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 551.462
+      }
+    },
+    {
+      "title": "推理试点",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "二月阅读的客观总结类书籍，适合搭配评论集阅读。",
+      "quote": "这两本互补着看挺好的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 552.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 559.206
+      }
+    },
+    {
+      "title": "爱伦·坡故事集",
+      "author": "埃德加·爱伦·坡",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍代表篇目，并比较爱伦·坡对江户川乱步的影响。",
+      "quote": "这里面有摩格街凶杀案、玛丽罗热、黑猫、金甲虫",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 578.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 580.518
+      }
+    }
+  ]
+}

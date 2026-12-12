@@ -1,0 +1,378 @@
+{
+  "bvid": "BV1jBNGePEZh",
+  "title": "速速避雷💣怎么有这么难看的书啊！！！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-02-08",
+  "pubdate": 1739028181,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 509,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "如厌魅附身之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第一，灵异氛围掩藏伏笔，结尾反转非常惊艳。",
+      "quote": "这本书真的让我很惊艳，非常惊艳的一本书。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 40.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 104.55
+      }
+    },
+    {
+      "title": "如凶鸟忌讳之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第二，非常喜欢叙述风格、封闭环境和谜底。",
+      "quote": "再加上还不错的谜底，嗯，非常喜欢这本书。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 110.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 141.702
+      }
+    },
+    {
+      "title": "波洛圣诞探案记",
+      "author": "阿加莎·克里斯蒂",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第三，人物鲜明，场景生动，诡计稍旧但颇有情怀。",
+      "quote": "场景，还有第一轮审讯的场景都非常的有画面感",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 151.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 169.958
+      }
+    },
+    {
+      "title": "第46号密室",
+      "author": "有栖川有栖",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "觉得设定比较无聊，不过故事能够自圆其说。",
+      "quote": "暴风雪山庄的一个设定比较无聊，但是能自圆其说。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 151.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 370.15
+      }
+    },
+    {
+      "title": "黑色睡莲",
+      "author": "米歇尔·普西",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "月度最失望，诡计容易看破，线索不公平，结构套路化。",
+      "quote": "故意给出假线索，这绝对落了下场。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 212.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 243.078
+      }
+    },
+    {
+      "title": "木偶的恨意",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "与《黑色睡莲》叙述结构高度相似，批评两书过于公式化。",
+      "quote": "太套路了，这是我见过最公式化的两本书。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 251.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 258.79
+      }
+    },
+    {
+      "title": "宿命",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "风格老旧，阅读不流畅，结尾也显得老套无聊。",
+      "quote": "我完全不喜欢这本书，风格非常老旧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 282.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 282.95
+      }
+    },
+    {
+      "title": "关能的",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "前半部分无聊，叙述性诡计对自己毫无冲击力。",
+      "quote": "这种虚鬼对我来说毫无冲击力，前半部分又比较无聊。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 298.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 298.214
+      }
+    },
+    {
+      "title": "新干线劫杀案",
+      "author": "东野圭吾",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "古早日式纯诡计推理，简单易读，适合轻松消遣。",
+      "quote": "虽然简单，但是真真好毒下饭。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 318.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 318.374
+      }
+    },
+    {
+      "title": "没有凶手的杀人夜",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "觉得短篇颇有意思，尤其喜欢其中两篇，末篇诡计未猜到。",
+      "quote": "东野的短片比岛田的短片有意思一些。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 330.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 330.854
+      }
+    },
+    {
+      "title": "祈愿女神",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "延续前作温柔缱绻的氛围，没有推理。",
+      "quote": "比较温柔缱绻，嗯，但是没有推理。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 348.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 350.758
+      }
+    },
+    {
+      "title": "祈念守护人",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍续作时提及前作，两书氛围相近。",
+      "quote": "祈念守护人的续作也是类似的调调",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 350.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 350.758
+      }
+    },
+    {
+      "title": "夏日幽灵",
+      "author": "乙一",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "仅明确称赞封面好看，未评价全书内容。",
+      "quote": "这本书封面非常的好看，封面给一个好评。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 361.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 361.478
+      }
+    },
+    {
+      "title": "藏书室女尸之谜",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "猜测是否为《第46号密室》所借鉴的作品。",
+      "quote": "会是常书是女尸吗？",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 391.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 391.174
+      }
+    },
+    {
+      "title": "怪谈研究史",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "都市怪谈与解答相结合的短篇集，评价中规中矩。",
+      "quote": "比较中规中矩的一个作品。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 401.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 401.158
+      }
+    },
+    {
+      "title": "如首无作祟之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍三津田信三的怪谈短篇集时提及。",
+      "quote": "其中对胸鸟和手乌都有所提及",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 401.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 401.158
+      }
+    },
+    {
+      "title": "第八日的蝉",
+      "author": "角田光代",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "明确列为踩雷作品，不满对男性责任的淡化。",
+      "quote": "第八日的蝉这不是一个推理，不好看。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 415.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 415.718
+      }
+    },
+    {
+      "title": "一个都不会放过",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "列入连续踩雷作品，认为主要人物的行为缺乏逻辑。",
+      "quote": "那死去的这个男主行为是缺乏逻辑性的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 432.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 432.838
+      }
+    },
+    {
+      "title": "新年F岛漂流密室事件",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "一星",
+      "reason": "首案解答就令人极度失望，明确劝大家别买别看。",
+      "quote": "但是从我的角度建议大家别买别看。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 452.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 494.342
+      }
+    }
+  ]
+}

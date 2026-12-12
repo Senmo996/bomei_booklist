@@ -1,0 +1,435 @@
+{
+  "bvid": "BV1Sf421q7pR",
+  "title": "重磅｜推理书籍开箱！其中一本12年前看过就打印出来了，2024如果只让我推荐一本那就是它！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-07-20",
+  "pubdate": 1721479968,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 542,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "七个证人",
+      "author": "西村京太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "开箱级推荐",
+      "reason": "全程高能，另类法庭辩护与暴风雪山庄，年度首推。",
+      "quote": "如果你只要看一本推理小说的话，就看这个7个证人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 16.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 16.038
+      }
+    },
+    {
+      "title": "苍海馆事件",
+      "author": "阿津川辰海",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍馆系列第二部，称封面漂亮，听说口碑一般。",
+      "quote": "但这本这本书好像口碑比较一般",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 16.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 133.926
+      }
+    },
+    {
+      "title": "双曲线杀人事件",
+      "author": "西村京太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与《七个证人》并列为作者足以吃一辈子的佳作。",
+      "quote": "靠这本书和双曲线足够吃一辈子",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 88.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 88.87
+      }
+    },
+    {
+      "title": "星咏师的记忆",
+      "author": "阿津川辰海",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "6月阅读第一名",
+      "reason": "位列UP主六月阅读榜首。",
+      "quote": "是我的6月的阅读第一名就是新勇士的记忆",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 108.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 108.518
+      }
+    },
+    {
+      "title": "红莲馆事件",
+      "author": "阿津川辰海",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认可诡计，但非常讨厌侦探的人设。",
+      "quote": "轨迹还可以，但是侦探的人设太讨厌了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 121.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 137.99
+      }
+    },
+    {
+      "title": "黄土馆事件",
+      "author": "阿津川辰海",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍馆系列时提到的第三部。",
+      "quote": "第三座叫做黄托管事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 121.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 121.574
+      }
+    },
+    {
+      "title": "桥头楼上",
+      "author": "Priest",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "得知是推理作品后购入，注意到开本小、采用对话形式。",
+      "quote": "它其实是一个推理类的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 145.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 151.878
+      }
+    },
+    {
+      "title": "花非花雾非雾（第一部）",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示购入的叙述性诡计合集第一部。",
+      "quote": "然后我自己买的这个是第一步",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 187.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 187.718
+      }
+    },
+    {
+      "title": "花非花雾非雾（第二部）",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "第二部购买两本签名版，准备将其中一本赠送读者。",
+      "quote": "第二步，我买了两本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 200.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.886
+      }
+    },
+    {
+      "title": "揉眼睛的女人",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱科幻短篇集，支持作者，但自称对科幻不太感冒。",
+      "quote": "虽然我对科幻不太感冒，不一定能看懂",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 230.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 237.798
+      }
+    },
+    {
+      "title": "家日和",
+      "author": "奥田英朗",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时分享比价后退货重新购买的经历。",
+      "quote": "这本书是奥汀英朗的嘉日盒",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 253.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 253.798
+      }
+    },
+    {
+      "title": "如魔偶招致之物",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示新书，称赞双封面设计，尚待读。",
+      "quote": "里面的封面也是非常貌美的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 276.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 276.646
+      }
+    },
+    {
+      "title": "如生灵双生之物",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与另一部新书一同展示，喜欢封面，留待读时拆封。",
+      "quote": "等我读的时候再给大家拆吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 276.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 290.95
+      }
+    },
+    {
+      "title": "女王蜂",
+      "author": "横沟正史",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠送的绝版金田一探案作品。",
+      "quote": "纪念一探极女王风，这个是个绝版的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 330.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 330.47
+      }
+    },
+    {
+      "title": "终结",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝寄来的第二本赠书，仅报出书名。",
+      "quote": "终结。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 340.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 340.166
+      }
+    },
+    {
+      "title": "拉普拉斯的魔女",
+      "author": "东野圭吾",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "明确认为作品水准不怎么样。",
+      "quote": "这本书虽然水准不怎么样",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 343.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 343.654
+      }
+    },
+    {
+      "title": "恶之教典",
+      "author": "贵志祐介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠送的台版绝版套书，考虑年底抽奖送出。",
+      "quote": "一套台版的遏制教点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 351.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 351.622
+      }
+    },
+    {
+      "title": "推理十周年纪念特辑",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠送的纪念特辑，自己已有收藏，提及喜欢的作者。",
+      "quote": "推理十周年纪念特辑，这套书我是有的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 370.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 370.278
+      }
+    },
+    {
+      "title": "模仿的杀意",
+      "author": "中町信",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "一直很想看但尚未阅读，决定留下粉丝赠送的台版自读。",
+      "quote": "我下的电子版，但是我没有看呢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 399.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 399.75
+      }
+    },
+    {
+      "title": "绝妙逻辑",
+      "author": "西尾维新",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠送的戏言系列第四部套装。",
+      "quote": "绝妙逻辑是夕言系列的第四部",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 412.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 412.646
+      }
+    },
+    {
+      "title": "海妖的诅咒",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍家族诅咒与庄园谜案，高度赞赏封面设计。",
+      "quote": "这一本，我觉得是封面绝美",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 422.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 440.166
+      }
+    },
+    {
+      "title": "死亡收藏者",
+      "author": "约翰·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍硬汉派连环犯罪题材及旧版书名，称赞封面构思。",
+      "quote": "这是一个偏硬汉派的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 422.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 467.622
+      }
+    }
+  ]
+}

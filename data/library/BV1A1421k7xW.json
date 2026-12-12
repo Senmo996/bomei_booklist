@@ -1,0 +1,283 @@
+{
+  "bvid": "BV1A1421k7xW",
+  "title": "史上最全！横山秀夫阅读顺序指引～）个人向",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-06-21",
+  "pubdate": 1718983682,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 634,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "半落",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "推理薄弱，社会问题挖掘不深，不适合入门。",
+      "quote": "是五本长篇中水平较低的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 223.814
+      }
+    },
+    {
+      "title": "动机",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "适合社会派读者，其中也有值得读的本格短篇。",
+      "quote": "动机这本书里面的逆转之下是一个本格作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 602.95
+      }
+    },
+    {
+      "title": "阴暗的季节",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "短篇集中水平最低，文笔不够老练，剧情欠灵活。",
+      "quote": "如果不是衡山修福的死死粉，我不推荐阅读这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 546.886
+      }
+    },
+    {
+      "title": "超越极限",
+      "author": "横山秀夫",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作者长篇最高作，文学性突出，推理属性较弱。",
+      "quote": "长篇最高作无疑就是这本超越极限",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 196.998
+      }
+    },
+    {
+      "title": "看守眼",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "聚焦普通人的生活，结局令人唏嘘，有多篇值得读。",
+      "quote": "比较推荐的是物报和秘书课的男人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 491.558
+      }
+    },
+    {
+      "title": "震度0",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "长篇入门优选，适合判断自己是否喜欢作者风格。",
+      "quote": "我认为郑度灵是较优的选择",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 200.678
+      }
+    },
+    {
+      "title": "穷追不舍",
+      "author": "横山秀夫",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "整体质量不错，警察故事悬疑感强，建议间隔阅读。",
+      "quote": "这本书也是推荐的，但是那建议大家就是间隔着读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 475.878
+      }
+    },
+    {
+      "title": "真相",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "篇目质量均衡，深入展现小市民的黑暗面。",
+      "quote": "真相这本我是推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 31.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 431.398
+      }
+    },
+    {
+      "title": "临场",
+      "author": "横山秀夫",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "借验尸故事深入探寻人性，适合进阶阅读。",
+      "quote": "你可以继续看临场和真相",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 39.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 285.926
+      }
+    },
+    {
+      "title": "第三时效",
+      "author": "横山秀夫",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作者短篇最高作，篇篇精彩，是短篇入门首选。",
+      "quote": "这本书肯定是最推荐这个入门的，是入门的首选作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 39.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 285.926
+      }
+    },
+    {
+      "title": "昭和64年绑架案",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "规整的社会派推理，警察与记者间的博弈精彩。",
+      "quote": "警察记者之间的种种博弈。这本书是推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 41.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 254.342
+      }
+    },
+    {
+      "title": "空屋",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推理性较弱，但故事扣人心弦，十分感人。",
+      "quote": "推理型最差的一本长篇作品，但是也是很感人的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 41.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 267.622
+      }
+    },
+    {
+      "title": "罗苹计划",
+      "author": "横山秀夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "相对适合注重诡计的本格派读者。",
+      "quote": "相对比较推荐的呢是内地并未出版过的罗平计划",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 175.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 175.174
+      }
+    },
+    {
+      "title": "金币之岛",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "高价购入后发现目标短篇已收录于《动机》。",
+      "quote": "所以这这个完全不推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 609.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 623.046
+      }
+    }
+  ]
+}

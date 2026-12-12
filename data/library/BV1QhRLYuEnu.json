@@ -1,0 +1,129 @@
+{
+  "bvid": "BV1QhRLYuEnu",
+  "title": "紧急开箱！5本折上7折活动马上截止～手慢无",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-03-11",
+  "pubdate": 1741628344,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 190,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "三色猫探案：安息日",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱购入，称赞系列装帧可爱、故事温情。",
+      "quote": "那这个系列颜值是特别特别的高的",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 111.942
+      }
+    },
+    {
+      "title": "三色猫探案：离家出走",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱购入，称赞系列装帧可爱、故事温情。",
+      "quote": "那这个系列颜值是特别特别的高的",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 111.942
+      }
+    },
+    {
+      "title": "三色猫探案：黄昏酒店",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱购入，称赞系列装帧可爱、故事温情。",
+      "quote": "那这个系列颜值是特别特别的高的",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 111.942
+      }
+    },
+    {
+      "title": "三色猫探案：感伤之旅",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱购入，称赞系列装帧可爱、故事温情。",
+      "quote": "那这个系列颜值是特别特别的高的",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 111.942
+      }
+    },
+    {
+      "title": "很久很久以前，在某个地方，果然……",
+      "author": "青柳碧人",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "民间故事结合多种推理诡计，烧脑且对新手友好。",
+      "quote": "五星推荐，而且新手特别友好。",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 61.894
+      }
+    },
+    {
+      "title": "恶意的兔子",
+      "author": "若竹七海",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍女侦探调查少女失踪案件，未评价内容。",
+      "quote": "作者是若竹七海",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 78.438
+      }
+    },
+    {
+      "title": "百年法",
+      "author": "山田宗树",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "盛赞为科幻神作，引人重新思考死亡与生命的价值。",
+      "quote": "绝对的神作不买后悔系列",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 162.31
+      }
+    }
+  ]
+}

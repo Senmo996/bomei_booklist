@@ -1,0 +1,416 @@
+{
+  "bvid": "BV13C411J7er",
+  "title": "神仙打架｜4月推理月度复盘～三强争霸赛",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-05-03",
+  "pubdate": 1714674526,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 585,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "象之首",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "逻辑解答与脑洞设定登峰造极，可进生涯前十。",
+      "quote": "看推理的，不看这本书绝对不行。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 19.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 89.446
+      }
+    },
+    {
+      "title": "去",
+      "author": "白井智之",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "几乎让作者进入自己的阅读黑名单。",
+      "quote": "都是几乎一脚迈进我黑名单的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 44.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.558
+      }
+    },
+    {
+      "title": "名侦探园林更",
+      "author": "白井智之",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "几乎让作者进入自己的阅读黑名单。",
+      "quote": "都是几乎一脚迈进我黑名单的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 44.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.558
+      }
+    },
+    {
+      "title": "名侦探的献祭",
+      "author": "白井智之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾白井智之作品时提及，未进去年年度榜。",
+      "quote": "名侦探的献祭，去年也没有进入我的年度top榜单",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 51.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.558
+      }
+    },
+    {
+      "title": "凝望深渊",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "深入揭示连环杀手的真实面貌，纠正大众误解。",
+      "quote": "第二名，明望深渊，这也是一本看了一周的神作。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 110.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 110.278
+      }
+    },
+    {
+      "title": "连绸纱",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "7.5分",
+      "reason": "虽低于预期，但推理结构硬核，部分解答有亮点。",
+      "quote": "层层签到的推理结构也比较硬核，值得7点5分。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 201.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 250.95
+      }
+    },
+    {
+      "title": "直美与加奈子",
+      "author": "奥田英朗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "节奏出色，紧张感和代入感极强，尤其推荐女性读者。",
+      "quote": "我超级超级喜欢这款，强烈强烈推荐大家入",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 260.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 260.454
+      }
+    },
+    {
+      "title": "我杀死的男人回来了",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "设定有趣，但文笔与结构混乱，实际阅读非常失望。",
+      "quote": "这文笔这结构一塌糊涂。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 346.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 351.622
+      }
+    },
+    {
+      "title": "七次死亡的男人",
+      "author": "西泽保彦",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为比较对象，认为比本月最失望的作品好看得多。",
+      "quote": "气死男三死男两活男都比这个杀死男要好看的多。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 356.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 356.87
+      }
+    },
+    {
+      "title": "三死男",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为比较对象，认为比本月最失望的作品好看得多。",
+      "quote": "气死男三死男两活男都比这个杀死男要好看的多。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 356.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 356.87
+      }
+    },
+    {
+      "title": "两活男",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为比较对象，认为比本月最失望的作品好看得多。",
+      "quote": "气死男三死男两活男都比这个杀死男要好看的多。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 356.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 356.87
+      }
+    },
+    {
+      "title": "七叶树",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "狼人杀式故事有趣，结局尚可，但缺少诡计。",
+      "quote": "故事还是蛮有趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 384.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 384.934
+      }
+    },
+    {
+      "title": "幻觉侦探",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "没有感受到治愈或暗黑的魅力，难以理解其高评价。",
+      "quote": "我不怎么喜欢地铁老人问号一样读完。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 406.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 407.878
+      }
+    },
+    {
+      "title": "精神病预后档案",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "国产悬疑中水准较好，职业替罪题材颇有新意。",
+      "quote": "这是一个国产悬疑小说，在悬疑中水准算好的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 433.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 435.654
+      }
+    },
+    {
+      "title": "龙卧亭杀人事件（上）：贝繁村谜团",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "两大系列首次交汇等亮点突出，推荐岛田书迷阅读。",
+      "quote": "稻田民一定要看的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 455.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 471.718
+      }
+    },
+    {
+      "title": "龙卧亭杀人事件（下）：隐秘的角落",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "两大系列首次交汇等亮点突出，推荐岛田书迷阅读。",
+      "quote": "稻田民一定要看的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 455.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 471.718
+      }
+    },
+    {
+      "title": "危险的斜面",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "故事流畅且略有诡计，但年代久远，惊喜感不足。",
+      "quote": "故事是流畅的，而且略有轨迹。但是因为年代久远，没什么惊喜感",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 475.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 478.278
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记3",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "保持一贯的高水平，古风推理精彩，诚心推荐。",
+      "quote": "一如既往的高水平古风推理好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 529.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 529.702
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记4",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读完第三册后，期待下个月的第四册。",
+      "quote": "期待下个月的4",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 529.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 529.702
+      }
+    },
+    {
+      "title": "第一次",
+      "author": "岛本理生、辻村深月、宫部美雪、森绘都",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "两位期待的作家表现平淡，森绘都的温情故事令人落泪。",
+      "quote": "但没想到两位都在划水，反而是最后一位绘本作家孙都会发挥的非常出色",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 543.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 543.014
+      }
+    },
+    {
+      "title": "6小时后你会死",
+      "author": "高野和明",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "借其中第二篇的中心思想类比《第一次》中的故事。",
+      "quote": "这故事跟6小时后你会死的第二篇，其实中心思想是一样的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 559.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 559.11
+      }
+    }
+  ]
+}

@@ -1,0 +1,1309 @@
+{
+  "bvid": "BV1MNMUzXEtE",
+  "title": "我又入了新的推理大坑！开箱开疯了",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-06-15",
+  "pubdate": 1749919395,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 944,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "侦探往事",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "侦探形象鲜活风趣，激发了对民国推理的浓厚兴趣。",
+      "quote": "就是跃然纸上吧，特别特别风趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 25.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 78.758
+      }
+    },
+    {
+      "title": "侠盗的遗产",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确首推给想尝试民国推理的读者。",
+      "quote": "我推荐大家首推的是侠盗的遗产",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 25.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 206.822
+      }
+    },
+    {
+      "title": "双雄斗智记",
+      "author": "刘半农",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍新购民国推理作品及相关侦探形象。",
+      "quote": "还有双雄斗之记",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 61.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 61.158
+      }
+    },
+    {
+      "title": "李飞探案",
+      "author": "陆澹安",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍民国侦探作品及其作者。",
+      "quote": "像这个李飞探及他的作者是鹿丹安先生",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 91.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 91.078
+      }
+    },
+    {
+      "title": "胡闲探案",
+      "author": "赵苕狂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍民国推理作家时提及。",
+      "quote": "胡仙探的作者赵绍狂",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 105.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 105.19
+      }
+    },
+    {
+      "title": "霍桑探案",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前接触过的民国推理作品。",
+      "quote": "在霍桑探案之前",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 126.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 126.63
+      }
+    },
+    {
+      "title": "民国侦探小说史论",
+      "author": "战玉冰",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "学术论文风格浓厚，仅因个人研究兴趣购入。",
+      "quote": "这个不是很推荐大家来读，这纯粹是自己的兴趣啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 133.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 168.998
+      }
+    },
+    {
+      "title": "博物院的秘密",
+      "author": "孙了红",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购侠盗鲁平作品，尚未读过作者的书。",
+      "quote": "我买了四本博物院的秘密",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 182.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 182.598
+      }
+    },
+    {
+      "title": "木偶的戏剧",
+      "author": "孙了红",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购侠盗鲁平作品，尚未阅读。",
+      "quote": "木偶的戏剧玫瑰之影",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 182.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 182.598
+      }
+    },
+    {
+      "title": "玫瑰之影",
+      "author": "孙了红",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购侠盗鲁平作品，尚未阅读。",
+      "quote": "木偶的戏剧玫瑰之影",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 182.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 182.598
+      }
+    },
+    {
+      "title": "蓝色响尾蛇",
+      "author": "孙了红",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已购买，开箱时尚未找到对应包裹。",
+      "quote": "还有一本蓝蓝色三尾蛇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 198.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 198.886
+      }
+    },
+    {
+      "title": "鬼笑石",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已经读完，又通过荐书团获得一本新书。",
+      "quote": "剩下这个鬼笑食，你们应该都知道，我这已经看完了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 222.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 222.438
+      }
+    },
+    {
+      "title": "属于精神控制",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时简短展示，书名转写存疑。",
+      "quote": "千笔本易珍老师的属于精神控制",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 242.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 242.374
+      }
+    },
+    {
+      "title": "惊探推理之王",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对紫金陈作品改编的解谜游戏书很感兴趣。",
+      "quote": "很想看看他是怎么把这些东西玩起来的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 255.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 397.99
+      }
+    },
+    {
+      "title": "无证之罪",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍解谜游戏书的原著及影视改编。",
+      "quote": "坏小孩常言难民和无证之罪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 292.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 318.598
+      }
+    },
+    {
+      "title": "长夜难明",
+      "author": "紫金陈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "好奇原著如何改编成解谜游戏书。",
+      "quote": "茶业男名他怎么改编呢？想象不到",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 305.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 408.742
+      }
+    },
+    {
+      "title": "坏小孩",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示原著改编的解谜游戏书。",
+      "quote": "大家应该都知道的坏小孩的一个游戏术",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 305.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 348.646
+      }
+    },
+    {
+      "title": "欧拉诅咒",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盒装解谜书之一，尚不熟悉其原型。",
+      "quote": "这个欧拉诅咒我就不是很熟悉了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 318.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 366.022
+      }
+    },
+    {
+      "title": "无罪笔记",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "随解谜游戏书一同展示的配套笔记本。",
+      "quote": "然后还有一个无罪笔记",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 327.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 378.95
+      }
+    },
+    {
+      "title": "绿里",
+      "author": "斯蒂芬·金",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍，仅提到豆瓣评分和口碑。",
+      "quote": "绿理豆瓣应该是8点7分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 430.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 430.374
+      }
+    },
+    {
+      "title": "肖申克的救赎",
+      "author": "斯蒂芬·金",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示自己非常喜欢。",
+      "quote": "肖申克的救赎这个不用说了，我超喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 430.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 430.374
+      }
+    },
+    {
+      "title": "闪灵",
+      "author": "斯蒂芬·金",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友推荐后入手，准备阅读。",
+      "quote": "这个是小伙伴跟我推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 430.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 430.374
+      }
+    },
+    {
+      "title": "11/22/63",
+      "author": "斯蒂芬·金",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "顺带提及该书可能没有续签版权。",
+      "quote": "112263那本书好像没有续版权",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 457.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 457.702
+      }
+    },
+    {
+      "title": "2022年中国年度悬疑小说选",
+      "author": "蔡骏",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因为喜欢其中收录的短篇《空车》而购入。",
+      "quote": "其实之前是比较吸引我的是这个里面有一篇空车",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 477.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 507.494
+      }
+    },
+    {
+      "title": "2023年中国年度悬疑小说选",
+      "author": "蔡骏",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购买2022年选集时顺带收了这一年选集。",
+      "quote": "然后呢，这个2023年的也就顺带着",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 493.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 520.038
+      }
+    },
+    {
+      "title": "2024年什么悬疑小说",
+      "author": "华斯比",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前收过的另一套悬疑小说年选。",
+      "quote": "我之前也收一个呃，2024年什么悬疑小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 493.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 493.446
+      }
+    },
+    {
+      "title": "空车",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "觉得故事非常有意思，读过后特意购买收录它的选集。",
+      "quote": "故事写的非常有意思",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 507.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 520.038
+      }
+    },
+    {
+      "title": "妙探寻凶",
+      "author": "加雷思·莫尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "谜题难度循序渐进，烧脑有趣，适合每天练习逻辑。",
+      "quote": "这个真的是很推荐，是个很另类很有趣的一个数",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 542.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 643.366
+      }
+    },
+    {
+      "title": "汴京听风录",
+      "author": "南飞雁",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱初看像历史悬疑谍战小说。",
+      "quote": "这是一本南飞燕写的变金听风录",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 664.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 664.166
+      }
+    },
+    {
+      "title": "异常",
+      "author": "桐野夏生",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝赠书，主要评价书籍品相。",
+      "quote": "异常品算还是很好的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 696.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 696.198
+      }
+    },
+    {
+      "title": "女郎她死了",
+      "author": "约翰·狄克森·卡尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到粉丝赠书，此前已经读过。",
+      "quote": "这个女郎她死了，我看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 696.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 709.926
+      }
+    },
+    {
+      "title": "独角兽谋杀案",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到粉丝赠书，印象中尚未读过。",
+      "quote": "独角兽谋杀案，我好像没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 696.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 709.926
+      }
+    },
+    {
+      "title": "雾越邸杀人事件",
+      "author": "绫辻行人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已有旧版，这次收到新版。",
+      "quote": "物月底迷暗，我之前的是一个老版的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 709.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 709.926
+      }
+    },
+    {
+      "title": "断头台城杀人事件",
+      "author": "北山猛邦",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝赠送的城系列，称赞保存品相。",
+      "quote": "这个系列除了断头台城，全是全新塑封的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 730.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 730.566
+      }
+    },
+    {
+      "title": "邪魔",
+      "author": "奥田英朗",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝赠送的上下册套书。",
+      "quote": "奥汀英养的鞋膜山下册这一套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 744.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 744.262
+      }
+    },
+    {
+      "title": "新门新娘",
+      "author": "约翰·狄克森·卡尔",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝赠送的卡尔作品。",
+      "quote": "西门新娘",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 755.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 755.974
+      }
+    },
+    {
+      "title": "白修道院谋杀案",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠书，自己已经收藏。",
+      "quote": "白修道院谋杀案，这这个我们有",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 758.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 758.406
+      }
+    },
+    {
+      "title": "红寡妇血案",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠书，自己已经收藏。",
+      "quote": "红寡妇序案这本我有的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 758.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 758.406
+      }
+    },
+    {
+      "title": "皇帝的鼻烟壶",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示自己很喜欢，已经收藏。",
+      "quote": "皇帝的烟壶，这边我也很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 758.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 758.406
+      }
+    },
+    {
+      "title": "燃烧的法庭",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "虽然口碑很好，但个人不是特别喜欢。",
+      "quote": "这个呢就是口碑很好，但是我不是特别喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 758.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 758.406
+      }
+    },
+    {
+      "title": "石禅之前",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠书，此前没有收藏，书名转写存疑。",
+      "quote": "石禅之前这个我也没有",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 773.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 773.926
+      }
+    },
+    {
+      "title": "赫眼",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝赠送的早期小开本。",
+      "quote": "首先有两本贺演和妓馆",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 786.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 786.118
+      }
+    },
+    {
+      "title": "忌馆",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝赠送的早期小开本。",
+      "quote": "首先有两本贺演和妓馆",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 786.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 786.118
+      }
+    },
+    {
+      "title": "球体之蛇",
+      "author": "道尾秀介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示粉丝赠送的道尾秀介作品。",
+      "quote": "求底之蛇到尾的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 792.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 792.39
+      }
+    },
+    {
+      "title": "鬼的足音",
+      "author": "道尾秀介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠书，仍为全新未拆封状态。",
+      "quote": "鬼的足音全新的全新未穿塑封的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 792.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 792.39
+      }
+    },
+    {
+      "title": "背之眼",
+      "author": "道尾秀介",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝赠书，品相接近全新。",
+      "quote": "塑封的贝只眼和",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 792.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 792.39
+      }
+    },
+    {
+      "title": "骸之爪",
+      "author": "道尾秀介",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝赠书，品相接近全新。",
+      "quote": "太鸡爪这两个也是基本上全新的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 805.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 805.382
+      }
+    },
+    {
+      "title": "菲尔博士率众前来",
+      "author": "约翰·狄克森·卡尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到小开本，此前收藏的是大开本。",
+      "quote": "卡尔的菲尔博士率众前来",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 811.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 811.046
+      }
+    },
+    {
+      "title": "至死不渝",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到小开本，此前收藏的是大开本。",
+      "quote": "至死不渝和第三颗子弹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 811.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 811.046
+      }
+    },
+    {
+      "title": "第三颗子弹",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到小开本，此前收藏的是大开本。",
+      "quote": "至死不渝和第三颗子弹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 811.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 811.046
+      }
+    },
+    {
+      "title": "索命时钟",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱列举粉丝赠书。",
+      "quote": "索命时钟三口棺材",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 831.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 831.782
+      }
+    },
+    {
+      "title": "三口棺材",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱列举粉丝赠送的卡尔作品。",
+      "quote": "索命时钟三口棺材",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 831.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 831.782
+      }
+    },
+    {
+      "title": "奇迹之人",
+      "author": "真保裕一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱列举粉丝赠书。",
+      "quote": "奇迹之人呃",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 851.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 851.046
+      }
+    },
+    {
+      "title": "黄",
+      "author": "雷钧",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到粉丝赠送的全新书。",
+      "quote": "雷军的皇也是一个全新的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 851.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 851.046
+      }
+    },
+    {
+      "title": "火焰，燃烧吧！",
+      "author": "约翰·狄克森·卡尔",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱列举粉丝赠送的卡尔作品。",
+      "quote": "火焰燃烧吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 851.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 851.046
+      }
+    },
+    {
+      "title": "怪奇案件受理处",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱列举粉丝赠书。",
+      "quote": "怪其案件受理处",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 857.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 857.574
+      }
+    },
+    {
+      "title": "孔雀羽谋杀案",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱列举粉丝赠送的卡尔作品。",
+      "quote": "孔雀羽谋杀案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 857.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 857.574
+      }
+    },
+    {
+      "title": "福尔摩斯的功绩",
+      "author": "约翰·狄克森·卡尔、阿德里安·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝赠送的卡尔相关作品。",
+      "quote": "凯尔福尔摩斯的功绩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 875.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 875.334
+      }
+    },
+    {
+      "title": "五盒之谜",
+      "author": "约翰·狄克森·卡尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前一直想收藏但未收到。",
+      "quote": "五合之谜，这个我也一直非常享受，然后没收到",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 875.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 875.334
+      }
+    },
+    {
+      "title": "瘟疫庄谋杀案",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "偏好吉林版，不太想收藏外研社版本。",
+      "quote": "我就想受吉林这版本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 875.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 890.982
+      }
+    },
+    {
+      "title": "爬虫类馆杀人事件",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到粉丝赠书，此前应该没有收藏。",
+      "quote": "爬虫泪管杀人事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 887.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 887.654
+      }
+    },
+    {
+      "title": "九一磨杀成十",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示与自己此前收藏版本不同的卡尔作品。",
+      "quote": "九一磨杀成十，我说的也不是这个版本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 890.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 890.982
+      }
+    },
+    {
+      "title": "盲理发师",
+      "author": "约翰·狄克森·卡尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友强烈推荐，但自己读了四十页仍没看进去。",
+      "quote": "但是我看了40页没看进去",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 890.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 890.982
+      }
+    },
+    {
+      "title": "犹大之窗",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后一批粉丝赠书中展示的卡尔作品。",
+      "quote": "由大之窗，然后",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 918.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 918.726
+      }
+    },
+    {
+      "title": "SOS之猿",
+      "author": "伊坂幸太郎",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱列举最后一批粉丝赠书。",
+      "quote": "一晚新太郎的SOS之源",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 918.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 918.726
+      }
+    },
+    {
+      "title": "黑面之狐",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱列举最后一批粉丝赠书。",
+      "quote": "33的黑面之狐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 918.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 918.726
+      }
+    },
+    {
+      "title": "唤醒死者",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱列举最后一批粉丝赠书。",
+      "quote": "黑面之狐，唤醒死者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 918.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 918.726
+      }
+    },
+    {
+      "title": "蓝色骇客",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到粉丝赠送的全新书。",
+      "quote": "还有一个全新的蓝色骇客",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 918.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 918.726
+      }
+    }
+  ]
+}

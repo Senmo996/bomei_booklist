@@ -1,0 +1,1100 @@
+{
+  "bvid": "BV1eigKzEEpm",
+  "title": "超超超长的一期溢出桌面的开箱！开箱开到手抽筋",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-07-18",
+  "pubdate": 1752774478,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 1210,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "老虎残梦",
+      "author": "桃野杂派",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前读过的武侠推理，开箱时介绍获奖情况。",
+      "quote": "也是一个武侠推理。这本书我之前也看过的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 35.078
+      }
+    },
+    {
+      "title": "莫比乌斯的圈套",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "采用莫比乌斯环式设定，重复场景多，轻松好读。",
+      "quote": "它是比较轻松好读的，因为里面有大量的重复的场景",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 53.222
+      }
+    },
+    {
+      "title": "唐案无名：鬼门谣",
+      "author": "远宁",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍，早在《岁月·推理》时期就关注作者。",
+      "quote": "下面一本是远宁的唐案无门鬼门聊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 59.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 59.654
+      }
+    },
+    {
+      "title": "沉香劫终结",
+      "author": "午晔",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍，早在推理杂志时期就关注作者。",
+      "quote": "还有午夜的沉香节终结",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 59.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 59.654
+      }
+    },
+    {
+      "title": "法庭游戏",
+      "author": "五十岚律人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时简要介绍作品的创作手法。",
+      "quote": "然后就是这本法庭游戏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 70.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 70.79
+      }
+    },
+    {
+      "title": "笔尖的杀意",
+      "author": "江户川乱步等",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与已有选集篇目重合较多，准备挑未读篇目阅读。",
+      "quote": "我会挑那几个我没看过的来看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 76.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 134.982
+      }
+    },
+    {
+      "title": "推理要在本格前",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前购入的短篇选集，用来比较收录篇目。",
+      "quote": "因为当时我是买了那个推理要在本革前",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 76.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 76.422
+      }
+    },
+    {
+      "title": "脑髓地狱",
+      "author": "梦野久作",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已有其他版本，多次阅读均未读完。",
+      "quote": "这本书我也是呃从来没有读完",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 148.038
+      }
+    },
+    {
+      "title": "第七位囚禁者",
+      "author": "葵天谷",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到作品口碑及与死亡直播有关的故事设定。",
+      "quote": "第七位囚禁者讲的好像是死亡自杀直播的一个事情",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 148.038
+      }
+    },
+    {
+      "title": "不连续杀人事件",
+      "author": "坂口安吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前只读过作者的短篇，尚未读过长篇。",
+      "quote": "我只读过它的短片，没有读过它的长篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 165.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 168.582
+      }
+    },
+    {
+      "title": "无敌侦探狗巴迪",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "给孩子购买，认为可能适合四岁左右阅读。",
+      "quote": "这可能更加适合4岁左右的宝宝",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 171.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 183.238
+      }
+    },
+    {
+      "title": "驯龙师：地龙的崛起",
+      "author": "特蕾西·韦斯特",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示给孩子购买的龙题材童书。",
+      "quote": "还有一个就是跟龙相关的驯龙是地龙的崛起",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 183.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 183.238
+      }
+    },
+    {
+      "title": "金瓶梅事件",
+      "author": "褚盟",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，介绍了与古典小说的衍生关系。",
+      "quote": "这本书我也还没读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 197.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.262
+      }
+    },
+    {
+      "title": "红楼梦事件",
+      "author": "褚盟",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍作者旧作，自己此前已经读过。",
+      "quote": "嗯，这本我之前是读过的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 208.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 249.542
+      }
+    },
+    {
+      "title": "狩猎愉快",
+      "author": "褚盟",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍褚盟此前出版的作品时提及。",
+      "quote": "还有那个狩猎愉快",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 208.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 208.23
+      }
+    },
+    {
+      "title": "水浒传",
+      "author": "施耐庵",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "说明《金瓶梅》及其衍生小说的故事渊源。",
+      "quote": "金瓶梅本来就是水浒传的一个衍生故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 218.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 218.438
+      }
+    },
+    {
+      "title": "金瓶梅",
+      "author": "兰陵笑笑生",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《金瓶梅事件》所依据的古典原著。",
+      "quote": "金瓶梅本来就是水浒传的一个衍生故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 218.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 218.438
+      }
+    },
+    {
+      "title": "三国演义",
+      "author": "罗贯中",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "猜测褚盟未来可能改编的古典名著。",
+      "quote": "在写三国和水浒这两个故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 238.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 238.79
+      }
+    },
+    {
+      "title": "天黑请换人查案",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "多位朋友强烈推荐后购入，自己尚未评价。",
+      "quote": "这个天黑险欢人查案是我好几个伙伴安录的了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 263.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 293.19
+      }
+    },
+    {
+      "title": "谋杀前夜",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友介绍同出版社作品，随后用于比较装帧。",
+      "quote": "他是跟谋杀前夜和咒语呃一个出版社的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 263.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 263.878
+      }
+    },
+    {
+      "title": "咒语",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友推荐新书时提到的同出版社作品。",
+      "quote": "他是跟谋杀前夜和咒语呃一个出版社的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 263.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 263.878
+      }
+    },
+    {
+      "title": "蝴蝶女人",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "是自己读过的少数钱德勒作品之一，喜欢封面。",
+      "quote": "他的这个封面设计好漂亮呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 305.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 319.11
+      }
+    },
+    {
+      "title": "黑暗中飘香的谎言",
+      "author": "下村敦史",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢，认可作品水准和反战思想，曾列为惊喜之作。",
+      "quote": "我个人是非常喜欢的，我个人是非常喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 334.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 370.47
+      }
+    },
+    {
+      "title": "隐匿的黑面人",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "少儿穿越历史解谜套书之一，认为可亲子共读。",
+      "quote": "四本分别是隐匿的黑面人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 459.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 459.398
+      }
+    },
+    {
+      "title": "法老的眼镜蛇",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "少儿穿越历史解谜套书之一，介绍适读年龄。",
+      "quote": "法老的眼镜蛇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 459.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 459.398
+      }
+    },
+    {
+      "title": "斗兽场的诡局",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "少儿穿越历史解谜套书之一，介绍适读年龄。",
+      "quote": "斗兽场的鬼局",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 459.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 459.398
+      }
+    },
+    {
+      "title": "消失的寻宝船",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "少儿穿越历史解谜套书之一，介绍适读年龄。",
+      "quote": "消失的寻宝传四本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 459.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 459.398
+      }
+    },
+    {
+      "title": "破碎的杀意",
+      "author": "浦贺和宏",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "故事流畅，作为普通故事尚可，诡计表现欠佳。",
+      "quote": "当故事读还可以吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 545.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 581.35
+      }
+    },
+    {
+      "title": "不宽恕者",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠送的自著作品，装帧排版不错，准备尽快读。",
+      "quote": "他自己写的书叫不宽恕者迷宫和小姐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 595.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 595.462
+      }
+    },
+    {
+      "title": "迷宫和小姐",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠书，原文书名断句不清，可能为副标题。",
+      "quote": "不宽恕者迷宫和小姐装帧是很好的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 595.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 595.462
+      }
+    },
+    {
+      "title": "如空气般存在的我",
+      "author": "中田永一",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍乙一使用另一笔名创作的作品。",
+      "quote": "如空气般存在的我终田泳一的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 621.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 621.862
+      }
+    },
+    {
+      "title": "刺骨之痛",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，朋友的差评反而激起了阅读兴趣。",
+      "quote": "所以这本书我反而会想读一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 634.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 650.598
+      }
+    },
+    {
+      "title": "OUT主妇杀人事件",
+      "author": "桐野夏生",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝帮助在书店以原价订到溢价较高的版本。",
+      "quote": "这个是粉丝伙伴在书店帮我订到的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 664.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 664.614
+      }
+    },
+    {
+      "title": "幼儿园的开学日",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "简单展示给孩子订购的童书。",
+      "quote": "就简单的看一下幼儿园的开学日",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 686.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 686.758
+      }
+    },
+    {
+      "title": "童话里的数学",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "简单展示给孩子订购的童书。",
+      "quote": "童话里的数学",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 700.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 700.902
+      }
+    },
+    {
+      "title": "最好的朋友",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示给孩子购买的童书，原文书名断句存疑。",
+      "quote": "最好的朋友如何解决分歧和争议",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 700.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 700.902
+      }
+    },
+    {
+      "title": "如何解决分歧和争议",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示给孩子购买的童书，可能与前一书名相连。",
+      "quote": "如何解决分歧和争议",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 700.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 700.902
+      }
+    },
+    {
+      "title": "可燃物",
+      "author": "米泽穗信",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "期待已久，想亲自阅读判断其是否名副其实。",
+      "quote": "那我也是自己读一下看看吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 710.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 759.75
+      }
+    },
+    {
+      "title": "象之首",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "位列UP主上一年度个人榜单第二名。",
+      "quote": "是在我去年的年度榜单的第二名的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 710.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 740.486
+      }
+    },
+    {
+      "title": "地雷格力高",
+      "author": "青崎有吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《可燃物》在榜单上击败的作品时提及。",
+      "quote": "打败了地雷格力高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 710.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 710.534
+      }
+    },
+    {
+      "title": "你杀了谁",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《可燃物》在榜单上击败的作品时提及。",
+      "quote": "地雷格力高，你杀了谁空之杯",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 710.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 710.534
+      }
+    },
+    {
+      "title": "鵼之碑",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《可燃物》在榜单上击败的作品时提及。",
+      "quote": "你杀了谁空之杯的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 710.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 710.534
+      }
+    },
+    {
+      "title": "超正经凶案调查",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "以前买过一本，似乎已经送出。",
+      "quote": "这我之前买过一本，好像送出去",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 780.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 780.518
+      }
+    },
+    {
+      "title": "婚前一年",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购买多本亲签版并收到粉丝赠书，准备用作福利。",
+      "quote": "买了四本亲签哦，等着我们年底在做活动",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 797.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 797.35
+      }
+    },
+    {
+      "title": "告白",
+      "author": "凑佳苗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "比较喜欢作品本身，也认可新版封面。",
+      "quote": "我也是比较喜欢这本书的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 843.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 843.174
+      }
+    },
+    {
+      "title": "白马山庄谜案",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已有旧版，觉得新版刷边和方角设计好看。",
+      "quote": "他这个做了刷边是改成了方角嘛？也挺好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 843.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 858.47
+      }
+    },
+    {
+      "title": "白修道院谋杀案",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前已收到粉丝赠书，又买到预订的二手版本。",
+      "quote": "但这是我之前就预定的呃，品相也不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 871.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 871.494
+      }
+    },
+    {
+      "title": "咖喱的女神",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "期待作者的新短篇作品，准备尽快阅读。",
+      "quote": "她最新的一个短篇作品咖喱的女神",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 903.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 903.974
+      }
+    },
+    {
+      "title": "太阳什么什么的",
+      "author": "叶真中显",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾作者当年在内地出版的作品，未说全书名。",
+      "quote": "他还有一本叫太阳什么什么的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 920.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 920.87
+      }
+    },
+    {
+      "title": "复写",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为写得非常好，特意多买两本给粉丝抽奖。",
+      "quote": "复写我觉得写的非常好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 967.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 967.59
+      }
+    },
+    {
+      "title": "改写",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已经读过的时空悖论系列作品，未单独评价。",
+      "quote": "我看了复写和改写啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 967.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 967.59
+      }
+    },
+    {
+      "title": "复演",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到同系列新书已有现货，准备近期阅读。",
+      "quote": "复演我这几天应该就会看上了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 983.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 983.59
+      }
+    },
+    {
+      "title": "一朵桔梗花",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示附赠随机透卡的版本，欣赏透卡设计。",
+      "quote": "这个透卡也挺漂亮，挺美的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1026.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1029.958
+      }
+    },
+    {
+      "title": "死前留言",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍新出版的奎因作品。",
+      "quote": "艾丽奎因最新的一个死前留言",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1039.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1039.558
+      }
+    },
+    {
+      "title": "辛普森案实录：它不合手，何罪之有",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对案件实录很感兴趣，购入四册套书，尚未评价。",
+      "quote": "这两套书我特别感兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1080.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1080.198
+      }
+    },
+    {
+      "title": "第十三位陪审员",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍辛普森案时联想到这部小说。",
+      "quote": "我看到这儿，我就想到了第13位陪审员啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1109.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1109.606
+      }
+    },
+    {
+      "title": "奥赛罗",
+      "author": "威廉·莎士比亚",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "讨论辛普森案可能的故事类型时用作类比。",
+      "quote": "到底是是一个奥赛罗士的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1109.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1109.606
+      }
+    }
+  ]
+}

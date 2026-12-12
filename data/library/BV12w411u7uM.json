@@ -1,0 +1,568 @@
+{
+  "bvid": "BV12w411u7uM",
+  "title": "推理书籍大拆箱",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-08",
+  "pubdate": 1704691403,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 363,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "暗黑者外传：惩罚",
+      "author": "周浩晖",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前读过正传，此次购入外传补全系列。",
+      "quote": "因为肯定是要一套书要读完整才好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 34.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 57.99
+      }
+    },
+    {
+      "title": "所罗门的伪证",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明早期购入的版本缺少番外篇。",
+      "quote": "比如说那个所罗门的伪证",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 67.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.782
+      }
+    },
+    {
+      "title": "疑点",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍故事，转述听闻的评价。",
+      "quote": "听说这一篇的中篇水平还是不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 79.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 111.846
+      }
+    },
+    {
+      "title": "不幸的名字：藤田组伪钞事件",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "《疑点》收录的另一部作品，仅转述评价。",
+      "quote": "然后藤天做伪钞事件就就是评价一般",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 93.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 111.846
+      }
+    },
+    {
+      "title": "叛逆女儿，完美母亲",
+      "author": "凑佳苗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍家庭题材短篇集，尚待读后评价。",
+      "quote": "要读读了之后才知道",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 120.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 159.174
+      }
+    },
+    {
+      "title": "湖畔亭旅馆谜案",
+      "author": "江户川乱步",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱确认是短篇集，部分篇目尚未读过。",
+      "quote": "我们还是值得期待一下吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 169.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 224.102
+      }
+    },
+    {
+      "title": "阿势登场",
+      "author": "江户川乱步",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "查看《湖畔亭旅馆谜案》目录时提及。",
+      "quote": "阿诗出场，人间影子接吻",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 190.758
+      }
+    },
+    {
+      "title": "人间椅子",
+      "author": "江户川乱步",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "强烈推荐，认为是猎奇推理的代表作。",
+      "quote": "强烈推一下这个列奇列奇的代表的这个人间已子",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 228.87
+      }
+    },
+    {
+      "title": "接吻",
+      "author": "江户川乱步",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "查看《湖畔亭旅馆谜案》目录时提及。",
+      "quote": "人间影子接吻，一张收据",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 190.758
+      }
+    },
+    {
+      "title": "一张收据",
+      "author": "江户川乱步",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "强烈推荐，欣赏本格解谜中的多重反转。",
+      "quote": "还有本格的多重反转的这个一张收据",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 228.87
+      }
+    },
+    {
+      "title": "带着贴画旅行的人",
+      "author": "江户川乱步",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "查看《湖畔亭旅馆谜案》目录时提及。",
+      "quote": "带着贴画旅行的人一寸法师",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 190.758
+      }
+    },
+    {
+      "title": "一寸法师",
+      "author": "江户川乱步",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "确认此前已经读过，未具体评价。",
+      "quote": "一寸法师也看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 224.102
+      }
+    },
+    {
+      "title": "两分铜币",
+      "author": "江户川乱步",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明不同出版社重复收录乱步作品。",
+      "quote": "什么两分同璧啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 209.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 209.222
+      }
+    },
+    {
+      "title": "蜘蛛男",
+      "author": "江户川乱步",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明不同出版社重复收录乱步作品。",
+      "quote": "人间已在知蛛男什么的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 209.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 209.222
+      }
+    },
+    {
+      "title": "恐怖三角馆",
+      "author": "江户川乱步",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因书名陌生而购入，尚未阅读。",
+      "quote": "这个我全都没有看过这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 235.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 265.67
+      }
+    },
+    {
+      "title": "暗黑星",
+      "author": "江户川乱步",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "查看《恐怖三角馆》目录时提及，尚未读。",
+      "quote": "后面还有一个暗黑星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 256.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 256.678
+      }
+    },
+    {
+      "title": "大暗室",
+      "author": "江户川乱步",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "查看《恐怖三角馆》目录时提及，尚未读。",
+      "quote": "然后后面有个什么大暗示",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 262.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 262.982
+      }
+    },
+    {
+      "title": "地狱的丑角师",
+      "author": "江户川乱步",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "查看《恐怖三角馆》目录时提及，尚未读。",
+      "quote": "地狱的丑角诗啊，这个我全都没有看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 265.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 265.67
+      }
+    },
+    {
+      "title": "书与钥匙的季节",
+      "author": "米泽穗信",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为水准远超小市民系列和冰菓系列。",
+      "quote": "这本书的水准认为远远超过小市民系列和冰果系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 283.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 291.782
+      }
+    },
+    {
+      "title": "明暗演奏家",
+      "author": "猫特",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "国产逻辑流代表作，推理密度极高，值得一读。",
+      "quote": "他是值得一读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 291.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 301.094
+      }
+    },
+    {
+      "title": "诡计博物馆",
+      "author": "大山诚一郎",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为水平中等，篇幅短小，适合通勤消遣。",
+      "quote": "水平是比较中等的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 320.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 320.07
+      }
+    },
+    {
+      "title": "绝对不在场证明",
+      "author": "大山诚一郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为水平中等，篇幅短小，适合通勤消遣。",
+      "quote": "水平是比较中等的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 320.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 320.07
+      }
+    },
+    {
+      "title": "密室收藏家",
+      "author": "大山诚一郎",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为水平中等，篇幅短小，适合通勤消遣。",
+      "quote": "水平是比较中等的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 320.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 320.07
+      }
+    },
+    {
+      "title": "风之丘五十元硬币之谜",
+      "author": "青崎有吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍此次活动中正在打折的书籍。",
+      "quote": "风之秋50元硬币之谜，这本书也是在打折中",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 334.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 334.438
+      }
+    },
+    {
+      "title": "傀儡死之夜",
+      "author": "土屋隆夫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍此次活动中的特价书籍。",
+      "quote": "屠龙夫的傀儡死之夜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 334.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 334.438
+      }
+    },
+    {
+      "title": "华丽的丧服",
+      "author": "土屋隆夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍此次活动中的特价书籍。",
+      "quote": "傀儡死之夜，华丽的丧服",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 334.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 334.438
+      }
+    },
+    {
+      "title": "沉睡的森林",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "四星",
+      "reason": "认为作品水准有保障，回忆曾给出四星。",
+      "quote": "这本沉睡的森林水准是有保障的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 334.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 334.438
+      }
+    },
+    {
+      "title": "第13位名侦探",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "完成度不算高，但具有代表性，值得一读。",
+      "quote": "但是也是值得一读的，还是有代表性的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 350.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 357.222
+      }
+    },
+    {
+      "title": "暗黑医院",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "完成度不算高，但具有代表性，值得一读。",
+      "quote": "但是也是值得一读的，还是有代表性的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 350.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 357.222
+      }
+    }
+  ]
+}

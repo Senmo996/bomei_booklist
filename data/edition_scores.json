@@ -1,0 +1,779 @@
+{
+  "看海的人": {
+    "id": "26280924",
+    "subject_title": "看海的人",
+    "rating": 8.2,
+    "votes": 5222,
+    "checked_on": "2026-12-12"
+  },
+  "婚前一年": {
+    "id": "36974065",
+    "subject_title": "婚前一年",
+    "rating": 6.0,
+    "votes": 561,
+    "checked_on": "2026-12-12"
+  },
+  "天花板上的散步者": {
+    "id": "36185197",
+    "subject_title": "天花板上的散步者",
+    "rating": 7.3,
+    "votes": 1873,
+    "checked_on": "2026-12-12"
+  },
+  "抱住我崩溃的大脑": {
+    "id": "37359340",
+    "subject_title": "抱住我崩溃的大脑",
+    "rating": 6.9,
+    "votes": 194,
+    "checked_on": "2026-12-12"
+  },
+  "密室收藏家": {
+    "id": "26348596",
+    "subject_title": "密室收藏家",
+    "rating": 7.3,
+    "votes": 13880,
+    "checked_on": "2026-12-12"
+  },
+  "魔球": {
+    "id": "34778575",
+    "subject_title": "魔球",
+    "rating": 7.2,
+    "votes": 1560,
+    "checked_on": "2026-12-12"
+  },
+  "黑牢城": {
+    "id": "36432614",
+    "subject_title": "黑牢城",
+    "rating": 7.7,
+    "votes": 2642,
+    "checked_on": "2026-12-12"
+  },
+  "盲人与狗": {
+    "id": "37354659",
+    "subject_title": "盲人与狗",
+    "rating": 6.8,
+    "votes": 1056,
+    "checked_on": "2026-12-12"
+  },
+  "天使的呢喃": {
+    "id": "26133088",
+    "subject_title": "天使的呢喃",
+    "rating": 7.7,
+    "votes": 2019,
+    "checked_on": "2026-12-12"
+  },
+  "人类灭绝": {
+    "id": "36136689",
+    "subject_title": "人类灭绝",
+    "rating": 8.1,
+    "votes": 6881,
+    "checked_on": "2026-12-12"
+  },
+  "有人自林中坠落": {
+    "id": "36472103",
+    "subject_title": "有人自林中坠落",
+    "rating": 6.5,
+    "votes": 8672,
+    "checked_on": "2026-12-12"
+  },
+  "玻璃之锤": {
+    "id": "36462589",
+    "subject_title": "玻璃之锤",
+    "rating": 7.1,
+    "votes": 3343,
+    "checked_on": "2026-12-12"
+  },
+  "鼠男": {
+    "id": "36513793",
+    "subject_title": "鼠男",
+    "rating": 6.6,
+    "votes": 997,
+    "checked_on": "2026-12-12"
+  },
+  "恶狼之夜": {
+    "id": "36609795",
+    "subject_title": "恶狼之夜",
+    "rating": 7.6,
+    "votes": 668,
+    "checked_on": "2026-12-12"
+  },
+  "沉睡的人鱼之家": {
+    "id": "27028847",
+    "subject_title": "沉睡的人鱼之家",
+    "rating": 7.3,
+    "votes": 25230,
+    "checked_on": "2026-12-12"
+  },
+  "人间椅子": {
+    "id": "6558046",
+    "subject_title": "人间椅子",
+    "rating": 8.2,
+    "votes": 17108,
+    "checked_on": "2026-12-12"
+  },
+  "剪刀男": {
+    "id": "4034009",
+    "subject_title": "剪刀男",
+    "rating": 8.1,
+    "votes": 10531,
+    "checked_on": "2026-12-12"
+  },
+  "金色梦乡": {
+    "id": "26864984",
+    "subject_title": "金色梦乡",
+    "rating": 8.8,
+    "votes": 68045,
+    "checked_on": "2026-12-12"
+  },
+  "希腊棺材之谜": {
+    "id": "26941500",
+    "subject_title": "希腊棺材之谜",
+    "rating": 8.0,
+    "votes": 10103,
+    "checked_on": "2026-12-12"
+  },
+  "被诅咒的木乃伊": {
+    "id": "36622885",
+    "subject_title": "被诅咒的木乃伊",
+    "rating": 6.6,
+    "votes": 434,
+    "checked_on": "2026-12-12"
+  },
+  "长夜难明": {
+    "id": "26923390",
+    "subject_title": "长夜难明",
+    "rating": 8.6,
+    "votes": 86698,
+    "checked_on": "2026-12-12"
+  },
+  "东方快车谋杀案": {
+    "id": "1827374",
+    "subject_title": "东方快车谋杀案",
+    "rating": 9.1,
+    "votes": 157614,
+    "checked_on": "2026-12-12"
+  },
+  "罗杰疑案": {
+    "id": "21371175",
+    "subject_title": "罗杰疑案",
+    "rating": 9.3,
+    "votes": 107040,
+    "checked_on": "2026-12-12"
+  },
+  "爱的成人式": {
+    "id": "30170980",
+    "subject_title": "爱的成人式",
+    "rating": 7.5,
+    "votes": 3322,
+    "checked_on": "2026-12-12"
+  },
+  "占星术杀人魔法": {
+    "id": "10740776",
+    "subject_title": "占星术杀人魔法",
+    "rating": 8.3,
+    "votes": 33547,
+    "checked_on": "2026-12-12"
+  },
+  "宵待草夜情": {
+    "id": "26367367",
+    "subject_title": "宵待草夜情",
+    "rating": 8.6,
+    "votes": 6118,
+    "checked_on": "2026-12-12"
+  },
+  "无人生还": {
+    "id": "3006581",
+    "subject_title": "无人生还",
+    "rating": 9.0,
+    "votes": 172490,
+    "checked_on": "2026-12-12"
+  },
+  "超越极限": {
+    "id": "2025723",
+    "subject_title": "超越极限",
+    "rating": 8.5,
+    "votes": 732,
+    "checked_on": "2026-12-12"
+  },
+  "白夜行": {
+    "id": "10554308",
+    "subject_title": "白夜行",
+    "rating": 9.2,
+    "votes": 548200,
+    "checked_on": "2026-12-12"
+  },
+  "远大前程": {
+    "id": "35719458",
+    "subject_title": "远大前程",
+    "rating": 9.1,
+    "votes": 715,
+    "checked_on": "2026-12-12"
+  },
+  "雪人": {
+    "id": "26729776",
+    "subject_title": "雪人",
+    "rating": 8.1,
+    "votes": 26749,
+    "checked_on": "2026-12-12"
+  },
+  "中秋案": {
+    "id": "35523204",
+    "subject_title": "中秋案",
+    "rating": 8.1,
+    "votes": 1013,
+    "checked_on": "2026-12-12"
+  },
+  "柳园图": {
+    "id": "35523201",
+    "subject_title": "柳园图",
+    "rating": 7.6,
+    "votes": 1017,
+    "checked_on": "2026-12-12"
+  },
+  "毒巧克力命案": {
+    "id": "37308748",
+    "subject_title": "毒巧克力命案",
+    "rating": 6.9,
+    "votes": 2292,
+    "checked_on": "2026-12-12"
+  },
+  "朝云观": {
+    "id": "35033071",
+    "subject_title": "朝云观",
+    "rating": 8.2,
+    "votes": 1792,
+    "checked_on": "2026-12-12"
+  },
+  "湖滨案": {
+    "id": "37436480",
+    "subject_title": "湖滨案",
+    "rating": 8.4,
+    "votes": 213,
+    "checked_on": "2026-12-12"
+  },
+  "秘密": {
+    "id": "27115970",
+    "subject_title": "秘密",
+    "rating": 7.9,
+    "votes": 36944,
+    "checked_on": "2026-12-12"
+  },
+  "本店招牌菜": {
+    "id": "30458315",
+    "subject_title": "本店招牌菜",
+    "rating": 8.1,
+    "votes": 858,
+    "checked_on": "2026-12-12"
+  },
+  "救赎者": {
+    "id": "27619637",
+    "subject_title": "救赎者",
+    "rating": 8.4,
+    "votes": 3091,
+    "checked_on": "2026-12-12"
+  },
+  "漫长的告别": {
+    "id": "34970873",
+    "subject_title": "漫长的告别",
+    "rating": 8.1,
+    "votes": 8598,
+    "checked_on": "2026-12-12"
+  },
+  "脑髓地狱": {
+    "id": "3286829",
+    "subject_title": "脑髓地狱",
+    "rating": 7.8,
+    "votes": 8813,
+    "checked_on": "2026-12-12"
+  },
+  "黑书": {
+    "id": "36594010",
+    "subject_title": "黑书",
+    "rating": 8.1,
+    "votes": 439,
+    "checked_on": "2026-12-12"
+  },
+  "放学后": {
+    "id": "4074636",
+    "subject_title": "放学后",
+    "rating": 7.6,
+    "votes": 159928,
+    "checked_on": "2026-12-12"
+  },
+  "白马山庄杀人事件": {
+    "id": "5326850",
+    "subject_title": "白马山庄杀人事件",
+    "rating": 6.6,
+    "votes": 9056,
+    "checked_on": "2026-12-12"
+  },
+  "宿命": {
+    "id": "3615061",
+    "subject_title": "宿命",
+    "rating": 7.5,
+    "votes": 32077,
+    "checked_on": "2026-12-12"
+  },
+  "怪笑小说": {
+    "id": "5380266",
+    "subject_title": "怪笑小说",
+    "rating": 7.9,
+    "votes": 13235,
+    "checked_on": "2026-12-12"
+  },
+  "恶意": {
+    "id": "26877752",
+    "subject_title": "恶意",
+    "rating": 8.7,
+    "votes": 175632,
+    "checked_on": "2026-12-12"
+  },
+  "我杀了他": {
+    "id": "30317423",
+    "subject_title": "我杀了他",
+    "rating": 7.3,
+    "votes": 10868,
+    "checked_on": "2026-12-12"
+  },
+  "只差一个谎言": {
+    "id": "30358486",
+    "subject_title": "只差一个谎言",
+    "rating": 6.7,
+    "votes": 2926,
+    "checked_on": "2026-12-12"
+  },
+  "预知梦": {
+    "id": "30433571",
+    "subject_title": "预知梦",
+    "rating": 6.6,
+    "votes": 4121,
+    "checked_on": "2026-12-12"
+  },
+  "单恋": {
+    "id": "26888804",
+    "subject_title": "单恋",
+    "rating": 7.6,
+    "votes": 3835,
+    "checked_on": "2026-12-12"
+  },
+  "图书馆之谜": {
+    "id": "30159888",
+    "subject_title": "图书馆之谜",
+    "rating": 7.1,
+    "votes": 5144,
+    "checked_on": "2026-12-12"
+  },
+  "杀人之门": {
+    "id": "5416915",
+    "subject_title": "杀人之门",
+    "rating": 7.5,
+    "votes": 11895,
+    "checked_on": "2026-12-12"
+  },
+  "幻夜": {
+    "id": "4009552",
+    "subject_title": "幻夜",
+    "rating": 7.5,
+    "votes": 91122,
+    "checked_on": "2026-12-12"
+  },
+  "黑笑小说": {
+    "id": "30242334",
+    "subject_title": "黑笑小说",
+    "rating": 7.1,
+    "votes": 1143,
+    "checked_on": "2026-12-12"
+  },
+  "红手指": {
+    "id": "26651926",
+    "subject_title": "红手指",
+    "rating": 8.0,
+    "votes": 47459,
+    "checked_on": "2026-12-12"
+  },
+  "新参者": {
+    "id": "26639966",
+    "subject_title": "新参者",
+    "rating": 8.2,
+    "votes": 70573,
+    "checked_on": "2026-12-12"
+  },
+  "濒死之眼": {
+    "id": "34662077",
+    "subject_title": "濒死之眼",
+    "rating": 6.1,
+    "votes": 1507,
+    "checked_on": "2026-12-12"
+  },
+  "麒麟之翼": {
+    "id": "26387513",
+    "subject_title": "麒麟之翼",
+    "rating": 7.8,
+    "votes": 17308,
+    "checked_on": "2026-12-12"
+  },
+  "解忧杂货店": {
+    "id": "25862578",
+    "subject_title": "解忧杂货店",
+    "rating": 8.5,
+    "votes": 790322,
+    "checked_on": "2026-12-12"
+  },
+  "那时的某人": {
+    "id": "26911126",
+    "subject_title": "那时的某人",
+    "rating": 6.4,
+    "votes": 3740,
+    "checked_on": "2026-12-12"
+  },
+  "祈祷落幕时": {
+    "id": "39107881",
+    "subject_title": "祈祷落幕时",
+    "rating": null,
+    "votes": null,
+    "checked_on": "2026-12-12"
+  },
+  "疾风回旋曲": {
+    "id": "25841847",
+    "subject_title": "疾风回旋曲",
+    "rating": 5.6,
+    "votes": 8326,
+    "checked_on": "2026-12-12"
+  },
+  "假面前夜": {
+    "id": "26703641",
+    "subject_title": "假面前夜",
+    "rating": 6.7,
+    "votes": 10115,
+    "checked_on": "2026-12-12"
+  },
+  "恋爱的贡多拉": {
+    "id": "27007486",
+    "subject_title": "恋爱的贡多拉",
+    "rating": 5.7,
+    "votes": 6841,
+    "checked_on": "2026-12-12"
+  },
+  "风雪追击": {
+    "id": "26971148",
+    "subject_title": "风雪追击",
+    "rating": 5.7,
+    "votes": 7249,
+    "checked_on": "2026-12-12"
+  },
+  "空椅子": {
+    "id": "25779811",
+    "subject_title": "空椅子",
+    "rating": 8.1,
+    "votes": 919,
+    "checked_on": "2026-12-12"
+  },
+  "天狗面具": {
+    "id": "11533539",
+    "subject_title": "天狗面具",
+    "rating": 6.7,
+    "votes": 422,
+    "checked_on": "2026-12-12"
+  },
+  "方舟": {
+    "id": "36832093",
+    "subject_title": "方舟",
+    "rating": 7.8,
+    "votes": 13409,
+    "checked_on": "2026-12-12"
+  },
+  "梦幻花": {
+    "id": "33427878",
+    "subject_title": "梦幻花",
+    "rating": 7.0,
+    "votes": 8411,
+    "checked_on": "2026-12-12"
+  },
+  "莫比乌斯的圈套": {
+    "id": "36447333",
+    "subject_title": "莫比乌斯的圈套",
+    "rating": 7.2,
+    "votes": 298,
+    "checked_on": "2026-12-12"
+  },
+  "赎罪": {
+    "id": "36657403",
+    "subject_title": "赎罪",
+    "rating": 6.8,
+    "votes": 3781,
+    "checked_on": "2026-12-12"
+  },
+  "半落": {
+    "id": "26865025",
+    "subject_title": "半落",
+    "rating": 7.2,
+    "votes": 2859,
+    "checked_on": "2026-12-12"
+  },
+  "骗局": {
+    "id": "36839024",
+    "subject_title": "骗局",
+    "rating": 8.1,
+    "votes": 996,
+    "checked_on": "2026-12-12"
+  },
+  "阿加莎·克里斯蒂自传": {
+    "id": "27024106",
+    "subject_title": "阿加莎·克里斯蒂自传",
+    "rating": 9.1,
+    "votes": 3871,
+    "checked_on": "2026-12-12"
+  },
+  "谋杀启事": {
+    "id": "25928086",
+    "subject_title": "谋杀启事",
+    "rating": 7.8,
+    "votes": 9027,
+    "checked_on": "2026-12-12"
+  },
+  "尼罗河上的惨案": {
+    "id": "1818347",
+    "subject_title": "尼罗河上的惨案",
+    "rating": 8.7,
+    "votes": 56811,
+    "checked_on": "2026-12-12"
+  },
+  "一朵桔梗花": {
+    "id": "27001114",
+    "subject_title": "一朵桔梗花",
+    "rating": 8.4,
+    "votes": 8873,
+    "checked_on": "2026-12-12"
+  },
+  "犹大之窗": {
+    "id": "30441962",
+    "subject_title": "犹大之窗",
+    "rating": 8.2,
+    "votes": 10728,
+    "checked_on": "2026-12-12"
+  },
+  "体育馆之谜": {
+    "id": "27054451",
+    "subject_title": "体育馆之谜",
+    "rating": 7.7,
+    "votes": 11542,
+    "checked_on": "2026-12-12"
+  },
+  "黑死馆杀人事件": {
+    "id": "3293600",
+    "subject_title": "黑死馆杀人事件",
+    "rating": 5.9,
+    "votes": 3108,
+    "checked_on": "2026-12-12"
+  },
+  "地雷格力高": {
+    "id": "37938902",
+    "subject_title": "地雷格力高",
+    "rating": 7.6,
+    "votes": 1619,
+    "checked_on": "2026-12-12"
+  },
+  "虚拟街头漂流记": {
+    "id": "34867156",
+    "subject_title": "虚拟街头漂流记",
+    "rating": 7.2,
+    "votes": 814,
+    "checked_on": "2026-12-12"
+  },
+  "克莱因壶": {
+    "id": "33658616",
+    "subject_title": "克莱因壶",
+    "rating": 8.8,
+    "votes": 93514,
+    "checked_on": "2026-12-12"
+  },
+  "出版禁止": {
+    "id": "36952612",
+    "subject_title": "出版禁止",
+    "rating": 6.5,
+    "votes": 1722,
+    "checked_on": "2026-12-12"
+  },
+  "寂寞的频率": {
+    "id": "35192664",
+    "subject_title": "寂寞的频率",
+    "rating": 7.3,
+    "votes": 4377,
+    "checked_on": "2026-12-12"
+  },
+  "第三个女人": {
+    "id": "36964282",
+    "subject_title": "第三个女人",
+    "rating": 6.9,
+    "votes": 807,
+    "checked_on": "2026-12-12"
+  },
+  "第八日的蝉": {
+    "id": "4105411",
+    "subject_title": "第八日的蝉",
+    "rating": 8.1,
+    "votes": 10426,
+    "checked_on": "2026-12-12"
+  },
+  "水族馆之谜": {
+    "id": "30159798",
+    "subject_title": "水族馆之谜",
+    "rating": 7.0,
+    "votes": 4908,
+    "checked_on": "2026-12-12"
+  },
+  "帷幕": {
+    "id": "35615063",
+    "subject_title": "帷幕",
+    "rating": 9.1,
+    "votes": 3688,
+    "checked_on": "2026-12-12"
+  },
+  "哲瑞·雷恩的最后一案": {
+    "id": "3608352",
+    "subject_title": "哲瑞·雷恩的最后一案",
+    "rating": 8.4,
+    "votes": 4724,
+    "checked_on": "2026-12-12"
+  },
+  "肖申克的救赎": {
+    "id": "1829226",
+    "subject_title": "肖申克的救赎",
+    "rating": 9.1,
+    "votes": 132188,
+    "checked_on": "2026-12-12"
+  },
+  "福尔摩斯探案全集": {
+    "id": "34805594",
+    "subject_title": "福尔摩斯探案全集",
+    "rating": 9.2,
+    "votes": 4214,
+    "checked_on": "2026-12-12"
+  },
+  "卡拉马佐夫兄弟": {
+    "id": "25887924",
+    "subject_title": "卡拉马佐夫兄弟",
+    "rating": 9.6,
+    "votes": 57629,
+    "checked_on": "2026-12-12"
+  },
+  "黑暗中飘香的谎言": {
+    "id": "34792523",
+    "subject_title": "黑暗中飘香的谎言",
+    "rating": 7.8,
+    "votes": 2847,
+    "checked_on": "2026-12-12"
+  },
+  "告白": {
+    "id": "37323470",
+    "subject_title": "告白",
+    "rating": 8.2,
+    "votes": 1195,
+    "checked_on": "2026-12-12"
+  },
+  "折断的龙骨": {
+    "id": "38674001",
+    "subject_title": "折断的龙骨",
+    "rating": 7.8,
+    "votes": 25,
+    "checked_on": "2026-12-12"
+  },
+  "某《小仓日记》传": {
+    "id": "26946090",
+    "subject_title": "某《小仓日记》传",
+    "rating": 8.6,
+    "votes": 1310,
+    "checked_on": "2026-12-12"
+  },
+  "灵魂之匣": {
+    "id": "27109114",
+    "subject_title": "灵魂之匣",
+    "rating": 6.8,
+    "votes": 94,
+    "checked_on": "2026-12-12"
+  },
+  "钟表馆事件": {
+    "id": "26771719",
+    "subject_title": "钟表馆事件",
+    "rating": 8.3,
+    "votes": 29156,
+    "checked_on": "2026-12-12"
+  },
+  "第七重解答": {
+    "id": "36665775",
+    "subject_title": "第七重解答",
+    "rating": 7.3,
+    "votes": 3866,
+    "checked_on": "2026-12-12"
+  },
+  "暹罗连体人之谜": {
+    "id": "3112724",
+    "subject_title": "暹罗连体人之谜",
+    "rating": 7.4,
+    "votes": 2385,
+    "checked_on": "2026-12-12"
+  },
+  "阴兽": {
+    "id": "6558049",
+    "subject_title": "阴兽",
+    "rating": 8.2,
+    "votes": 11817,
+    "checked_on": "2026-12-12"
+  },
+  "有翼之暗": {
+    "id": "25892396",
+    "subject_title": "有翼之暗",
+    "rating": 7.6,
+    "votes": 6096,
+    "checked_on": "2026-12-12"
+  },
+  "铜钟案": {
+    "id": "37430876",
+    "subject_title": "铜钟案",
+    "rating": 8.4,
+    "votes": 181,
+    "checked_on": "2026-12-12"
+  },
+  "铁钉案": {
+    "id": "37431345",
+    "subject_title": "铁钉案",
+    "rating": 8.2,
+    "votes": 131,
+    "checked_on": "2026-12-12"
+  },
+  "迷宫案": {
+    "id": "30457508",
+    "subject_title": "迷宫案",
+    "rating": 8.3,
+    "votes": 2365,
+    "checked_on": "2026-12-12"
+  },
+  "黄金案": {
+    "id": "30281429",
+    "subject_title": "黄金案",
+    "rating": 8.0,
+    "votes": 4965,
+    "checked_on": "2026-12-12"
+  },
+  "大唐狄公案": {
+    "id": "3124386",
+    "subject_title": "大唐狄公案",
+    "rating": 8.9,
+    "votes": 4430,
+    "checked_on": "2026-12-12"
+  },
+  "五只小猪": {
+    "id": "25986273",
+    "subject_title": "五只小猪",
+    "rating": 8.5,
+    "votes": 23926,
+    "checked_on": "2026-12-12"
+  },
+  "斯泰尔斯庄园奇案": {
+    "id": "34840571",
+    "subject_title": "斯泰尔斯庄园奇案",
+    "rating": 7.7,
+    "votes": 3422,
+    "checked_on": "2026-12-12"
+  }
+}

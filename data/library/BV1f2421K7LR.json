@@ -1,0 +1,454 @@
+{
+  "bvid": "BV1f2421K7LR",
+  "title": "【推理】2月推理读书复盘～17本",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-03-09",
+  "pubdate": 1709913834,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 468,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "拿破仑狂",
+      "author": "阿刀田高",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一名，短篇精彩，结尾逆转极具冲击力。",
+      "quote": "非常棒的短片集",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 23.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 34.854
+      }
+    },
+    {
+      "title": "罪恶不胜",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第二名，布局庞大，逆转精彩，但阅读费劲。",
+      "quote": "线索复杂，布局庞大的欧美推理佳作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 59.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 60.838
+      }
+    },
+    {
+      "title": "寒夜无声",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第三名，东北生活气息浓厚，情感共鸣强。",
+      "quote": "今年看到现在的国产top one",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 78.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 80.294
+      }
+    },
+    {
+      "title": "一生悬命",
+      "author": "陆春吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《寒夜无声》的比较对象提及。",
+      "quote": "我个人觉得是比一生玄命要好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 96.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 96.87
+      }
+    },
+    {
+      "title": "中秋案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月惊喜，超出预期，装帧雅致，情节紧凑。",
+      "quote": "完全超了预期，庄帧非常加分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 109.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 109.126
+      }
+    },
+    {
+      "title": "柳园图",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "超出预期，推理成分比《中秋案》稍多。",
+      "quote": "完全超了预期，庄帧非常加分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 109.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 109.126
+      }
+    },
+    {
+      "title": "皇帝的咒语",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望的作品之一，对情节设计非常不满。",
+      "quote": "我是有多想不开，一直在等这本书再板",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 131.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 133.382
+      }
+    },
+    {
+      "title": "断死诗",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "描述冗长且故弄玄虚，结尾推理突兀。",
+      "quote": "那个描述简直是侮辱读者的智商",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 141.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 144.902
+      }
+    },
+    {
+      "title": "军舰消失之谜",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为是御手洗系列中比较差的一本。",
+      "quote": "比较差的一本。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 157.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 160.262
+      }
+    },
+    {
+      "title": "推理事典",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "适合作为推理工具书，装帧和纸张漂亮，但泄底较多。",
+      "quote": "这本书还是比较推荐大家入的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 163.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 192.134
+      }
+    },
+    {
+      "title": "新华字典",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《推理事典》的工具书性质。",
+      "quote": "推理小说的新华字典",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 163.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.782
+      }
+    },
+    {
+      "title": "学量高效",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "一星",
+      "reason": "格斗内容为主，推理极少，仅末尾密室解答有亮点。",
+      "quote": "一星完全就加给最后出现在问答中的这个密室解答",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 196.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 200.102
+      }
+    },
+    {
+      "title": "鬼火之家",
+      "author": "贵志祐介",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "阅读体验催眠，认为是贵志祐介最差的一本。",
+      "quote": "非常催眠，是归职优界最差的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 210.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 212.294
+      }
+    },
+    {
+      "title": "红语",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "偏科幻的短篇集，仅末篇为推理，水准尚可。",
+      "quote": "这是一本偏科幻的短片集，只有最后一篇是推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 223.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 223.686
+      }
+    },
+    {
+      "title": "网内人",
+      "author": "陈浩基",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "题材贴近现实，前半段不错，后半段说服力不足。",
+      "quote": "后半段呢有点开金手指，自说自话的意思了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 236.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 237.862
+      }
+    },
+    {
+      "title": "气球人",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为比较对象提及，认为优于《网内人》。",
+      "quote": "但读完我觉得不如气球人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 237.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 237.862
+      }
+    },
+    {
+      "title": "上锁的房间",
+      "author": "贵志祐介",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "略好于《鬼火之家》，相对更喜欢第一篇。",
+      "quote": "这本略好于鬼鬼火之家，也是一个短片集",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 284.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 284.39
+      }
+    },
+    {
+      "title": "希腊棺材之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "逻辑流巅峰，反转铺垫充分，若参评将是本月第一。",
+      "quote": "希腊棺材之谜绝对是逻辑流的巅峰之作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 293.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 319.718
+      }
+    },
+    {
+      "title": "没人会特地去杀僵尸",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "设定过于复杂刻意，人物关系和疯癫风格不合口味。",
+      "quote": "但是我不是特别爱这种风格。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 349.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 381.222
+      }
+    },
+    {
+      "title": "天谴者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "推理密度极高，适合当法医笔记读，对文笔期待较低。",
+      "quote": "完全脱水，推理密度极高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 389.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 395.494
+      }
+    },
+    {
+      "title": "遗忘者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "部分案件非常精彩，但不喜欢陈诗羽这一角色。",
+      "quote": "这两本书中，陈诗雨这个角色特别不讨喜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 401.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 405.702
+      }
+    },
+    {
+      "title": "恶魔的彩球歌",
+      "author": "横沟正史",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为本期粉丝盲盒赠书提及。",
+      "quote": "一本就是有瑕疵的恶魔的采球哥",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 450.854
+      }
+    },
+    {
+      "title": "伪装闺蜜",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为本期粉丝盲盒赠书提及。",
+      "quote": "和伪装闺蜜，他们两个都算是二手吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 450.854
+      }
+    }
+  ]
+}

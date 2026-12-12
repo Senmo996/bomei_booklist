@@ -1,0 +1,1974 @@
+{
+  "bvid": "BV1dt421F7oY",
+  "title": "盘点！东野圭吾102本简体作品｜你最爱哪本？",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-05-05",
+  "pubdate": 1714846496,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 1086,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "玩偶们的家",
+      "author": "东野圭吾",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点早期作品，未收藏。",
+      "quote": "第一本是1983年的玩偶们的家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 63.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 63.942
+      }
+    },
+    {
+      "title": "魔球",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是被低估的体育推理，水平不错。",
+      "quote": "这本书是一本被低估的作品，其实水平是还不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 72.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 74.278
+      }
+    },
+    {
+      "title": "放学后",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "值得一看，但未达到四大神作的水平。",
+      "quote": "水平就是说呃可以看还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 114.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 119.462
+      }
+    },
+    {
+      "title": "毕业",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "略逊于《放学后》，整体还不错。",
+      "quote": "毕业这本书也还可以，比放学后略差，但也还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 125.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 125.766
+      }
+    },
+    {
+      "title": "白马山庄杀人事件",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "买了两个版本，认为不怎么好看。",
+      "quote": "这本书不怎么好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 133.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 144.998
+      }
+    },
+    {
+      "title": "学生街的日子",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已收藏，尚未阅读。",
+      "quote": "学生街的日子，这本书我没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 149.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 149.67
+      }
+    },
+    {
+      "title": "十一字杀人",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "十一字十一字山人我也没有看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 155.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 155.398
+      }
+    },
+    {
+      "title": "眨眼干杯",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "阅读时间较早，印象中不怎么好看。",
+      "quote": "我印象里是不怎么好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 160.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 160.326
+      }
+    },
+    {
+      "title": "浪花少年侦探团",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "偏儿童读物，觉得不怎么好看。",
+      "quote": "嗯，也不怎么好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 168.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 172.422
+      }
+    },
+    {
+      "title": "悲剧人偶",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7分",
+      "reason": "早期新本格作品，认为水准还不错。",
+      "quote": "悲剧人偶，这也是一篇还不错的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 174.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 174.662
+      }
+    },
+    {
+      "title": "名侦探的守则",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "两星",
+      "reason": "不太能接受作者对本格推理的调侃。",
+      "quote": "不太能够接受他对这个本格的这种调侃哈，我只给了两星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 177.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 364.358
+      }
+    },
+    {
+      "title": "沉睡的森林",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽然豆瓣评分不高，但个人比较喜欢。",
+      "quote": "沉睡的森林这本书我个人比较喜欢，认为是还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 201.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 201.67
+      }
+    },
+    {
+      "title": "鸟人计划",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "鸟人计划没有没有看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 221.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 221.158
+      }
+    },
+    {
+      "title": "空中杀人现场",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "空中杀人现场没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 224.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 224.838
+      }
+    },
+    {
+      "title": "布鲁特斯的心脏",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "刚购入尚未阅读，听说口碑不错。",
+      "quote": "布鲁克斯的心这心脏没看过，这是我刚买的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 227.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 227.75
+      }
+    },
+    {
+      "title": "侦探俱乐部",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "曾在书店站着看完，觉得不好看。",
+      "quote": "侦探俱乐部不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 233.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 233.03
+      }
+    },
+    {
+      "title": "宿命",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "明确表示不推荐。",
+      "quote": "般不推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 243.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 245.542
+      }
+    },
+    {
+      "title": "没有凶手的杀人夜",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "没有凶手的杀人也没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 249.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 249.35
+      }
+    },
+    {
+      "title": "假面山庄",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "介绍此书时表示不喜欢且不推荐该系列。",
+      "quote": "不太喜欢这个系列，这个系列我也不推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 255.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 259.302
+      }
+    },
+    {
+      "title": "变身",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点时提及，未给出明确评价。",
+      "quote": "变身你看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 264.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 264.646
+      }
+    },
+    {
+      "title": "长长的回廊",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "又名《回廊亭杀人事件》，觉得不好看。",
+      "quote": "长长的回廊不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 268.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 268.678
+      }
+    },
+    {
+      "title": "天使之耳",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "天使之儿没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 273.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 273.894
+      }
+    },
+    {
+      "title": "大雪中的山庄",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7分",
+      "reason": "暴风雪山庄模式的新本格作品，水准尚可。",
+      "quote": "这也是一个暴风雪山庄西门哥作品还可以吧，七分水准",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 277.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 277.99
+      }
+    },
+    {
+      "title": "美丽的凶器",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购入，尚未阅读。",
+      "quote": "美丽的凶器新买的没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 286.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 286.182
+      }
+    },
+    {
+      "title": "同级生",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为不好看。",
+      "quote": "同级生不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 294.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 294.598
+      }
+    },
+    {
+      "title": "分身",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "分身没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 299.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 299.302
+      }
+    },
+    {
+      "title": "再见了，忍老师",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍为儿童读物，尚未阅读。",
+      "quote": "再见了，任老师也是给小孩子写的，没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 303.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 303.974
+      }
+    },
+    {
+      "title": "怪人们",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "怪人们没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 309.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 309.158
+      }
+    },
+    {
+      "title": "从前我死去的家",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "个人明确不喜欢，也不推荐。",
+      "quote": "这本我个人不喜欢，我不推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 313.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 313.542
+      }
+    },
+    {
+      "title": "白夜行",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人最喜欢的东野圭吾作品。",
+      "quote": "然后就是我最最喜欢的冬野的作品啦，百夜行",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 313.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 471.558
+      }
+    },
+    {
+      "title": "造彩虹的人",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "造彩虹的人没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 326.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 326.886
+      }
+    },
+    {
+      "title": "平行世界·爱情故事",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "个人挺喜欢，但认为还算不上佳作。",
+      "quote": "平行世界爱情故事这本我还挺喜欢的，就是还可以",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.862
+      }
+    },
+    {
+      "title": "怪笑小说",
+      "author": "东野圭吾",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "明确表示不太推荐。",
+      "quote": "幻笑小说不太推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 345.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 345.734
+      }
+    },
+    {
+      "title": "天空之蜂",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "刚购入，尚未阅读。",
+      "quote": "天空之风刚买的还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 349.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 349.03
+      }
+    },
+    {
+      "title": "谁杀了她",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "明确表示不喜欢。",
+      "quote": "谁杀了他不喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 372.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 372.166
+      }
+    },
+    {
+      "title": "毒笑小说",
+      "author": "东野圭吾",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "个人不怎么喜欢。",
+      "quote": "不怎么喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 375.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 376.454
+      }
+    },
+    {
+      "title": "恶意",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "四大神作之一，个人非常喜欢，排进前二十。",
+      "quote": "恶意在我心中绝对也是前20名的存在",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 380.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 380.262
+      }
+    },
+    {
+      "title": "名侦探的诅咒",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "虽已拆封，但没有阅读印象。",
+      "quote": "这本书我其实没看过的，不知道为什么他拆封了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 398.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 404.134
+      }
+    },
+    {
+      "title": "侦探伽利略",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为凑齐系列购入，尚未阅读。",
+      "quote": "为了凑系列，然后就买了这个我也没看呢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 410.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 418.598
+      }
+    },
+    {
+      "title": "秘密",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "极其喜欢，个人排名很高，初读时深受触动。",
+      "quote": "秘密，这又是一本我非常非常喜欢的董野的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 427.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 427.718
+      }
+    },
+    {
+      "title": "我杀了他",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "明确表示不喜欢。",
+      "quote": "我杀了他不喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 465.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 465.926
+      }
+    },
+    {
+      "title": "只差一个谎言",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "明确表示不喜欢。",
+      "quote": "只差一个谎言，不喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 483.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 483.366
+      }
+    },
+    {
+      "title": "预知梦",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "读过漫画版，不怎么喜欢，也不推荐。",
+      "quote": "然后不怎么喜欢，不怎么推荐啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 488.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 499.366
+      }
+    },
+    {
+      "title": "假面之夜",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "以前读过，为补齐收藏再次购入，未单独评价。",
+      "quote": "然后之前我看过，但是那边找不到了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 509.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 513.222
+      }
+    },
+    {
+      "title": "歪笑小说",
+      "author": "东野圭吾",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "笑系列第四本，准备尽快阅读。",
+      "quote": "我准备尽快读一下吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 518.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 530.502
+      }
+    },
+    {
+      "title": "单恋",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "比较喜欢，性别认同主题令人心酸。",
+      "quote": "读完了还蛮心酸的，我觉得还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 547.27
+      }
+    },
+    {
+      "title": "超·杀人事件",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示非常喜欢。",
+      "quote": "超杀人事件，我非常喜欢这一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 552.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 552.742
+      }
+    },
+    {
+      "title": "圣诞阿姨",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍为写给小朋友的图画册。",
+      "quote": "圣诞阿姨写给宝宝的这种图画册",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 557.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 557.062
+      }
+    },
+    {
+      "title": "湖边凶杀案",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢并推荐，认为过去被低估。",
+      "quote": "古边凶杀案我也很喜欢的一本，非常推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 562.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 562.982
+      }
+    },
+    {
+      "title": "时生",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为非常好看。",
+      "quote": "时生这本书也超好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 578.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 578.47
+      }
+    },
+    {
+      "title": "绑架游戏",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为整体比较一般。",
+      "quote": "绑架游戏我觉得比较一般",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 584.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 584.294
+      }
+    },
+    {
+      "title": "信",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为写得挺不错。",
+      "quote": "这本书也还写的挺不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 589.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 592.87
+      }
+    },
+    {
+      "title": "杀人之门",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为不怎么好看。",
+      "quote": "家人之门不怎么好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 596.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 596.742
+      }
+    },
+    {
+      "title": "幻夜",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为不好看，水准远逊于《白夜行》。",
+      "quote": "幻夜这本书其实不怎么好看，它跟白叶行完全没得比",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 601.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 601.542
+      }
+    },
+    {
+      "title": "挑战",
+      "author": "东野圭吾",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点藏书时提及，尚未阅读。",
+      "quote": "没看呢。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 620.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 622.086
+      }
+    },
+    {
+      "title": "彷徨之刃",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为很好看，未成年人犯罪议题具有现实意义。",
+      "quote": "这本书很好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 624.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 626.022
+      }
+    },
+    {
+      "title": "黑笑小说",
+      "author": "东野圭吾",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为比较一般，不好看。",
+      "quote": "比较一般不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 640.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 642.15
+      }
+    },
+    {
+      "title": "嫌疑人X的献身",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常推荐，但个人认为比《恶意》低一个档次。",
+      "quote": "还是非常非常推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 646.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 649.926
+      }
+    },
+    {
+      "title": "科学",
+      "author": "东野圭吾",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点时提及，尚未阅读。",
+      "quote": "科学没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 656.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 656.454
+      }
+    },
+    {
+      "title": "梦回都灵",
+      "author": "东野圭吾",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购入，尚未阅读。",
+      "quote": "梦回都灵也是新买的没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 659.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 659.814
+      }
+    },
+    {
+      "title": "红手指",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为还不错，在加贺系列中仅次于《新参者》。",
+      "quote": "红手指这本书也还不错，仅次于新参者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 663.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 663.59
+      }
+    },
+    {
+      "title": "新参者",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "很喜欢，明确推荐的加贺系列作品。",
+      "quote": "新三者这本我很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 663.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 712.39
+      }
+    },
+    {
+      "title": "使命与魂的尽头",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "使命与魂的尽头没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 670.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 670.086
+      }
+    },
+    {
+      "title": "黎明之街",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为不好看，尤其反感相关人物。",
+      "quote": "黎明之间不好看，我最讨厌就是这种",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 674.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 674.246
+      }
+    },
+    {
+      "title": "濒死之眼",
+      "author": "东野圭吾",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为故事不好看，也不喜欢封面。",
+      "quote": "彼死之眼不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 680.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 680.806
+      }
+    },
+    {
+      "title": "流星之绊",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为不好看。",
+      "quote": "流星之伴不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 690.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 690.598
+      }
+    },
+    {
+      "title": "伽利略的苦恼",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "伽利略的苦恼没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 694.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 694.502
+      }
+    },
+    {
+      "title": "圣女的救济",
+      "author": "东野圭吾",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为水准还不错，值得一看。",
+      "quote": "剩你的救济还可以还不错，可以看一看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 698.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 698.726
+      }
+    },
+    {
+      "title": "悖论13",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "个人不喜欢，认为实际阅读体验不好。",
+      "quote": "这本书我买的时候口碑还很好呢，但是其实不好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 705.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 708.838
+      }
+    },
+    {
+      "title": "布谷鸟的蛋是谁的",
+      "author": "东野圭吾",
+      "category": "悬疑推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "这个我没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 717.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 719.462
+      }
+    },
+    {
+      "title": "白金数据",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友推荐，准备优先阅读。",
+      "quote": "白金数据我也没看，但是有朋友给我种草这本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 722.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 722.246
+      }
+    },
+    {
+      "title": "雪国之劫",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "又名《白银杰克》，新购入尚未阅读。",
+      "quote": "雪国之杰白英杰克，这也是我新买的，还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 730.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 730.342
+      }
+    },
+    {
+      "title": "麒麟之翼",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "挺喜欢这部加贺系列作品，明确推荐。",
+      "quote": "麒麟之翼这本书还是比较推荐的，我还挺喜欢这本的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 736.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 736.902
+      }
+    },
+    {
+      "title": "盛夏的方程式",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "入选个人年度十大黑榜，认为篇幅冗长、废话多。",
+      "quote": "剩下方程式这本书在我的去年十大黑榜里",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 745.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 745.382
+      }
+    },
+    {
+      "title": "假面饭店",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "明确表示不喜欢这本。",
+      "quote": "这本书连外风都给搞没了，这个我不喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 762.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 764.582
+      }
+    },
+    {
+      "title": "虚像的丑角",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "刚购入，尚未阅读。",
+      "quote": "这个还刚买没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 770.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 772.102
+      }
+    },
+    {
+      "title": "解忧杂货店",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为非常好看。",
+      "quote": "解忧杂货店，这个也非常好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 776.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 776.166
+      }
+    },
+    {
+      "title": "梦幻花",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购入，尚未阅读。",
+      "quote": "梦幻花这本书我新买的还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 783.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 783.654
+      }
+    },
+    {
+      "title": "禁断的魔术",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "伽利略系列作品，尚未阅读。",
+      "quote": "近段的魔术也是伽利略系列，还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 794.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 794.502
+      }
+    },
+    {
+      "title": "那时的某人",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为不好看。",
+      "quote": "这里还有一本叫那什的某人，这个不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 800.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 800.166
+      }
+    },
+    {
+      "title": "祈祷落幕时",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前在书店读过，认为还不错。",
+      "quote": "祈祷落木石这本还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 805.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 805.894
+      }
+    },
+    {
+      "title": "东野圭吾的最后致意",
+      "author": "东野圭吾",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "东野圭吾的最后质意还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 813.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 813.99
+      }
+    },
+    {
+      "title": "疾风回旋曲",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为这部滑雪系列作品难看。",
+      "quote": "疾风回旋曲滑雪系列不多说了，就是难看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 817.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 817.67
+      }
+    },
+    {
+      "title": "虚无的十字架",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "刚购入，尚未阅读。",
+      "quote": "虚无的十几十字架刚买的还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 828.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 828.998
+      }
+    },
+    {
+      "title": "假面前夜",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为不好看。",
+      "quote": "假面前叶这边也不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 833.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 833.126
+      }
+    },
+    {
+      "title": "拉普拉斯的魔女",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "反复表示不好看。",
+      "quote": "不拉斯的魔女不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 841.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 841.51
+      }
+    },
+    {
+      "title": "沉睡的人鱼之家",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽然口碑两极分化，但个人非常喜欢。",
+      "quote": "沉睡的人鱼之家，这本书我非常喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 846.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 846.982
+      }
+    },
+    {
+      "title": "我的晃荡的青春",
+      "author": "东野圭吾",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "我的晃荡的青春还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 863.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 863.27
+      }
+    },
+    {
+      "title": "酷酷的代课老师",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读。",
+      "quote": "酷的代课老师还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 867.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 867.334
+      }
+    },
+    {
+      "title": "危险的维纳斯",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，预计口碑可能较差。",
+      "quote": "危险的维纳斯还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 871.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 871.142
+      }
+    },
+    {
+      "title": "恋爱的贡多拉",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为这部滑雪系列作品非常难看。",
+      "quote": "恋爱的贡多拉超难看滑雪系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 877.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 877.542
+      }
+    },
+    {
+      "title": "风雪追击",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为这部滑雪系列作品非常难看。",
+      "quote": "风雪追击超难看，也是滑雪系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 882.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 882.982
+      }
+    },
+    {
+      "title": "第十年的情人节",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为不好看。",
+      "quote": "第十年的情人节不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 887.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 887.974
+      }
+    },
+    {
+      "title": "沉默的巡游",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "虽然口碑尚可，但个人不太喜欢。",
+      "quote": "但是其实它口碑还可以，我不太喜欢这本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 893.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 893.19
+      }
+    },
+    {
+      "title": "希望之线",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为水平尚可，也可能受到此前阅读体验影响。",
+      "quote": "还能看的还是水平还是可以的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 902.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 907.238
+      }
+    },
+    {
+      "title": "魔力的胎动",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购入尚未阅读，听说口碑不好。",
+      "quote": "这个我新买的还没看，但是口碑不好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 913.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 914.662
+      }
+    },
+    {
+      "title": "祈念守护人",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为还不错，与《希望之线》水准相近。",
+      "quote": "祈念守护人这本也是还不错，跟希望之线的水准差不多吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 919.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 919.078
+      }
+    },
+    {
+      "title": "无名之町",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "刚购入尚未阅读，听说口碑很差。",
+      "quote": "无名之听这本书也是刚买的，还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 925.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 925.446
+      }
+    },
+    {
+      "title": "禁忌魔术",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购入，尚未阅读。",
+      "quote": "竞技魔术新买的没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 931.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 931.526
+      }
+    },
+    {
+      "title": "透明的螺旋",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "明确认为非常难看。",
+      "quote": "透明的螺旋超级难看，不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 934.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 934.214
+      }
+    },
+    {
+      "title": "白鸟与蝙蝠",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为故事不好看，但喜欢封面。",
+      "quote": "其实也不怎么好看，就是还就就就不好看吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 939.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 939.366
+      }
+    },
+    {
+      "title": "假面游戏",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "略好于前两本，但整体一般，不怎么推荐。",
+      "quote": "不怎么推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 950.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 956.742
+      }
+    },
+    {
+      "title": "我的老师是侦探",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "结尾补充的儿童推理读物，买重了，尚未读。",
+      "quote": "还漏掉了一本，我的老师是侦探",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 967.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 967.974
+      }
+    }
+  ]
+}

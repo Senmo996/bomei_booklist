@@ -1,0 +1,435 @@
+{
+  "bvid": "BV1zv4NeBE4Z",
+  "title": "佳作频出｜9月推理复盘，本月20本！你想要的新书测评全都有！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-10-02",
+  "pubdate": 1727817739,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 463,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "失控的照护",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一，老龄化议题发人深省，结尾令人震撼。",
+      "quote": "读的时候极度震撼，极度内目",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 15.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 28.134
+      }
+    },
+    {
+      "title": "虚拟街头漂流记",
+      "author": "宠物先生",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第二，结构平衡优美，推理与故事兼顾。",
+      "quote": "毫无疑问，这本可以问顶我今年的国推榜首",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 65.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 78.662
+      }
+    },
+    {
+      "title": "恶女的告白",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第三，女性自我价值的探讨犀利，尤其推荐女生。",
+      "quote": "这本书强烈推荐给女生阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 114.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 114.118
+      }
+    },
+    {
+      "title": "遗骸拼图",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "本月最惊喜，肯定创作诚意，但诡计与故事脱节。",
+      "quote": "但是这本书仍然是这个月最让我惊喜的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 174.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 174.63
+      }
+    },
+    {
+      "title": "镜城杀人事件",
+      "author": "北山猛邦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，文笔糟糕，影响诡计线索的呈现。",
+      "quote": "作者用他极糟糕的文笔成功掩护了他设置的所有轨迹线索",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 219.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 232.614
+      }
+    },
+    {
+      "title": "谜托邦4：故事新编",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "历史推理合集，重点推荐前两篇。",
+      "quote": "前两篇是比较好的，比较推荐前两篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 247.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 247.366
+      }
+    },
+    {
+      "title": "不存在的我",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "轻小说感强，篇幅限制故事展开，推理性较弱。",
+      "quote": "没有完全的展开，推理性也是比较弱的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 256.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 256.582
+      }
+    },
+    {
+      "title": "绝对不在场谜案",
+      "author": "大山诚一郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "多种诡计堆砌成大杂烩，认为作者更适合短篇。",
+      "quote": "大山，你还是去写短篇吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 272.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 272.262
+      }
+    },
+    {
+      "title": "地下偶像杀人事件",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "情节类似《直美与加奈子》，笔力和情节均逊色。",
+      "quote": "但是比例和情节是大大不如的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 288.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 288.102
+      }
+    },
+    {
+      "title": "直美与加奈子",
+      "author": "奥田英朗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《地下偶像杀人事件》的情节和笔力比较对象。",
+      "quote": "故事情节非常像直美与家奈子",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 288.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 288.102
+      }
+    },
+    {
+      "title": "实践",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为梗与故事都很差，读来无聊。",
+      "quote": "无聊透顶。我不是很推荐的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 288.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 298.598
+      }
+    },
+    {
+      "title": "Blue",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "原生家庭主题缺乏吸引力，写法也没有新意。",
+      "quote": "这本我真的不是很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 306.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 306.566
+      }
+    },
+    {
+      "title": "帕诺拉马岛美谈",
+      "author": "西尾维新",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "美少年侦探团第五本，属于标准日常推理。",
+      "quote": "帕诺拉妈岛美团是非常标准的日常推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 323.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 323.014
+      }
+    },
+    {
+      "title": "地板下的美少年",
+      "author": "西尾维新",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "诡计不出彩，结尾热血，属于系列过渡篇。",
+      "quote": "他的轨迹不出彩，但是最后上架值的部分很热血",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 339.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 339.078
+      }
+    },
+    {
+      "title": "美少年椅子",
+      "author": "西尾维新",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "延续上一本的剧情，属于系列过渡篇。",
+      "quote": "跟上一本书是连续的故事剧情",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 347.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 347.014
+      }
+    },
+    {
+      "title": "死亡收藏者",
+      "author": "约翰·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "篇幅较长，冷硬派欧美悬疑不合个人口味。",
+      "quote": "它不是我喜欢的风格",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 355.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 355.334
+      }
+    },
+    {
+      "title": "镜中的星期天",
+      "author": "殊能将之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列中水准较高，叙述性诡计丰富，推荐爱好者阅读。",
+      "quote": "喜欢蓄鬼的可以看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 363.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 378.63
+      }
+    },
+    {
+      "title": "剪刀男",
+      "author": "殊能将之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来比较《镜中的星期天》的诡计复杂度与氛围。",
+      "quote": "相比剪刀男蓄鬼的复杂程度和数量是多的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 378.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 378.63
+      }
+    },
+    {
+      "title": "西游八十一案：西域列王纪",
+      "author": "陈渐",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "故事节奏好，巧妙串联国家权谋，值得一读。",
+      "quote": "还是非常值得一读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 394.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 409.734
+      }
+    },
+    {
+      "title": "推理小史",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到这是难得的编年体推理小说史。",
+      "quote": "这是一个难得的编年体的推理小说史",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 421.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 421.158
+      }
+    },
+    {
+      "title": "黑佛",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "超能力元素出乎意料，UP主明确表示不评价。",
+      "quote": "我就不评价",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 426.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 426.342
+      }
+    },
+    {
+      "title": "柏林黄昏",
+      "author": "连城三纪彦",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "四线叙事混乱，结构和故事内核薄弱，缺乏感染力。",
+      "quote": "整体结构和故事内核不太撑得住，完全打动不了我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 435.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 437.03
+      }
+    }
+  ]
+}

@@ -1,0 +1,872 @@
+{
+  "bvid": "BV1RT421r7v1",
+  "title": "推理书单｜新书大开箱！一口气拆20个快递～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-07-13",
+  "pubdate": 1720874114,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 896,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "陨落的星星",
+      "author": "石田衣良",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍作者转型之作，喜欢作者的文笔。",
+      "quote": "这本呢偏社会派的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 41.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 60.614
+      }
+    },
+    {
+      "title": "彩之河",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱购入的松本清张作品。",
+      "quote": "然后第二套是采之盒松本清章的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 84.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 84.582
+      }
+    },
+    {
+      "title": "死之枝",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍收录多篇故事的短篇集。",
+      "quote": "一个短片集叫死之之",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 89.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 89.702
+      }
+    },
+    {
+      "title": "证明",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍松本清张的短篇集。",
+      "quote": "也是一个短片集，叫做郑明",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 105.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 105.83
+      }
+    },
+    {
+      "title": "寒颤",
+      "author": "罗斯·麦克唐纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购物车收藏已久，参考他人评价后购入。",
+      "quote": "我觉得应该还是我能够比较喜欢的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 110.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 117.254
+      }
+    },
+    {
+      "title": "时间停止的校园",
+      "author": "辻村深月",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠送的绝版书，曾因配送问题错过购买。",
+      "quote": "一个是史孙申乐的时间停止的校园",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 168.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 168.55
+      }
+    },
+    {
+      "title": "罪恶",
+      "author": "奥田英朗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠送的上下册绝版作品，近期喜欢该作者。",
+      "quote": "奥天英朗的一套罪恶，也是上下册",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 195.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 195.174
+      }
+    },
+    {
+      "title": "监禁",
+      "author": "秋吉理香子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "故事性强，读起来过瘾，虽难给高分仍觉得不错。",
+      "quote": "这两本书都是还挺不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 213.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 243.622
+      }
+    },
+    {
+      "title": "失去过去和未来的犯罪",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "荐书栏目的第一本书，激发表达欲，整体评价不错。",
+      "quote": "这两本书都是还挺不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 229.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 243.622
+      }
+    },
+    {
+      "title": "七只黑猫之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "期待奎因全盛时期的短篇集，准备近期阅读。",
+      "quote": "这本奎音还是蛮值得期待的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 266.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 270.662
+      }
+    },
+    {
+      "title": "阴雷",
+      "author": "老谭",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "近期非常感兴趣的社会派推理新书。",
+      "quote": "我近期非常感兴趣的一本阴雷",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 280.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 280.262
+      }
+    },
+    {
+      "title": "死亡收藏",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已经购买，尚未收到，提及时书名记得不确定。",
+      "quote": "一个叫什么死亡收藏的那个",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 280.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 280.262
+      }
+    },
+    {
+      "title": "海妖的诅咒",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已经购买，等待下一批快递。",
+      "quote": "还有一个海妖的诅咒",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 280.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 280.262
+      }
+    },
+    {
+      "title": "声音",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对聚焦性别暴力的沉重题材感兴趣。",
+      "quote": "还挺感兴趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 298.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 302.726
+      }
+    },
+    {
+      "title": "麦卡托如是说",
+      "author": "麻耶雄嵩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "风格独特，故事简单易读，部分篇目接受度可能较低。",
+      "quote": "故事还是比较简单，比较易读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 320.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 320.294
+      }
+    },
+    {
+      "title": "溺水人鱼",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示已读的小开本作品，并类比《素食者》。",
+      "quote": "它有点像素食者一本比较小开本的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 347.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 347.11
+      }
+    },
+    {
+      "title": "素食者",
+      "author": "韩江",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍另一本书时用于类比。",
+      "quote": "它有点像素食者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 347.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 347.11
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记4",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列大结局，认可其典型的国产法医推理风格。",
+      "quote": "国推里面比较典型的法医推理，还是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 357.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 376.102
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记3",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾第三部结局，对系列整体持推荐态度。",
+      "quote": "还是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 361.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 376.102
+      }
+    },
+    {
+      "title": "如果我的头脑正常",
+      "author": "山白朝子",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为补齐乙一不同笔名下的作品而购入。",
+      "quote": "如果我的头脑正常",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 392.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 392.006
+      }
+    },
+    {
+      "title": "来自沉船的爱意",
+      "author": "乙一",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读完此书后决定补齐乙一的作品。",
+      "quote": "来自陈船的爱意之后",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 392.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 392.006
+      }
+    },
+    {
+      "title": "我的赛克洛斯",
+      "author": "山白朝子",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐藏书，称赞装帧颜值，对版本存疑。",
+      "quote": "这本书也是颜值极高的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 412.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 415.334
+      }
+    },
+    {
+      "title": "透明色北极熊",
+      "author": "中田永一、石田衣良、本多孝好、伊坂幸太郎等",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入后发现是多人合集，预计会喜欢其风格。",
+      "quote": "应该是我很喜欢的一一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 432.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 455.174
+      }
+    },
+    {
+      "title": "胚胎奇谭",
+      "author": "山白朝子",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示精装版本，与另一本山白朝子作品比较装帧。",
+      "quote": "胚胎奇谭就是精装的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 478.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 478.182
+      }
+    },
+    {
+      "title": "告白",
+      "author": "凑佳苗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为上海书展签售提前购买两本新版。",
+      "quote": "提前进了两本告白新版的告白",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 547.27
+      }
+    },
+    {
+      "title": "赎罪",
+      "author": "凑佳苗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "上海书展签售书籍，自己已经拥有。",
+      "quote": "赎罪我是有的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 535.142
+      }
+    },
+    {
+      "title": "琥珀之夏",
+      "author": "辻村深月",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍辻村深月上海书展签售的新书。",
+      "quote": "他签的是琥珀之夏和静之孤城",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 554.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 554.918
+      }
+    },
+    {
+      "title": "镜之孤城",
+      "author": "辻村深月",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示自己超级喜欢。",
+      "quote": "静之古城我超级喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 554.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 554.918
+      }
+    },
+    {
+      "title": "未来之书",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "从二手市场购入的社刊之一。",
+      "quote": "一个叫未来之书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 554.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 554.918
+      }
+    },
+    {
+      "title": "过去之书",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "从二手市场购入的另一册社刊。",
+      "quote": "一个是过去之书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 554.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 554.918
+      }
+    },
+    {
+      "title": "伪证之书",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到同期另一本社刊，卖家未一起出售。",
+      "quote": "应该同期还有一本伪证之书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 554.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 554.918
+      }
+    },
+    {
+      "title": "献给死者的音乐",
+      "author": "山白朝子",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为补齐乙一不同笔名下的藏书而购入。",
+      "quote": "山白招子献给死者的音乐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 587.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 587.174
+      }
+    },
+    {
+      "title": "再会吧，青春小鸟",
+      "author": "中田永一",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示补购的中田永一作品。",
+      "quote": "再会吧，青春小鸟",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 621.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 621.19
+      }
+    },
+    {
+      "title": "X的悲剧",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "不建议作为奎因入门读物，未否定作品本身。",
+      "quote": "这本书是我不太建议做奎音入门的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 625.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 647.334
+      }
+    },
+    {
+      "title": "罗杰疑案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示精装赠书，介绍其在推理史上的地位。",
+      "quote": "然后是精装的一个罗杰一案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 651.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 651.718
+      }
+    },
+    {
+      "title": "ABC谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示平装赠书，介绍连续杀人题材。",
+      "quote": "ABC谋杀案，这个是个瓶装的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 651.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 651.718
+      }
+    },
+    {
+      "title": "假面饭店",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍再版赠书，认为阅读感受取决于是否喜欢主角搭档。",
+      "quote": "主要是和CP看你喜不喜欢这个CP",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 676.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 676.838
+      }
+    },
+    {
+      "title": "恶意",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为东野圭吾的经典作品之一展示。",
+      "quote": "东野三门很经典的恶意",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 723.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 723.494
+      }
+    },
+    {
+      "title": "彷徨之刃",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8分",
+      "reason": "明确认为是绝对值得八分的社会派作品。",
+      "quote": "绝对值得八分的一本收后牌作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 729.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 729.798
+      }
+    },
+    {
+      "title": "嫌疑人X的献身",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为东野圭吾的经典作品之一展示。",
+      "quote": "另外就是很经典的先疑人X的现身",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 729.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 729.798
+      }
+    },
+    {
+      "title": "不能赢的辩护",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "预计进入年度欧美前五，强推系列并建议从本书读起。",
+      "quote": "这本书应该是会在我今年欧美前五名的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 745.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 745.254
+      }
+    },
+    {
+      "title": "六个说谎的大学生",
+      "author": "浅仓秋成",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示回馈粉丝的书，认为容易阅读。",
+      "quote": "还是很容易读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 745.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 761.286
+      }
+    },
+    {
+      "title": "暗祓",
+      "author": "辻村深月",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍为风格暗黑、涉及心理操控的短篇连作。",
+      "quote": "一个比较暗黑的POA风格的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 761.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 761.286
+      }
+    },
+    {
+      "title": "骗局",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度欧美第一，法庭交锋紧张精彩，结局反转出色。",
+      "quote": "所以骗局是强烈强烈推荐的啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 770.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 836.71
+      }
+    },
+    {
+      "title": "外科医生",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "曾认为能占据年度榜首，读完《骗局》后排第二。",
+      "quote": "毫不犹豫的把那本书踢到第二名了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 783.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 783.078
+      }
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "bvid": "BV1HocweiER3",
+  "title": "惊喜作的激战｜12月推理月度复盘，本月27本",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-01-11",
+  "pubdate": 1736598889,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 563,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "你的谜题我来解答",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一，日常解谜逻辑严密，揭谜过程酣畅。",
+      "quote": "这也是我读过最有逻辑性的日常解谜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 15.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 15.846
+      }
+    },
+    {
+      "title": "第13位陪审员",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第二，法庭论辩精彩，双线角逐极具刺激感。",
+      "quote": "超绝超精彩的法庭论辩真的非常好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 39.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 39.014
+      }
+    },
+    {
+      "title": "骗局",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《第13位陪审员》比较，后者更精彩刺激。",
+      "quote": "比骗局更好看一些的，更刺激一些的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 71.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 71.238
+      }
+    },
+    {
+      "title": "貔貅行",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第三，布局庞大收束规整，人物情谊感人。",
+      "quote": "非常庞大的布局，收数也非常规整，推荐给大家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 87.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 102.15
+      }
+    },
+    {
+      "title": "诡计策划师",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最大惊喜，反转密集，充满新本格趣味。",
+      "quote": "非常非常推荐喜欢新本格的小伙伴",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 115.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 129.798
+      }
+    },
+    {
+      "title": "世界末日前的谋杀",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽推理薄弱，但情感真挚动人，入选本月惊喜候选。",
+      "quote": "不要忽略看书时候，最最朴实无华的感动",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 115.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 510.182
+      }
+    },
+    {
+      "title": "你杀了谁",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "逻辑排凶精彩，反转标准，本格含量极高。",
+      "quote": "这本书还是推荐所有的人都可以看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 115.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 246.47
+      }
+    },
+    {
+      "title": "R.P.G.",
+      "author": "宫部美雪",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，篇幅严重拖沓，列入年度黑榜。",
+      "quote": "年度黑榜有你一席之位啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 143.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 143.046
+      }
+    },
+    {
+      "title": "葬礼组曲",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "前三篇表现不错，首篇尤其感人，末篇强行串联失分。",
+      "quote": "就是没有必要强行的把短篇连成一篇好吗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 164.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 177.798
+      }
+    },
+    {
+      "title": "再见神明",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "前三篇令人失望，六篇中较喜欢第五篇。",
+      "quote": "前面三篇把我看伤了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 195.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 195.43
+      }
+    },
+    {
+      "title": "人鱼",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "七分",
+      "reason": "前半流畅，群像自然，后半和结局令人失望。",
+      "quote": "人鱼七分水准手松点其实是可以打私心的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 209.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 209.862
+      }
+    },
+    {
+      "title": "宽恕之城",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《人鱼》续作，同样存在后半部分乏力的问题。",
+      "quote": "这种后半部分拉胯的情况也同样发生在宽恕之城上面",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 223.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 223.27
+      }
+    },
+    {
+      "title": "奇物志",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "同元素竞技构思不错，仅青稞发挥稳定，其余三篇较差。",
+      "quote": "但是只有青稞的发挥还算是稳定的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 223.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 223.27
+      }
+    },
+    {
+      "title": "白鸟与蝙蝠",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "与东野新作比较时，明确批评内容注水。",
+      "quote": "白鸟与蝙蝠呀呃透明的螺旋那种水纹啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 270.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 270.566
+      }
+    },
+    {
+      "title": "透明的螺旋",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "与东野新作比较时，明确批评内容注水。",
+      "quote": "白鸟与蝙蝠呀呃透明的螺旋那种水纹啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 270.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 270.566
+      }
+    },
+    {
+      "title": "职场女孩的受难",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "接龙形式有趣，第二三棒失色，时晨和陆烨华表现出色。",
+      "quote": "第四棒时辰和第五棒陆月华的发挥还是可圈可点的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 278.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 299.654
+      }
+    },
+    {
+      "title": "断头台城",
+      "author": "北山猛邦",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "城系列最佳，诡计展示精彩，但核心设定令人反感。",
+      "quote": "但是最后的核心大梗给我吃吐了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 322.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 322.374
+      }
+    },
+    {
+      "title": "她所知晓的一切",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及双女主身份谜题，认为套路缺乏新意。",
+      "quote": "翻来覆去，就是那些事儿吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.734
+      }
+    },
+    {
+      "title": "如山魔嗤笑之物",
+      "author": "三津田信三",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "恐怖氛围和推理元素齐全，诡计较平，属水准之作。",
+      "quote": "恐怖氛围有，但是轨迹我认为还是相对来说比较平",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 352.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 352.102
+      }
+    },
+    {
+      "title": "Z的悲剧",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "排除法锁凶的杰作，悲剧系列中阅读体验最流畅。",
+      "quote": "他也是他也是排除法锁胸的杰作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 372.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 372.838
+      }
+    },
+    {
+      "title": "迷人的金子",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "三星半",
+      "reason": "黑色幽默轻松诙谐，告别场景尤其令人感动。",
+      "quote": "迷人的金子可以打三星半吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 397.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 397.574
+      }
+    },
+    {
+      "title": "推她一把的是",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "推理性较弱，以姐姐追寻妹妹疑似自杀的原因为主。",
+      "quote": "这是推理性很弱的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 417.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 417.574
+      }
+    },
+    {
+      "title": "小说之神",
+      "author": "相泽沙呼",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "内容无聊，几乎没有推理，男主设定令人反感。",
+      "quote": "好无聊好无聊，这跟推理没有半毛钱关系",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 432.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 432.646
+      }
+    },
+    {
+      "title": "寂寞的频率",
+      "author": "乙一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "时隔十二年重读，末篇仍是挚爱，每次阅读都很感动。",
+      "quote": "是我的人生短篇，无论什么时候读都非常的感动",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 455.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 455.974
+      }
+    },
+    {
+      "title": "秘密",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "建议与《寂寞的频率》末篇搭配阅读。",
+      "quote": "建议同步阅读东野的秘密和沉睡的人鱼之家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 455.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 455.974
+      }
+    },
+    {
+      "title": "沉睡的人鱼之家",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "建议与《寂寞的频率》末篇搭配阅读。",
+      "quote": "建议同步阅读东野的秘密和沉睡的人鱼之家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 455.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 455.974
+      }
+    },
+    {
+      "title": "失踪假日",
+      "author": "乙一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "重读后认为逊于《寂寞的频率》，但刷边精美。",
+      "quote": "这本跟寂寞的频率相比来说就逊色不少了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 473.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 473.83
+      }
+    },
+    {
+      "title": "埃妙莱特酒店",
+      "author": "方丈贵惠",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "逊于龙泉家族系列，较喜欢第三篇，第二四篇较差。",
+      "quote": "但是我比较喜欢第三篇谢绝深刻",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 490.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 490.374
+      }
+    },
+    {
+      "title": "平行物语",
+      "author": "西泽保彦",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "嵌套梦境设定惊艳，但行文结构和故事编排极差。",
+      "quote": "看的跟像看了100亿的大部头一样痛苦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 529.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 545.35
+      }
+    },
+    {
+      "title": "死了七次的男人",
+      "author": "西泽保彦",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为脑洞和设定出色的作品，与《平行物语》类比。",
+      "quote": "跟妻子男神人不相上下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 529.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 529.67
+      }
+    }
+  ]
+}

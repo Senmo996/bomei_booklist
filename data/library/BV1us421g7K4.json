@@ -1,0 +1,36 @@
+{
+  "bvid": "BV1us421g7K4",
+  "title": "熊熊荐书｜本格&社会都在安全线内的一本惊喜之作～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-05-25",
+  "pubdate": 1716567337,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 167,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "直美与加奈子",
+      "author": "奥田英朗",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "叙事流畅，紧张又痛快；人物性格转变略显仓促。",
+      "quote": "无论你是喜欢本格还是社会的作品，这本都在安全线内可以放心入。",
+      "method": "画面核对",
+      "mention": {
+        "page": 1,
+        "start": 10.0
+      },
+      "evidence": {
+        "page": 1,
+        "start": 5
+      }
+    }
+  ]
+}

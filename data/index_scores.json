@@ -1,0 +1,2223 @@
+{
+  "很久很久以前2": {
+    "id": null,
+    "subject_title": "很久很久以前2",
+    "rating": 7.6,
+    "source": "手动补录",
+    "checked_on": "2026-12-12"
+  },
+  "络新妇之理": {
+    "id": "4038672",
+    "subject_title": "络新妇之理（上）",
+    "rating": 8.7,
+    "rating_scope": "上册",
+    "source": "手动补录",
+    "checked_on": "2026-12-12"
+  },
+  "七叶树": {
+    "id": "36809654",
+    "subject_title": "七叶树",
+    "rating": 7.7,
+    "votes": 370,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "心案推理师：孤独者的献祭": {
+    "id": "36688812",
+    "subject_title": "心案推理师",
+    "rating": 7.3,
+    "votes": 73,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "宿命（东野圭吾）": {
+    "id": "25720029",
+    "subject_title": "宿命",
+    "rating": 7.3,
+    "votes": 2985,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "文身": {
+    "id": "36742021",
+    "subject_title": "文身",
+    "rating": 7.3,
+    "votes": 1085,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "诱饵搜查官1：地铁杀人魔": {
+    "id": "26892808",
+    "subject_title": "诱饵搜查官 1 · 触觉",
+    "rating": 6.5,
+    "votes": 502,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last month"
+  },
+  "第13位陪审员": {
+    "id": "37000496",
+    "subject_title": "第十三位陪审员",
+    "rating": 8.2,
+    "votes": 2912,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 days ago"
+  },
+  "蒸发": {
+    "id": "6522858",
+    "subject_title": "蒸发",
+    "rating": 7.1,
+    "votes": 1078,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 months ago"
+  },
+  "百器徒然袋·风": {
+    "id": "26534897",
+    "subject_title": "百器徒然袋——风",
+    "rating": 8.4,
+    "votes": 1194,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 months ago"
+  },
+  "为了华丽的没落": {
+    "id": "35783803",
+    "subject_title": "为了华丽的没落",
+    "rating": 8,
+    "votes": 574,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last month"
+  },
+  "黑猫侦探1": {
+    "id": "26369210",
+    "subject_title": "黑猫侦探 1：阴影之间",
+    "rating": 8.4,
+    "votes": 3524,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "黑猫侦探2": {
+    "id": "26603439",
+    "subject_title": "黑猫侦探 2：极寒之国",
+    "rating": 9,
+    "votes": 2529,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last month"
+  },
+  "黑猫侦探3": {
+    "id": "26779251",
+    "subject_title": "黑猫侦探 3：红色灵魂",
+    "rating": 8.8,
+    "votes": 1811,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 weeks ago"
+  },
+  "第七位囚禁者": {
+    "id": "36429805",
+    "subject_title": "第七位囚禁者",
+    "rating": 6.9,
+    "votes": 736,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "天启的杀意": {
+    "id": "3807266",
+    "subject_title": "天啓の殺意",
+    "rating": 7.9,
+    "votes": 356,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 months ago"
+  },
+  "天空之船": {
+    "id": "37425454",
+    "subject_title": "天空之船",
+    "rating": 6,
+    "votes": 253,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "被杀死的真理子": {
+    "id": "37360862",
+    "subject_title": "被杀死的真理子",
+    "rating": 6.1,
+    "votes": 859,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "逆时侦查组4：命运突然交换": {
+    "id": "37483970",
+    "subject_title": "逆时侦查组：命运突然交换",
+    "rating": 8,
+    "votes": 94,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "十米真相": {
+    "id": "27176199",
+    "subject_title": "十米真相",
+    "rating": 6.2,
+    "votes": 473,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last month"
+  },
+  "明智恭介的疑案": {
+    "id": "37367264",
+    "subject_title": "明智恭介的疑案",
+    "rating": 7,
+    "votes": 1219,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "忌物堂诡谈": {
+    "id": "37502926",
+    "subject_title": "忌物堂诡谈",
+    "rating": 6.3,
+    "votes": 792,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "yesterday"
+  },
+  "突然取消的游泳课": {
+    "id": "36997665",
+    "subject_title": "现在开始推理吧！1",
+    "rating": 8.3,
+    "votes": 83,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "操场上的麦田怪圈": {
+    "id": "36997666",
+    "subject_title": "现在开始推理吧！2",
+    "rating": 8,
+    "votes": 64,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "会动的乌龟铜像": {
+    "id": "36997641",
+    "subject_title": "现在开始推理吧！3",
+    "rating": 7.9,
+    "votes": 56,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "大唐梵天记": {
+    "id": "36955636",
+    "subject_title": "西游八十一案",
+    "rating": 7,
+    "votes": 99,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "大唐敦煌变": {
+    "id": "36955637",
+    "subject_title": "西游八十一案",
+    "rating": 7.6,
+    "votes": 210,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "黑猫侦探4": {
+    "id": "26906382",
+    "subject_title": "黑猫侦探 4：缄默地狱",
+    "rating": 8.9,
+    "votes": 1474,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "超正经凶案调查": {
+    "id": "37247951",
+    "subject_title": "超正经凶案调查",
+    "rating": 7.4,
+    "votes": 988,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "献给麦卡托与美袋的谋杀": {
+    "id": "37336938",
+    "subject_title": "献给麦卡托与美袋的谋杀",
+    "rating": 7,
+    "votes": 979,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "混凝土里的金发女郎": {
+    "id": "37502928",
+    "subject_title": "混凝土里的金发女郎",
+    "rating": 7.8,
+    "votes": 328,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "翠鸟谋杀案": {
+    "id": "38229491",
+    "subject_title": "翠鸟谋杀案",
+    "rating": 7.7,
+    "votes": 2396,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "夏洛的网": {
+    "id": "2050768",
+    "subject_title": "夏洛的网",
+    "rating": 8.5,
+    "votes": 3950,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "父亲的复仇": {
+    "id": "37868496",
+    "subject_title": "父亲的复仇",
+    "rating": 6.9,
+    "votes": 250,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "枉死城事件": {
+    "id": "35100261",
+    "subject_title": "枉死城事件",
+    "rating": 7.2,
+    "votes": 1817,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 days ago"
+  },
+  "世界上最透明的故事": {
+    "id": "37808522",
+    "subject_title": "世界上最透明的故事",
+    "rating": 5.5,
+    "votes": 823,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "天使的伤痕": {
+    "id": "4282109",
+    "subject_title": "天使的伤痕",
+    "rating": 7.6,
+    "votes": null,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "1.3 years ago"
+  },
+  "永劫馆超连续杀人事件": {
+    "id": "37436578",
+    "subject_title": "永劫馆超连续杀人事件",
+    "rating": 7.3,
+    "votes": 2930,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "浓雾号角": {
+    "id": "37401895",
+    "subject_title": "浓雾号角",
+    "rating": 8.9,
+    "votes": 152,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 days ago"
+  },
+  "复仇游戏": {
+    "id": "37378918",
+    "subject_title": "复仇游戏",
+    "rating": 5.3,
+    "votes": 192,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "我请求有罪": {
+    "id": "35006315",
+    "subject_title": "我请求有罪",
+    "rating": 7.4,
+    "votes": 1550,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 days ago"
+  },
+  "逝灭之壳": {
+    "id": "36397045",
+    "subject_title": "逝灭之壳",
+    "rating": 8,
+    "votes": 431,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last month"
+  },
+  "梦托邦": {
+    "id": "37321256",
+    "subject_title": "梦托邦",
+    "rating": 6.9,
+    "votes": 291,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "鼓动": {
+    "id": "37437772",
+    "subject_title": "鼓动",
+    "rating": 7.3,
+    "votes": 2281,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "荒野猎人": {
+    "id": "35024947",
+    "subject_title": "荒野猎人",
+    "rating": 7.5,
+    "votes": 411,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "聊斋诡事录": {
+    "id": "38451578",
+    "subject_title": "聊斋诡事录",
+    "rating": 7.9,
+    "votes": 90,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "撸撸姐的超本格事件簿": {
+    "id": "30175385",
+    "subject_title": "撸撸姐的超本格事件簿",
+    "rating": 6.4,
+    "votes": 812,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "金陵风雨图": {
+    "id": "37525507",
+    "subject_title": "金陵风雨图",
+    "rating": 8.1,
+    "votes": 451,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 days ago"
+  },
+  "宋慈洗冤笔记第二季：滴骨杀人案": {
+    "id": "37854741",
+    "subject_title": "宋慈洗冤笔记 第二季 2",
+    "rating": 7.6,
+    "votes": 714,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "宋慈洗冤笔记第二季：活字杀人案": {
+    "id": "37399271",
+    "subject_title": "宋慈洗冤笔记 第二季",
+    "rating": 8.3,
+    "votes": 1682,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "裂隙之境": {
+    "id": "38490850",
+    "subject_title": "裂隙之境",
+    "rating": 7.7,
+    "votes": 272,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "6 days ago"
+  },
+  "大木偶城": {
+    "id": "37270350",
+    "subject_title": "大木偶城",
+    "rating": 6.7,
+    "votes": 80,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "消失（中西智明）": {
+    "id": "37345899",
+    "rating": 4.7,
+    "votes": 765,
+    "subject_title": "消失！",
+    "checked_on": "2026-12-12",
+    "source": "公开网页索引",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "替身（绫辻行人）": {
+    "id": "10473576",
+    "rating": 7.5,
+    "votes": null,
+    "subject_title": "替身",
+    "checked_on": "2026-12-12",
+    "source": "公开网页索引",
+    "crawl_at_lookup": "8 months ago"
+  },
+  "爱丽丝漫游仙境": {
+    "id": "1671132",
+    "subject_title": "爱丽丝漫游奇境",
+    "rating": 8.5,
+    "votes": 404,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "1.3 years ago"
+  },
+  "胡桃夹子": {
+    "id": "5397298",
+    "subject_title": "胡桃夹子",
+    "rating": 8.5,
+    "votes": 163,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "绿野仙踪": {
+    "id": "3920626",
+    "subject_title": "绿野仙踪",
+    "rating": 8.8,
+    "votes": 80,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 days ago"
+  },
+  "彼得·潘": {
+    "id": "37561421",
+    "subject_title": "彼得·潘",
+    "rating": 8.8,
+    "votes": 199,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "寻回犬李奥的奇妙物语": {
+    "id": "35885915",
+    "subject_title": "寻回犬李奥的奇妙物语",
+    "rating": null,
+    "votes": null,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "7 months ago"
+  },
+  "敲响密室之门": {
+    "id": "26985352",
+    "subject_title": "敲响密室之门",
+    "rating": 7.2,
+    "votes": 5054,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 days ago"
+  },
+  "企鹅公路": {
+    "id": "30302117",
+    "subject_title": "企鹅公路",
+    "rating": 7.8,
+    "votes": 1382,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2.1 years ago"
+  },
+  "上锁的房间": {
+    "id": "25900789",
+    "subject_title": "上锁的房间",
+    "rating": 7.2,
+    "votes": 1271,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last month"
+  },
+  "象之首": {
+    "id": "37422829",
+    "subject_title": "象首迷宮",
+    "rating": 7.6,
+    "votes": 6206,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "恶行": {
+    "id": "36315056",
+    "subject_title": "恶行",
+    "rating": 8.1,
+    "votes": 2065,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "蓬莱县谜案": {
+    "id": "36614084",
+    "subject_title": "大唐狄公案 一",
+    "rating": 7.6,
+    "votes": 62,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "汉源县谜案": {
+    "id": "36198519",
+    "subject_title": "大唐狄公案 二",
+    "rating": 7.2,
+    "votes": 34,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "断指记": {
+    "id": "2310236",
+    "subject_title": "断指记",
+    "rating": 8.1,
+    "votes": 32,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "濮阳县谜案": {
+    "id": "36614089",
+    "subject_title": "大唐狄公案 三",
+    "rating": 8,
+    "votes": 24,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "第一次": {
+    "id": "36432945",
+    "subject_title": "第一次",
+    "rating": 6.7,
+    "votes": 650,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 months ago"
+  },
+  "物狂": {
+    "id": "24316424",
+    "subject_title": "物狂",
+    "rating": 7,
+    "votes": 205,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "1.2 years ago"
+  },
+  "黑暗旅馆": {
+    "id": "36062364",
+    "subject_title": "黑暗旅馆",
+    "rating": 6.9,
+    "votes": 362,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "骤雨": {
+    "id": "36744070",
+    "subject_title": "骤雨",
+    "rating": 7.7,
+    "votes": 419,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/producers/611"
+  },
+  "穷追不舍": {
+    "id": "5396546",
+    "subject_title": "窮追不捨",
+    "rating": 7.6,
+    "votes": 42,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "真相": {
+    "id": "6019121",
+    "subject_title": "真相",
+    "rating": 7.8,
+    "votes": 653,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "1.3 years ago"
+  },
+  "月灯馆事件": {
+    "id": "35927576",
+    "subject_title": "月灯館殺人事件",
+    "rating": 7.2,
+    "votes": 1303,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "5 days ago"
+  },
+  "放学后的小巷": {
+    "id": "35291248",
+    "subject_title": "放学后的小巷",
+    "rating": 7,
+    "votes": 1214,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "晨曦将至": {
+    "id": "36790194",
+    "subject_title": "晨曦将至",
+    "rating": 7.3,
+    "votes": 162,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "罪辙": {
+    "id": "35327654",
+    "subject_title": "罪辙",
+    "rating": 7.5,
+    "votes": 550,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2.9 years ago"
+  },
+  "牺牲": {
+    "id": "5975566",
+    "subject_title": "牺牲",
+    "rating": 8.5,
+    "votes": 1744,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "目击症人": {
+    "id": "36759692",
+    "subject_title": "目击症人",
+    "rating": 7.4,
+    "votes": 141,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "帆船军舰谜案": {
+    "id": "36895654",
+    "subject_title": "帆船军舰谜案",
+    "rating": 6.7,
+    "votes": 343,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "佩珀尔幻象": {
+    "id": "36161104",
+    "subject_title": "佩珀爾的幻象",
+    "rating": null,
+    "votes": null,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "1.1 years ago"
+  },
+  "十戒": {
+    "id": null,
+    "subject_title": "十戒",
+    "rating": 6.7,
+    "votes": 664,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E6%8E%A8%E7%90%86?start=280&type=T"
+  },
+  "美少年椅子": {
+    "id": "36981399",
+    "subject_title": "美少年椅子",
+    "rating": null,
+    "votes": null,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "五芒星": {
+    "id": "30226251",
+    "subject_title": "五芒星",
+    "rating": 8.2,
+    "votes": 3206,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 months ago"
+  },
+  "白雪公主和三个谜案": {
+    "id": "36909380",
+    "subject_title": "白雪公主和三个谜案",
+    "rating": 5.9,
+    "votes": 427,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "独眼少女": {
+    "id": "36944376",
+    "subject_title": "独眼少女",
+    "rating": 6.9,
+    "votes": 2527,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "糖果子弹": {
+    "id": "36964189",
+    "subject_title": "糖果子弹",
+    "rating": 8,
+    "votes": 632,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "现在开始推理吧": {
+    "id": "36997645",
+    "subject_title": "现在开始推理吧！1-3",
+    "rating": null,
+    "votes": null,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "yesterday"
+  },
+  "谁是窃书之人": {
+    "id": "37070360",
+    "subject_title": "谁是窃书之人",
+    "rating": 6.1,
+    "votes": 43,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "洗冤录": {
+    "id": "1824838",
+    "subject_title": "洗冤集录",
+    "rating": 8.6,
+    "votes": 170,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "你的谜题由我作答 1": {
+    "id": "37296178",
+    "subject_title": "你的谜题由我作答 1",
+    "rating": 6.6,
+    "votes": 519,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "yesterday"
+  },
+  "你的谜题由我作答 2": {
+    "id": "37296179",
+    "subject_title": "你的谜题由我作答 2",
+    "rating": 7.2,
+    "votes": 458,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "再见，神明": {
+    "id": "37042978",
+    "subject_title": "再见神明",
+    "rating": 7,
+    "votes": 1786,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E7%9F%AD%E7%AF%87?start=280&type=T"
+  },
+  "断头台城杀人事件": {
+    "id": null,
+    "subject_title": "“断头台城”杀人事件",
+    "rating": 7.3,
+    "votes": 205,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E6%97%A5%E6%9C%AC%E6%8E%A8%E7%90%86?start=700&type=T"
+  },
+  "失踪假日": {
+    "id": "1466038",
+    "subject_title": "失蹤Holiday",
+    "rating": 7.9,
+    "votes": 231,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "阿缪莱特酒店谋杀案": {
+    "id": "37109567",
+    "subject_title": "阿缪莱特酒店",
+    "rating": 6.1,
+    "votes": 1195,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "第46号密室": {
+    "id": "1287802",
+    "subject_title": "第四十六号密室",
+    "rating": 6.7,
+    "votes": 786,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "没有凶手的杀人夜": {
+    "id": "37054138",
+    "subject_title": "无凶之夜",
+    "rating": 6.5,
+    "votes": 1346,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "被抹去的一家：北九州连续监禁杀人案": {
+    "id": "35792850",
+    "subject_title": "被抹去的一家",
+    "rating": 8.1,
+    "votes": 7373,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "寻骨谜踪": {
+    "id": "37009859",
+    "subject_title": "寻骨谜踪",
+    "rating": 7.4,
+    "votes": 195,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 days ago"
+  },
+  "追忆夜想曲": {
+    "id": "26653123",
+    "subject_title": "追憶夜想曲",
+    "rating": 7.9,
+    "votes": 233,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "11 months ago"
+  },
+  "头号书迷": {
+    "id": "36371701",
+    "subject_title": "头号书迷",
+    "rating": 8.3,
+    "votes": 3128,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "白马山庄谜案": {
+    "id": "27181607",
+    "subject_title": "白马山庄谜案",
+    "rating": 6.9,
+    "votes": 2778,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 months ago"
+  },
+  "掟上今日子的备忘录": {
+    "id": "26696676",
+    "subject_title": "掟上今日子的備忘錄",
+    "rating": 8,
+    "votes": 249,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "太宰治的词典": {
+    "id": "37183410",
+    "subject_title": "太宰治的词典",
+    "rating": 8.2,
+    "votes": 373,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "小红帽，捡到匹诺曹后遇见了尸体": {
+    "id": "37271276",
+    "subject_title": "小红帽捡到匹诺曹后，遇见了……",
+    "rating": 6.7,
+    "votes": 731,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "圈套": {
+    "id": "37081382",
+    "subject_title": "圈套",
+    "rating": 8.1,
+    "votes": 893,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "算尽则死": {
+    "id": "37271278",
+    "subject_title": "算尽则死",
+    "rating": 5.5,
+    "votes": 148,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "不上锁的人": {
+    "id": "37325626",
+    "subject_title": "不上锁的人",
+    "rating": 6.9,
+    "votes": 163,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "长安一百零八案：蚍蜉杀": {
+    "id": "37331992",
+    "subject_title": "长安一百零八案：蚍蜉杀",
+    "rating": 7.4,
+    "votes": 477,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "和迎来第九个十八岁的你": {
+    "id": "37314279",
+    "subject_title": "和迎来第九个十八岁的你",
+    "rating": 5.1,
+    "votes": 249,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "她所存在的世界线": {
+    "id": "37296181",
+    "subject_title": "她所存在的世界线",
+    "rating": 6,
+    "votes": 101,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "yesterday"
+  },
+  "久月邸事件": {
+    "id": "37335795",
+    "subject_title": "久月邸事件",
+    "rating": 7.6,
+    "votes": 1413,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "十一字杀人": {
+    "id": "4191587",
+    "subject_title": "十一字杀人",
+    "rating": 6.6,
+    "votes": 15148,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "6 days ago"
+  },
+  "所有人都死了的天国": {
+    "id": "37169430",
+    "subject_title": "所有人都死了的天国",
+    "rating": 6.6,
+    "votes": 1229,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "监棺馆事件": {
+    "id": "37242836",
+    "subject_title": "监棺馆事件",
+    "rating": 6.5,
+    "votes": 452,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "不宽恕者迷宫": {
+    "id": null,
+    "subject_title": "不宽恕者迷宫",
+    "rating": 8,
+    "votes": 479,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E6%82%AC%E7%96%91?start=920&type=S"
+  },
+  "爱的花束": {
+    "id": "36488306",
+    "subject_title": "爱的花束",
+    "rating": null,
+    "votes": null,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "龙纹身的女孩": {
+    "id": "37438666",
+    "subject_title": "龙文身的女孩",
+    "rating": 9.5,
+    "votes": 92,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 days ago"
+  },
+  "捅马蜂窝的女孩": {
+    "id": "5993310",
+    "subject_title": "直捣蜂窝的女孩",
+    "rating": 9,
+    "votes": 7364,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "空白的杀意": {
+    "id": "3807273",
+    "subject_title": "空白の殺意",
+    "rating": 7.3,
+    "votes": 147,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "美女": {
+    "id": "37313272",
+    "subject_title": "美女",
+    "rating": 6.9,
+    "votes": 438,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "鼠之夜": {
+    "id": "35058746",
+    "subject_title": "鼠之夜",
+    "rating": 8,
+    "votes": 6235,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "美少年蜥蜴（影）": {
+    "id": "37456197",
+    "subject_title": "美少年蜥蜴·影篇",
+    "rating": null,
+    "votes": null,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last year"
+  },
+  "狂气之瞳": {
+    "id": "37308198",
+    "subject_title": "狂气之瞳",
+    "rating": null,
+    "votes": null,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "青之毒": {
+    "id": null,
+    "subject_title": "青之毒",
+    "rating": 6.9,
+    "votes": 724,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E5%9B%BD%E4%BA%A7%E6%8E%A8%E7%90%86?start=0&type=R"
+  },
+  "八鲜汤": {
+    "id": "20273200",
+    "subject_title": "八鲜汤",
+    "rating": 6.2,
+    "votes": 400,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 months ago"
+  },
+  "世界尽头最后的谋杀案": {
+    "id": "37286502",
+    "subject_title": "世界尽头最后的谋杀案",
+    "rating": 6.8,
+    "votes": 738,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "绑架游戏": {
+    "id": "37472802",
+    "subject_title": "绑架游戏",
+    "rating": 6.6,
+    "votes": 895,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 days ago"
+  },
+  "异乡人": {
+    "id": "37262833",
+    "subject_title": "异乡人",
+    "rating": 7.8,
+    "votes": 104,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "洛丽塔原型": {
+    "id": "36829305",
+    "subject_title": "洛丽塔原型",
+    "rating": 7.6,
+    "votes": 500,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "唐人街黄阿姨探案：嫌疑人来喝下午茶": {
+    "id": "37478846",
+    "subject_title": "嫌疑人来喝下午茶",
+    "rating": 7,
+    "votes": 738,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "虚拟的真凶": {
+    "id": "37478845",
+    "subject_title": "虚拟的真凶",
+    "rating": 7.2,
+    "votes": 234,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "密室偏爱时代的谋杀事件": {
+    "id": "37841158",
+    "subject_title": "密室偏爱时代的谋杀事件",
+    "rating": 7.1,
+    "votes": 1698,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "不会振翅的信天翁": {
+    "id": "5254288",
+    "subject_title": "アルバトロスは羽ばたかない",
+    "rating": 8.3,
+    "votes": 918,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 months ago"
+  },
+  "虚构推理": {
+    "id": "34869398",
+    "subject_title": "虛構推理",
+    "rating": 7.1,
+    "votes": 54,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "上瘾谜题": {
+    "id": "37367692",
+    "subject_title": "上瘾谜题",
+    "rating": 6.6,
+    "votes": 1162,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "无尽的雨": {
+    "id": "37401899",
+    "subject_title": "无尽的雨",
+    "rating": 7.7,
+    "votes": 33,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "爱，鸡尾酒与生化危机": {
+    "id": "36496555",
+    "subject_title": "爱，鸡尾酒与生化危机",
+    "rating": 7.6,
+    "votes": 15228,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "新首尔公园软糖嘉年华": {
+    "id": "37321257",
+    "subject_title": "新首尔公园软糖嘉年华",
+    "rating": 7.1,
+    "votes": 1443,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "神乐坂怪谈": {
+    "id": null,
+    "subject_title": "神乐坂怪谈",
+    "rating": 6.9,
+    "votes": 710,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E6%82%AC%E7%96%91?start=160&type=T"
+  },
+  "恶种起源": {
+    "id": "37260606",
+    "subject_title": "恶种起源",
+    "rating": 7.3,
+    "votes": 538,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "只剩你一个": {
+    "id": null,
+    "subject_title": "只剩你一个",
+    "rating": 7.5,
+    "votes": 2440,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E5%A5%B3%E6%80%A7?start=500&type=T"
+  },
+  "中国橘子之谜": {
+    "id": "23778063",
+    "subject_title": "中国橘子之谜",
+    "rating": 6.4,
+    "votes": 1581,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last month"
+  },
+  "心理罪：教化场": {
+    "id": "38359946",
+    "subject_title": "心理罪：教化场",
+    "rating": 8,
+    "votes": 12,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last month"
+  },
+  "心理罪：城市之光": {
+    "id": "38359948",
+    "subject_title": "心理罪：城市之光",
+    "rating": 7.6,
+    "votes": 14,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "智齿": {
+    "id": "35851986",
+    "subject_title": "智齿",
+    "rating": 7.5,
+    "votes": 1160,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "死亡通知单：离别曲": {
+    "id": "6716698",
+    "subject_title": "死亡通知单之离别曲（大结局）",
+    "rating": 8.3,
+    "votes": 5332,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "6 days ago"
+  },
+  "高楼坠我": {
+    "id": null,
+    "subject_title": "高楼坠我 : 香港女佣坠亡案始末",
+    "rating": 7.7,
+    "votes": 2302,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86?start=220&type=T"
+  },
+  "五人一体": {
+    "id": "37360497",
+    "subject_title": "五人一体",
+    "rating": 7.2,
+    "votes": 83,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "黄油": {
+    "id": "37496215",
+    "subject_title": "黄油",
+    "rating": 7.4,
+    "votes": 6349,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "低智商犯罪": {
+    "id": "37891758",
+    "subject_title": "低智商犯罪（修订新版）",
+    "rating": 7,
+    "votes": 860,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "寻找王者": {
+    "id": "37364917",
+    "subject_title": "寻找王者",
+    "rating": 7.3,
+    "votes": 1323,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "影响": {
+    "id": "36463775",
+    "subject_title": "影响",
+    "rating": 7.2,
+    "votes": 824,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 months ago"
+  },
+  "少女神探福尔摩斯1": {
+    "id": "38385601",
+    "subject_title": "福尔摩斯小姐探案集01·失踪的侯爵",
+    "rating": 7.1,
+    "votes": 84,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "少女神探福尔摩斯2": {
+    "id": "38385602",
+    "subject_title": "福尔摩斯小姐探案集02·镜像文字之谜",
+    "rating": 7.3,
+    "votes": 37,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "宠物侦探故事集": {
+    "id": "37393895",
+    "subject_title": "宠物侦探故事集",
+    "rating": 7.2,
+    "votes": 238,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "真实的面孔": {
+    "id": "37660403",
+    "subject_title": "真实的面孔",
+    "rating": 7.5,
+    "votes": 195,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "坠落的王国": {
+    "id": null,
+    "subject_title": "坠落的王国",
+    "rating": 7.3,
+    "votes": 324,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E6%AC%A7%E6%B4%B2?start=340&type=T"
+  },
+  "幸存者": {
+    "id": "35795015",
+    "subject_title": "幸存者 : 法医秦明·万象卷·第5季",
+    "rating": 7.7,
+    "votes": 1898,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E7%8A%AF%E7%BD%AA?start=20&type=R"
+  },
+  "偷窥者": {
+    "id": "27083910",
+    "subject_title": "偷窥者",
+    "rating": 7.5,
+    "votes": 5048,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "除恶": {
+    "id": "37564966",
+    "subject_title": "除恶",
+    "rating": 6.7,
+    "votes": 560,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "6 days ago"
+  },
+  "雨夜庄谋杀案": {
+    "id": "4140512",
+    "subject_title": "雨夜庄谋杀案",
+    "rating": 7.1,
+    "votes": 657,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "11 months ago"
+  },
+  "密室杀人游戏：王手飞车取": {
+    "id": "38445350",
+    "subject_title": "密室推理游戏1：抽车将",
+    "rating": 7,
+    "votes": 212,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "密室杀人游戏2.0": {
+    "id": "38445351",
+    "subject_title": "密室推理游戏2",
+    "rating": 6.7,
+    "votes": 144,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "5 days ago"
+  },
+  "密室杀人游戏·魔镜": {
+    "id": "38445352",
+    "subject_title": "密室推理游戏3",
+    "rating": 5.3,
+    "votes": 131,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "死亡之前的十五秒": {
+    "id": "37444748",
+    "subject_title": "死亡之前的十五秒",
+    "rating": 7.5,
+    "votes": 2000,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "灰瞳侦探：未来危机": {
+    "id": "36372829",
+    "subject_title": "灰瞳侦探·未来危机",
+    "rating": 7.2,
+    "votes": 59,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "6 months ago"
+  },
+  "我是异类，你是怪物": {
+    "id": "37130268",
+    "subject_title": "我是異類，你是怪物",
+    "rating": 8.2,
+    "votes": 1313,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "上帝之灯": {
+    "id": "37897242",
+    "subject_title": "上帝之灯",
+    "rating": 7,
+    "votes": 370,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "冥海花": {
+    "id": "6023867",
+    "subject_title": "冥海花",
+    "rating": 7.8,
+    "votes": 831,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "yesterday"
+  },
+  "法国粉末之谜": {
+    "id": "37938910",
+    "subject_title": "法兰西粉末之谜",
+    "rating": 7.5,
+    "votes": 223,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "她的契约": {
+    "id": "37867596",
+    "subject_title": "她的契约",
+    "rating": 7,
+    "votes": 240,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "生命式": {
+    "id": "35502335",
+    "subject_title": "生命式",
+    "rating": 7.6,
+    "votes": 4003,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last month"
+  },
+  "紫阳花日记": {
+    "id": "3101457",
+    "subject_title": "紫阳花日记",
+    "rating": 7.5,
+    "votes": 7599,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "我不服": {
+    "id": "38408110",
+    "subject_title": "我不服",
+    "rating": 6.8,
+    "votes": 789,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "yesterday"
+  },
+  "来电疑云": {
+    "id": null,
+    "subject_title": "来电疑云",
+    "rating": 7.2,
+    "votes": 326,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E5%B0%8F%E8%AF%B4?start=940&type=T"
+  },
+  "罗斯安娜": {
+    "id": "38197328",
+    "subject_title": "罗丝安娜",
+    "rating": 7,
+    "votes": 115,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "埃及十字架之谜": {
+    "id": "26808302",
+    "subject_title": "埃及十字架之谜",
+    "rating": 7.5,
+    "votes": 3070,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "罗马帽子之谜": {
+    "id": "37938911",
+    "subject_title": "罗马帽子之谜",
+    "rating": null,
+    "votes": null,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "美国枪之谜": {
+    "id": "26617522",
+    "subject_title": "美国枪之谜",
+    "rating": 7.4,
+    "votes": 71,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "西班牙披肩之谜": {
+    "id": "1347069",
+    "subject_title": "西班牙岬角的秘密",
+    "rating": 7.6,
+    "votes": 90,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "4 months ago"
+  },
+  "黑夜告白": {
+    "id": "37471591",
+    "subject_title": "黑夜告白",
+    "rating": 8.2,
+    "votes": 47,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "5 months ago"
+  },
+  "黄铜判决": {
+    "id": "26422517",
+    "subject_title": "黄铜判决",
+    "rating": 8.6,
+    "votes": 1372,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 months ago"
+  },
+  "灰姑娘谜局": {
+    "id": "38190206",
+    "subject_title": "灰姑娘谜局",
+    "rating": 7.7,
+    "votes": 1292,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "螺旋塔事件": {
+    "id": "36135309",
+    "subject_title": "螺旋塔事件",
+    "rating": 5.7,
+    "votes": 511,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "云雷岛事件": {
+    "id": "34442134",
+    "subject_title": "云雷岛事件",
+    "rating": 5.8,
+    "votes": 838,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "纯白如雪": {
+    "id": "35923298",
+    "subject_title": "纯白如雪",
+    "rating": 6,
+    "votes": 610,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 weeks ago"
+  },
+  "第二枪": {
+    "id": "38248084",
+    "subject_title": "第二枪",
+    "rating": 7.4,
+    "votes": 1044,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "达·芬奇密码": {
+    "id": "1360862",
+    "subject_title": "The Da Vinci Code",
+    "rating": 8.5,
+    "votes": 331,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last month"
+  },
+  "环界1：铃": {
+    "id": "26861459",
+    "subject_title": "环界1",
+    "rating": 8.5,
+    "votes": 7897,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 months ago"
+  },
+  "环界2：螺旋": {
+    "id": "26861460",
+    "subject_title": "环界2",
+    "rating": 8.4,
+    "votes": 5618,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "环界3：环": {
+    "id": "26907067",
+    "subject_title": "环界3",
+    "rating": 8.1,
+    "votes": 4400,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "环界4：新生": {
+    "id": "26907068",
+    "subject_title": "环界4：新生",
+    "rating": 6.2,
+    "votes": 3388,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/series/35632"
+  },
+  "亲爱的大福": {
+    "id": "35714709",
+    "subject_title": "亲爱的大福",
+    "rating": 7.4,
+    "votes": 630,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "玉家班四大奇案·游园惊梦": {
+    "id": "38414959",
+    "subject_title": "玉家班四大奇案·游园惊梦",
+    "rating": 7.5,
+    "votes": 107,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "土楼杀人事件": {
+    "id": "35498382",
+    "subject_title": "土楼杀人事件",
+    "rating": 6,
+    "votes": 856,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/T?start=520&type=S"
+  },
+  "日月星杀人事件": {
+    "id": "30427816",
+    "subject_title": "日月星杀人事件",
+    "rating": 5.8,
+    "votes": 1283,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "3 months ago"
+  },
+  "钟塔杀人事件": {
+    "id": "30175382",
+    "subject_title": "钟塔杀人事件",
+    "rating": 6.8,
+    "votes": 1971,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "三探一案": {
+    "id": "38233833",
+    "subject_title": "三探一案",
+    "rating": 7.4,
+    "votes": 491,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "樱草忌": {
+    "id": "30261641",
+    "subject_title": "樱草忌",
+    "rating": 7.4,
+    "votes": 1639,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "推理作家的信条": {
+    "id": "30281971",
+    "subject_title": "推理作家的信条",
+    "rating": 6.5,
+    "votes": 561,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "贵族侦探": {
+    "id": "24723002",
+    "subject_title": "贵族侦探",
+    "rating": 6.9,
+    "votes": 2023,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "文学少女对数学少女": {
+    "id": "30468752",
+    "subject_title": "文学少女对数学少女",
+    "rating": 7.7,
+    "votes": 1918,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "yesterday"
+  },
+  "她不存在": {
+    "id": "37427839",
+    "subject_title": "她不存在",
+    "rating": 5.3,
+    "votes": 242,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "鼠笼": {
+    "id": "38395127",
+    "subject_title": "鼠笼",
+    "rating": 6.2,
+    "votes": 149,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "隐蔽嫌疑人": {
+    "id": null,
+    "subject_title": "隐蔽嫌疑人",
+    "rating": 7.9,
+    "votes": 654,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E9%99%88%E6%B5%A9%E5%9F%BA?type=R"
+  },
+  "幻影小巷": {
+    "id": "38436570",
+    "subject_title": "幻影小巷",
+    "rating": 7.5,
+    "votes": 95,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "名侦探大乱斗·光之卷": {
+    "id": "38436571",
+    "subject_title": "名侦探大乱斗：光之卷",
+    "rating": 7.3,
+    "votes": 205,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "斜眼少年": {
+    "id": "26394917",
+    "subject_title": "斜眼少年",
+    "rating": 8.1,
+    "votes": 246,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "yesterday"
+  },
+  "聊斋志异": {
+    "id": "25910562",
+    "subject_title": "聊斋志异",
+    "rating": 9.1,
+    "votes": 98,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "焰与雪": {
+    "id": "37871093",
+    "subject_title": "焰与雪",
+    "rating": 6.2,
+    "votes": 229,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "谁杀了武大郎": {
+    "id": "38552192",
+    "subject_title": "谁杀了武大郎？",
+    "rating": 8,
+    "votes": 217,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "见海之地": {
+    "id": "38530533",
+    "subject_title": "见海之地",
+    "rating": 6.9,
+    "votes": 253,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last week"
+  },
+  "冬之喜剧": {
+    "id": null,
+    "subject_title": "冬之喜剧",
+    "rating": 7.2,
+    "votes": 224,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E5%9B%BD%E4%BA%A7%E6%8E%A8%E7%90%86?start=40&type=T"
+  },
+  "2026年推理佳作选：兰亭诗会": {
+    "id": "38480547",
+    "subject_title": "2026年推理佳作选",
+    "rating": 7.9,
+    "votes": 142,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "2026年推理佳作选：地球上最初的名侦探": {
+    "id": "38480546",
+    "subject_title": "2026年推理佳作选",
+    "rating": 7.1,
+    "votes": 119,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "钻洞营": {
+    "id": "38569973",
+    "subject_title": "钻洞营",
+    "rating": 7.4,
+    "votes": 53,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "last month"
+  },
+  "大宋悬疑录：包拯局": {
+    "id": "37244351",
+    "subject_title": "大宋悬疑录",
+    "rating": 8.5,
+    "votes": 312,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "yesterday"
+  },
+  "冰镜庄杀人事件": {
+    "id": "4124427",
+    "subject_title": "冰镜庄杀人事件",
+    "rating": 7.1,
+    "votes": 778,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "论语密码": {
+    "id": "35017700",
+    "subject_title": "论语密码",
+    "rating": 8,
+    "votes": 1281,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "source_url": "https://book.douban.com/tag/%E5%9B%BD%E4%BA%A7%E6%8E%A8%E7%90%86?start=20&type=R"
+  },
+  "爱的告别式": {
+    "id": "26876999",
+    "subject_title": "爱的告别式",
+    "rating": 7,
+    "votes": 902,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 weeks ago"
+  },
+  "神秘香气面包店": {
+    "id": "38193317",
+    "subject_title": "神秘香气面包店",
+    "rating": 6.5,
+    "votes": 266,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "today"
+  },
+  "法老的密室": {
+    "id": "37870976",
+    "subject_title": "法老的密室",
+    "rating": 6.6,
+    "votes": 151,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "2 days ago"
+  },
+  "无暇赴死": {
+    "id": "38469221",
+    "subject_title": "无暇赴死",
+    "rating": 7.4,
+    "votes": 207,
+    "source": "公开网页索引",
+    "checked_on": "2026-12-12",
+    "crawl_at_lookup": "5 days ago"
+  },
+  "亲爱的你": {
+    "id": null,
+    "subject_title": "亲爱的你",
+    "rating": 7.5,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV19e411E7e5/?p=1&t=274",
+    "video_date": "2024-01-28"
+  },
+  "军舰消失之谜": {
+    "id": null,
+    "subject_title": "军舰消失之谜",
+    "rating": 7.7,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1f2421K7LR/?p=1&t=159",
+    "video_date": "2024-03-09"
+  },
+  "无罪": {
+    "id": null,
+    "subject_title": "无罪",
+    "rating": 8.6,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1RRHveBEmm/?p=1&t=315",
+    "video_date": "2024-09-01"
+  },
+  "十七岁少女失踪事件": {
+    "id": null,
+    "subject_title": "十七岁少女失踪事件",
+    "rating": 8.5,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1CgzCYYErs/?p=1&t=309",
+    "video_date": "2024-12-03"
+  },
+  "迷人的金子": {
+    "id": null,
+    "subject_title": "迷人的金子",
+    "rating": 7.5,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1HocweiER3/?p=1&t=399",
+    "video_date": "2025-01-11"
+  },
+  "避难所终末杀人": {
+    "id": null,
+    "subject_title": "避难所终末杀人",
+    "rating": 5.6,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1HvRDYWELe/?p=1&t=490",
+    "video_date": "2025-04-05"
+  },
+  "饿兔子跳": {
+    "id": null,
+    "subject_title": "饿兔子跳",
+    "rating": 7.6,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1Ja55zZEpm/?p=1&t=254",
+    "video_date": "2025-05-09"
+  },
+  "盘丝": {
+    "id": null,
+    "subject_title": "盘丝",
+    "rating": 7.1,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1j93izGEvz/?p=1&t=259",
+    "video_date": "2025-07-06"
+  },
+  "逃不出去的苹果": {
+    "id": null,
+    "subject_title": "逃不出去的苹果",
+    "rating": 8.2,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1niStBKEFj/?p=1&t=294",
+    "video_date": "2025-12-03"
+  },
+  "万仙探案书": {
+    "id": null,
+    "subject_title": "万仙探案书",
+    "rating": 8.1,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1niStBKEFj/?p=1&t=371",
+    "video_date": "2025-12-03"
+  },
+  "死后游戏": {
+    "id": null,
+    "subject_title": "死后游戏",
+    "rating": 8.8,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1mCrCBTEqv/?p=1&t=167",
+    "video_date": "2026-01-16"
+  },
+  "C弦上的咏叹调": {
+    "id": null,
+    "subject_title": "C弦上的咏叹调",
+    "rating": 7.3,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1mCrCBTEqv/?p=1&t=264",
+    "video_date": "2026-01-16"
+  },
+  "红帆船": {
+    "id": null,
+    "subject_title": "红帆船",
+    "rating": 8.5,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1mCrCBTEqv/?p=1&t=329",
+    "video_date": "2026-01-16"
+  },
+  "费可的晚宴": {
+    "id": null,
+    "subject_title": "费可的晚宴",
+    "rating": 6.1,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1N1c9zLEFP/?p=1&t=182",
+    "video_date": "2026-03-11"
+  },
+  "长安一百零八案：龙首劫": {
+    "id": null,
+    "subject_title": "长安一百零八案：龙首劫",
+    "rating": 7.9,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1BvSZBEEuC/?p=1&t=360",
+    "video_date": "2026-04-06"
+  },
+  "请记得乐园": {
+    "id": null,
+    "subject_title": "请记得乐园",
+    "rating": 5.7,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1xETy6WEDA/?p=1&t=386",
+    "video_date": "2026-07-05"
+  },
+  "异常：兔子露西娅失踪报告": {
+    "id": null,
+    "subject_title": "异常：兔子露西娅失踪报告",
+    "rating": 7,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1xwu566EHs/?p=1&t=196",
+    "video_date": "2026-08-08"
+  },
+  "东京结合人间": {
+    "id": null,
+    "subject_title": "东京结合人间",
+    "rating": 7.9,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV1xwu566EHs/?p=1&t=366",
+    "video_date": "2026-08-08"
+  },
+  "逾暇庄事件": {
+    "id": null,
+    "subject_title": "逾暇庄事件",
+    "rating": 7.4,
+    "votes": null,
+    "checked_on": "2026-12-12",
+    "source": "视频中的豆瓣评分",
+    "source_url": "https://www.bilibili.com/video/BV13vH46SEiP/?p=1&t=213",
+    "video_date": "2026-10-05"
+  }
+}

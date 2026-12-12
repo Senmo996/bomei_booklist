@@ -1,0 +1,470 @@
+{
+  "bvid": "BV1nqLozEEbo",
+  "title": "超冷门推理套装书开箱！从桌子上摆到地上",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-04-26",
+  "pubdate": 1745674346,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 680,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "福尔摩斯探案集（民国版）",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "民国译本古风古韵，具有收藏价值。",
+      "quote": "其实对于我们推迷来说，它也是一个不错的一个选择",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 179.846
+      }
+    },
+    {
+      "title": "福尔摩斯探案全集",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "收录完整，译文风格统一，装帧雅致，适合收藏。",
+      "quote": "这一套都非常不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 25.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 81.958
+      }
+    },
+    {
+      "title": "史记",
+      "author": "司马迁",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍民国译本培养古文阅读兴趣时提及。",
+      "quote": "然后更好的过渡到读史记啊等等",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 179.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 179.846
+      }
+    },
+    {
+      "title": "你喜欢的样子，我都有",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "青春三行诗集小巧漂亮，适合通勤阅读。",
+      "quote": "很适合大家通行就看掉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 249.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 307.014
+      }
+    },
+    {
+      "title": "太阳黑子",
+      "author": "须一瓜",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示《烈日灼心》原著，提到影视改编成功。",
+      "quote": "这个就是烈日灼新的原著啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 335.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 335.686
+      }
+    },
+    {
+      "title": "双眼台风",
+      "author": "须一瓜",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示须一瓜作品，概述其社会派创作风格。",
+      "quote": "然后这个是双眼台风",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 335.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 335.686
+      }
+    },
+    {
+      "title": "甜蜜点",
+      "author": "须一瓜",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与须一瓜其他作品一同开箱展示。",
+      "quote": "这个是甜蜜甜蜜点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 335.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 335.686
+      }
+    },
+    {
+      "title": "觉醒者们",
+      "author": "东野圭吾",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读试读本中的一个故事，等待读完全书再评价。",
+      "quote": "全看完了之后，再跟大家做一个反馈",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 386.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 398.854
+      }
+    },
+    {
+      "title": "死钥匙",
+      "author": "D.M.普利",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "推理阅读盲盒中收到的书，称赞品相新。",
+      "quote": "送的两本书，一个叫做死钥匙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 429.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 429.318
+      }
+    },
+    {
+      "title": "棋子",
+      "author": "彼得·梅",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盲盒收到的路易斯岛三部曲作品。",
+      "quote": "一个叫做棋子路易斯岛三部曲",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 429.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 429.318
+      }
+    },
+    {
+      "title": "狙击里维埃拉（下）",
+      "author": "高村薰",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示在中图网低价购入的下册。",
+      "quote": "高酸勋的狙击里薇埃拉下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 450.886
+      }
+    },
+    {
+      "title": "卡拉马佐夫兄弟",
+      "author": "陀思妥耶夫斯基",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为值得一读，小巧的文库本便于携带阅读。",
+      "quote": "书还是非常值得一读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 477.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 499.622
+      }
+    },
+    {
+      "title": "黑猫侦探1",
+      "author": "胡安·迪亚兹·卡纳莱斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "冷硬派推理漫画，首部口碑相对偏低，整体推荐入手。",
+      "quote": "所以这套书其实还是蛮适合大家入手的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 582.278
+      }
+    },
+    {
+      "title": "黑猫侦探2",
+      "author": "胡安·迪亚兹·卡纳莱斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "第二部开始渐入佳境，诡计与反转漂亮。",
+      "quote": "第二步开始，他就已经渐入佳境了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 562.502
+      }
+    },
+    {
+      "title": "黑猫侦探3",
+      "author": "胡安·迪亚兹·卡纳莱斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "全彩冷硬派推理漫画，推荐整套入手。",
+      "quote": "所以这套书其实还是蛮适合大家入手的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 582.278
+      }
+    },
+    {
+      "title": "黑猫侦探4",
+      "author": "胡安·迪亚兹·卡纳莱斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "全彩冷硬派推理漫画，推荐整套入手。",
+      "quote": "所以这套书其实还是蛮适合大家入手的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 582.278
+      }
+    },
+    {
+      "title": "黑猫侦探5",
+      "author": "胡安·迪亚兹·卡纳莱斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "全彩冷硬派推理漫画，推荐整套入手。",
+      "quote": "所以这套书其实还是蛮适合大家入手的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 582.278
+      }
+    },
+    {
+      "title": "黑猫侦探6",
+      "author": "胡安·迪亚兹·卡纳莱斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "全彩冷硬派推理漫画，推荐整套入手。",
+      "quote": "所以这套书其实还是蛮适合大家入手的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 582.278
+      }
+    },
+    {
+      "title": "黑猫侦探7",
+      "author": "胡安·迪亚兹·卡纳莱斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "全彩冷硬派推理漫画，推荐整套入手。",
+      "quote": "所以这套书其实还是蛮适合大家入手的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 582.278
+      }
+    },
+    {
+      "title": "恶意",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "视为东野圭吾最高作的两大候选之一。",
+      "quote": "二选一的最高座了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 607.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 616.966
+      }
+    },
+    {
+      "title": "白夜行",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示是自己最喜欢的东野圭吾作品。",
+      "quote": "我最喜欢的是白夜行",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 616.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 616.966
+      }
+    },
+    {
+      "title": "嫌疑人X的献身",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示作品并回顾东野圭吾获奖经历。",
+      "quote": "首部五冠王的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 633.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 638.374
+      }
+    },
+    {
+      "title": "秘密",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾东野圭吾此前的奖项提名时提及。",
+      "quote": "包括白夜形，包括秘密",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 656.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 656.71
+      }
+    },
+    {
+      "title": "从前有座山",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为比较适合五至七岁的儿童阅读。",
+      "quote": "比较适合5到7岁的小孩子",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 669.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 673.094
+      }
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "bvid": "BV19e411E7e5",
+  "title": "【黑榜】2023年度推理小说TOP10！人肉踩雷机～这绝不是反向安利",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-28",
+  "pubdate": 1706381163,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 410,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "东北新干线杀人事件",
+      "author": "西村京太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "黑榜第十名",
+      "reason": "旅行推理套路重复，时刻表诡计缺失，破案牵强。",
+      "quote": "换汤不换药的旅行推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 13.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 13.03
+      }
+    },
+    {
+      "title": "暴复雪山庄这三晚",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "吐槽警方办案表现时顺带提及。",
+      "quote": "跟暴复雪山庄这三晚",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 19.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 19.91
+      }
+    },
+    {
+      "title": "谋杀喜剧知识3人",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "黑榜第九名",
+      "reason": "文笔极差，只有解答篇和诡计尚可。",
+      "quote": "我没有看过这么垃圾的文笔",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 74.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 80.966
+      }
+    },
+    {
+      "title": "善写市迷宫",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "黑榜第八名",
+      "reason": "列入年度避雷黑榜，未展开具体评价。",
+      "quote": "第八名，善写市迷宫",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 95.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.91
+      }
+    },
+    {
+      "title": "帝都卫星轨道",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "黑榜第七名",
+      "reason": "书名与案件关联薄弱，人物关系扭曲，短篇缺乏推理。",
+      "quote": "这两篇写成书就是辣眼睛的存在",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 104.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 146.406
+      }
+    },
+    {
+      "title": "盛夏的方程式",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "黑榜第六名",
+      "reason": "冗长乏味，旧案套路重复，人物价值观令人难以接受。",
+      "quote": "写的特别的差劲儿，全篇不知所云",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 161.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 161.382
+      }
+    },
+    {
+      "title": "白鸟与蝙蝠",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为东野圭吾反复使用旧案套路的例子提及。",
+      "quote": "这本是这样，白鸟和蝙蝠也是这样",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 182.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 182.726
+      }
+    },
+    {
+      "title": "杀死小说家",
+      "author": "斜线堂有纪",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "黑榜第五名",
+      "reason": "阅读感受极差，明确表示完全不推荐。",
+      "quote": "这本书看着就觉得作者精神不太好的样子，完全不推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 214.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 222.022
+      }
+    },
+    {
+      "title": "幻肢",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "黑榜第四名",
+      "reason": "质疑其为岛田庄司最差作品，失望到不想吐槽。",
+      "quote": "我想知道这是不是岛田最差的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 229.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 231.238
+      }
+    },
+    {
+      "title": "亲爱的你",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "黑榜第二名",
+      "reason": "人物关系混乱，角色缺乏魅力，故事情节单薄。",
+      "quote": "没有任何人格魅力，故事也没情节",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 268.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 270.374
+      }
+    },
+    {
+      "title": "婚前一年",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认可作者的叙事能力，列入年度国推红榜。",
+      "quote": "像婚前一年写的就非常之好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 282.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 282.374
+      }
+    },
+    {
+      "title": "奇迹降临之前",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "黑榜第一名",
+      "reason": "为谜面强写故事，逻辑混乱，人物塑造和煽情生硬。",
+      "quote": "千万不要读浪费钱，浪费生命",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 295.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 375.142
+      }
+    },
+    {
+      "title": "名侦探袁年更",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "补充提及的差书，认为可能因预期过高而失望。",
+      "quote": "其实差书非常非常多，还有鼎点大名的名侦探袁年更",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 382.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 382.598
+      }
+    },
+    {
+      "title": "城塚翡翠倒叙集",
+      "author": "相泽沙呼",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "补充提及的差书，考虑到预期落差而未列入前十。",
+      "quote": "成龙翡翠、盗具集等等",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 386.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 386.822
+      }
+    }
+  ]
+}

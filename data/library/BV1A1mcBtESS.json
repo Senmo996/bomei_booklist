@@ -1,0 +1,853 @@
+{
+  "bvid": "BV1A1mcBtESS",
+  "title": "超超超巨型推理小说开箱！重磅签本+社刊+文创",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-12-07",
+  "pubdate": 1765108066,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 1399,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "最后的祈祷",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "伙伴赠送的藏书之一。",
+      "quote": "包括最后的祈祷呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 35.622
+      }
+    },
+    {
+      "title": "体验馆",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "伙伴赠送的藏书之一。",
+      "quote": "体验馆、觉醒者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 35.622
+      }
+    },
+    {
+      "title": "觉醒者",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "伙伴赠送的藏书之一。",
+      "quote": "体验馆、觉醒者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 35.622
+      }
+    },
+    {
+      "title": "二度遭到伤害的他",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "伙伴赠送的藏书之一。",
+      "quote": "二度遭到伤害的他",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 35.622
+      }
+    },
+    {
+      "title": "诡计策划师",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "伙伴赠送的藏书之一。",
+      "quote": "轨迹策划师",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 35.622
+      }
+    },
+    {
+      "title": "冬至前夜",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "伙伴赠送的藏书之一。",
+      "quote": "冬至前页第七重解答",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 47.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 47.942
+      }
+    },
+    {
+      "title": "第七重解答",
+      "author": "保罗·霍尔特",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "伙伴赠送的藏书之一。",
+      "quote": "第七重解答",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 47.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 47.942
+      }
+    },
+    {
+      "title": "惊吓馆事件",
+      "author": "绫辻行人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "旧版馆系列缺少此册，因此重新购入整套。",
+      "quote": "它没有后面的惊吓馆和齐面馆这两本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 74.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 74.726
+      }
+    },
+    {
+      "title": "奇面馆事件",
+      "author": "绫辻行人",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "旧版馆系列缺少此册，因此重新购入整套。",
+      "quote": "它没有后面的惊吓馆和齐面馆这两本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 74.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 74.726
+      }
+    },
+    {
+      "title": "暗黑馆事件",
+      "author": "绫辻行人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "馆系列整体水准较高，个人尤其喜欢此册。",
+      "quote": "暗黑管和钟表馆这两本我比较喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 118.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 118.598
+      }
+    },
+    {
+      "title": "钟表馆事件",
+      "author": "绫辻行人",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "馆系列整体水准较高，个人尤其喜欢此册。",
+      "quote": "暗黑管和钟表馆这两本我比较喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 118.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 118.598
+      }
+    },
+    {
+      "title": "周四推理俱乐部3",
+      "author": "理查德·奥斯曼",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示第三册众筹刷边版，认为装帧精致、价格划算。",
+      "quote": "宙斯菲旅俱乐部的一个刷边板",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 137.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 137.734
+      }
+    },
+    {
+      "title": "小说家与夜的分界线",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "曾入选个人月度最惊喜榜单，读后很喜欢。",
+      "quote": "它是我那个月的月度复盘的最惊喜的那个榜单",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 165.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 188.23
+      }
+    },
+    {
+      "title": "猫眼第六卷",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入多套社刊，计划用于图书漂流。",
+      "quote": "叫猫眼第六卷",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 211.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 211.334
+      }
+    },
+    {
+      "title": "世界尽头的最后一场谋杀",
+      "author": "斯图尔特·特顿",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "限时破案和记忆消除的设定很吸引人，尚无总评。",
+      "quote": "我我觉得他这个设定特别吸引我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 237.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 266.406
+      }
+    },
+    {
+      "title": "伊芙琳的七次死亡",
+      "author": "斯图尔特·特顿",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍同作者前作，称其为少见的欧美设定系作品。",
+      "quote": "那本书也是比较少见的欧美设定系作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 237.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 252.134
+      }
+    },
+    {
+      "title": "少女这",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示合肥高中生推理研究会的社刊。",
+      "quote": "这一套叫做少女这",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 294.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 294.534
+      }
+    },
+    {
+      "title": "法律与夫人",
+      "author": "威尔基·柯林斯",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补购此前错过的柯林斯作品，尚未阅读。",
+      "quote": "一个叫法律与夫人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 341.638
+      }
+    },
+    {
+      "title": "夫妻关系",
+      "author": "威尔基·柯林斯",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补购此前错过的柯林斯作品，尚未阅读。",
+      "quote": "然后还有这个夫妻关系",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 341.638
+      }
+    },
+    {
+      "title": "白衣女人",
+      "author": "威尔基·柯林斯",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前已有此书，开箱展示漓江版。",
+      "quote": "这个白衣女人不知道漓江版本这个版本怎么样",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 360.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 360.646
+      }
+    },
+    {
+      "title": "时间机器",
+      "author": "赫伯特·乔治·威尔斯",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示威尔斯的科幻作品。",
+      "quote": "时间机器、时空传奇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 366.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 366.022
+      }
+    },
+    {
+      "title": "时空传奇",
+      "author": "赫伯特·乔治·威尔斯",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示威尔斯的科幻作品。",
+      "quote": "时间机器、时空传奇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 366.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 366.022
+      }
+    },
+    {
+      "title": "隐身人",
+      "author": "赫伯特·乔治·威尔斯",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示威尔斯的科幻作品。",
+      "quote": "还有这本隐身人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 366.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 366.022
+      }
+    },
+    {
+      "title": "莫罗博士岛",
+      "author": "赫伯特·乔治·威尔斯",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示威尔斯的科幻作品。",
+      "quote": "叫做摩罗博士岛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 382.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 382.022
+      }
+    },
+    {
+      "title": "湖底女人",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示钱德勒的推理作品。",
+      "quote": "雷蒙德钱德勒的蝴蝶女人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 382.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 382.022
+      }
+    },
+    {
+      "title": "2023年中国年度悬疑小说选",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示年度悬疑小说选集。",
+      "quote": "2023年中国年度悬疑小说选",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 392.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 392.358
+      }
+    },
+    {
+      "title": "异乡人",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "超出预期，双线叙事节奏好，反转意外且结尾感人。",
+      "quote": "这本书近期还是比较推荐的一个售牌悬疑",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 392.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 424.71
+      }
+    },
+    {
+      "title": "夜旅人",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《异乡人》时提及同系列作品。",
+      "quote": "夜旅人是一个系列的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 407.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 407.462
+      }
+    },
+    {
+      "title": "失踪的陆月一",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到作者赠送的特签本，介绍为女性复仇故事。",
+      "quote": "这本书是他新出的一个女性复仇的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 455.91
+      }
+    },
+    {
+      "title": "MARS",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示辽宁大学推理协会的米泽穗信主题社刊。",
+      "quote": "一个mars，应该是米泽碎线主题的一个射坑",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 470.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 470.246
+      }
+    },
+    {
+      "title": "九龙",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "讲述旧书交易维权及重新购买全新品的经历。",
+      "quote": "上一次的视频里那个九龙我维权留得很费劲呢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 537.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 537.734
+      }
+    },
+    {
+      "title": "双刃",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入精装社刊，计划与另一本一起交流。",
+      "quote": "是想买双刃和春情雪两本书一起交流的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 577.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 583.014
+      }
+    },
+    {
+      "title": "春情雪",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《双刃》一起作为交流用书提及。",
+      "quote": "是想买双刃和春情雪两本书一起交流的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 583.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 583.014
+      }
+    },
+    {
+      "title": "夜行第六期",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示武汉大学逻辑推理协会的社刊。",
+      "quote": "武汉大学逻辑科理协会的夜行第六期",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 617.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 617.574
+      }
+    },
+    {
+      "title": "明智恭介的奔走",
+      "author": "今村昌弘",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "已经读完，日常推理风格不合个人口味。",
+      "quote": "它是一个日常推理，嗯，不太是我的风格",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 674.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 674.662
+      }
+    },
+    {
+      "title": "永劫馆超连续杀人事件",
+      "author": "南海游",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读了约百页，日系文风轻松，暂时颇有本格味。",
+      "quote": "所以读起来还是比较轻松的，也是一个设定系的推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 693.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 693.318
+      }
+    },
+    {
+      "title": "鸭子的左眼",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友读后很喜欢，UP主准备阅读。",
+      "quote": "鸭子的左眼，这是一个社会派悬疑推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 714.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 756.518
+      }
+    },
+    {
+      "title": "公主之死",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "真实历史事件改编，认为适合历史悬疑爱好者。",
+      "quote": "喜欢清明上河图密码的这本书你应该是会喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 714.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 742.406
+      }
+    },
+    {
+      "title": "长安机长哥",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《公主之死》时类比的历史悬疑作品。",
+      "quote": "那个长安机长哥喜欢清明上河图密码的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 742.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 742.406
+      }
+    },
+    {
+      "title": "清明上河图密码",
+      "author": "冶文彪",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《公主之死》时类比的历史悬疑作品。",
+      "quote": "喜欢清明上河图密码的这本书你应该是会喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 742.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 742.406
+      }
+    },
+    {
+      "title": "天黑请换人断案",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "蛋蛋寄来的赠书，猜测是对方的重复藏书。",
+      "quote": "这本书天黑请换人传案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 780.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 780.774
+      }
+    },
+    {
+      "title": "此刻禁止生还",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍此前专场套装配套的作者特签卡片。",
+      "quote": "此刻禁止生还的那个熊熊最爱套装",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 829.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 829.222
+      }
+    },
+    {
+      "title": "谋杀前夜",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示该书作者赠送的特签卡。",
+      "quote": "就写谋杀前业的那个老师送我的一个特签卡",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 869.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 869.606
+      }
+    },
+    {
+      "title": "死于精神控制",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱精神病院主题解谜游戏时联想到此书。",
+      "quote": "我在想是不是像死于精神控制那样",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 972.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 972.07
+      }
+    }
+  ]
+}

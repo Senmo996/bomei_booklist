@@ -1,0 +1,492 @@
+{
+  "bvid": "BV1jS411N7c5",
+  "title": "推理书籍超长开箱！端午回家又被堵门了！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-06-14",
+  "pubdate": 1718374238,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 899,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "余生皆假期",
+      "author": "伊坂幸太郎",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍经典代表作，书名引起打工人共鸣。",
+      "quote": "这个名字呢就让每一个打工人都非常有共鸣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 25.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 25.542
+      }
+    },
+    {
+      "title": "沙漠",
+      "author": "伊坂幸太郎",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "直播间凑单购入，另展示相关折纸。",
+      "quote": "这也是我凑单的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 38.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 38.726
+      }
+    },
+    {
+      "title": "虚幻女友",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "三任女友神秘消失的简介令她很感兴趣。",
+      "quote": "而且光看这个介绍我就非常感兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 43.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 63.622
+      }
+    },
+    {
+      "title": "华丽人生",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示随书赠送的专属明信片。",
+      "quote": "华丽人生的这样的一个专属明信片",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 111.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 111.11
+      }
+    },
+    {
+      "title": "挑单挑",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示折纸素材时提及，书名辨识不清。",
+      "quote": "这个是挑单挑",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 117.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 117.126
+      }
+    },
+    {
+      "title": "诡计集成",
+      "author": "江户川乱步",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "强烈推荐，适合梳理推理诡计及辅助创作。",
+      "quote": "推荐给大家。这本我是强烈推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 132.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 237.862
+      }
+    },
+    {
+      "title": "隐秘的涂鸦",
+      "author": "杰森·雷库拉克",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友安利的插图惊悚小说，准备读完再评价。",
+      "quote": "这个我看完再说吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 242.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 292.742
+      }
+    },
+    {
+      "title": "世界簇漫游指南",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢封面、纸质和排版，期待阅读。",
+      "quote": "就会很想读这本书可以期待一下吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 296.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 336.998
+      }
+    },
+    {
+      "title": "星之继承者",
+      "author": "詹姆斯·P.霍根",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为准备科幻推理书单而新购入。",
+      "quote": "我也刚入了那个星智继承者嘛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 353.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 353.318
+      }
+    },
+    {
+      "title": "怪奇小店",
+      "author": "有栖川有栖",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前盘点快要买不到的书时曾提及。",
+      "quote": "快要买不到的书里面呢，就有这本怪奇小店",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 366.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 366.118
+      }
+    },
+    {
+      "title": "我不适应",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为通勤购入的小开本，介绍女孩对标签的抗拒。",
+      "quote": "一个是超小开本的，叫我不适应",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 401.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 401.734
+      }
+    },
+    {
+      "title": "女儿的身体冻结成冰",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对真实校园霸凌事件改编的纪实作品很感兴趣。",
+      "quote": "这本书我很感兴趣，我应该会很快就读到这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 447.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 510.79
+      }
+    },
+    {
+      "title": "是我的错吗？",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍涉及韩国十二起社会事件的作品。",
+      "quote": "他是写了韩国十二起恶性的受会事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 515.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 525.894
+      }
+    },
+    {
+      "title": "再见了，德彪西",
+      "author": "中山七里",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "低价抢到难买的二手书，对品相满意。",
+      "quote": "我很满意？再见了，德标西",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 590.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 590.502
+      }
+    },
+    {
+      "title": "魔法少女梦见完全犯罪",
+      "author": "东川笃哉",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示在多抓鱼购入的东川笃哉作品。",
+      "quote": "这也是我抓的一个叫魔法少女梦见完君犯罪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 636.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 636.87
+      }
+    },
+    {
+      "title": "密室的钥匙借给你",
+      "author": "东川笃哉",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时称这本书蛮有趣。",
+      "quote": "这个书呢还蛮有趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 643.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 649.126
+      }
+    },
+    {
+      "title": "第三时效",
+      "author": "横山秀夫",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "讲述豆瓣长评获转载的经历时提及。",
+      "quote": "我第三时效追诉时效倒计时",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 652.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 652.326
+      }
+    },
+    {
+      "title": "追诉时效倒计时",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示非常喜欢，特意选作读者福利。",
+      "quote": "因为我真的很喜欢这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 652.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 665.766
+      }
+    },
+    {
+      "title": "第七重解答",
+      "author": "保罗·霍尔特",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已有新星版本，因此没有再选其他版本。",
+      "quote": "因为第七重解答我是有星星版本的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 665.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 665.766
+      }
+    },
+    {
+      "title": "不能赢的辩护",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "好友强烈安利后购入，自己尚未评价。",
+      "quote": "这个书是我的好几个好友强烈安利我的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 696.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 696.39
+      }
+    },
+    {
+      "title": "坏家woman",
+      "author": "九滴水",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍九滴水的刑侦作品及其阅读形式。",
+      "quote": "一个叫坏家woman九滴水的侦探系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 731.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 731.43
+      }
+    },
+    {
+      "title": "重影",
+      "author": "泽帆",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "觉得交换人生题材的社会派故事简介吸引人。",
+      "quote": "但这个社会派作品简介上介绍的还是蛮吸引人的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 745.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 778.758
+      }
+    },
+    {
+      "title": "代偿",
+      "author": "伊冈瞬",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝安利的法庭推理，符合个人题材偏好。",
+      "quote": "这个是一个非常强力的法庭推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 797.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 797.67
+      }
+    },
+    {
+      "title": "明明不是我",
+      "author": "浅仓秋成",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已经读过，展示多个签名版本并准备抽赠。",
+      "quote": "明明不是我这本是我已经读过的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 825.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 825.702
+      }
+    },
+    {
+      "title": "赎罪",
+      "author": "凑佳苗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读后认为还可以，建议关注，尤其适合女性读者。",
+      "quote": "这本书还可以啊，大家可以入意一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 865.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 865.702
+      }
+    }
+  ]
+}

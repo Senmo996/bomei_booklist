@@ -1,0 +1,359 @@
+{
+  "bvid": "BV1fM4m1m71U",
+  "title": "佳作频出｜推理小说6月复盘，本月17本",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-07-01",
+  "pubdate": 1719768087,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 492,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "星咏师的记忆",
+      "author": "阿津川辰海",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "4.5星",
+      "reason": "设定与逻辑结合出色，有趣缜密，本月最强推荐。",
+      "quote": "这是我本月最强推的一本好看。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 14.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 49.254
+      }
+    },
+    {
+      "title": "麦卡托如是说",
+      "author": "麻耶雄嵩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "探索推理小说的边界，推荐熟悉新本格的读者。",
+      "quote": "建议还是比较喜欢西本格的或者熟悉麻神麻味的人来入啊。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 54.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 84.422
+      }
+    },
+    {
+      "title": "忒弥斯之剑",
+      "author": "中山七里",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "探讨死刑存废，反转精彩，建议与另一本合读。",
+      "quote": "非常的过瘾。两本书独立于阅读也是可以的，但是最好是共同的阅读。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 100.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 129.382
+      }
+    },
+    {
+      "title": "涅墨西斯的使者",
+      "author": "中山七里",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "从另一角度探讨死刑存废，反转令人过瘾。",
+      "quote": "出现了一个惊险的反转绝地的翻盘，非常的过瘾。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 100.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 129.382
+      }
+    },
+    {
+      "title": "不能赢的辩护",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最大惊喜，节奏极快，令人爱不释手。",
+      "quote": "节奏空前的快，拿起来就放不下了一本。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 151.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 151.238
+      }
+    },
+    {
+      "title": "骗局",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "系列第二本，计划下个月阅读。",
+      "quote": "第二本那个骗局已经出来了，我准备下位月读一下。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 163.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.366
+      }
+    },
+    {
+      "title": "琉璃城杀人事件",
+      "author": "北山猛邦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "本月最失望的作品，个人无法欣赏。",
+      "quote": "实在是get不到，实在是不太喜欢这本。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 185.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 201.414
+      }
+    },
+    {
+      "title": "月灯馆事件",
+      "author": "北山猛邦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾北山猛邦作品时明确表示非常喜欢。",
+      "quote": "包括像月灯馆，我也非常喜欢。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 189.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 189.286
+      }
+    },
+    {
+      "title": "女儿的身体冻结成冰",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "探讨校园霸凌、网络暴力与教育缺位，读后心痛。",
+      "quote": "也是读过之后心痛不已的一本书。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 208.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 220.678
+      }
+    },
+    {
+      "title": "无名之猫",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "装帧和主题吸引人，但四篇故事完成度都较一般。",
+      "quote": "但是其中四个短片的完成度都比较一般，比较平。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 228.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.366
+      }
+    },
+    {
+      "title": "不罪",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "常规国产悬疑刑侦单元故事，包含爱情线。",
+      "quote": "这就是常规的国产悬疑刑侦作品吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 252.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 253.446
+      }
+    },
+    {
+      "title": "熊猫骑士",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "多视角伏线流创作难度大，但个人更喜欢作者前作。",
+      "quote": "人物比较多，线索比较碎，写起来肯定是费了不少心思的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 263.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 279.462
+      }
+    },
+    {
+      "title": "放学后的小象",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢这部前作，相比新作也更加偏爱。",
+      "quote": "钟上雨之前写的放学后的小象我是非常喜欢的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 266.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 266.502
+      }
+    },
+    {
+      "title": "美少年侦探团",
+      "author": "西尾维新",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "人物塑造出色，青春洋溢，阅读愉快，但推理较弱。",
+      "quote": "他的人物塑造特别好，有5个非常非常青春洋溢的少年",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 296.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 307.366
+      }
+    },
+    {
+      "title": "来自沉船的爱意",
+      "author": "乙一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "出道25周年合集，整体平淡，缺乏特别出彩的作品。",
+      "quote": "每一篇都是比较平的，没有特别出彩的作品。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 369.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 382.918
+      }
+    },
+    {
+      "title": "谜托邦：乌有乡",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "国产设定系合集带来惊喜，尤其推荐其中的童话篇。",
+      "quote": "这本书非常的意外。这本书是国推主题设定系。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 403.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 403.302
+      }
+    },
+    {
+      "title": "大象之首",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "评价《谜托邦：乌有乡》收录作品时类比其解答。",
+      "quote": "这个解答，不知道为什么让我梦回白子的大象头。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 425.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 425.35
+      }
+    },
+    {
+      "title": "风神之手",
+      "author": "道尾秀介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比预期更好，故事彼此关联，读后令人感慨。",
+      "quote": "封神之首比预期要好的一本，也是国内第一次引进哈。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 454.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 454.47
+      }
+    }
+  ]
+}

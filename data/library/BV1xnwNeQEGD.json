@@ -1,0 +1,644 @@
+{
+  "bvid": "BV1xnwNeQEGD",
+  "title": "超解压！沉浸式推理小说开箱——京极夏彦专场",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-01-18",
+  "pubdate": 1737206535,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 789,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "姑获鸟之夏",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "解答出乎意料，曾长期位居个人推理前二十。",
+      "quote": "我就是那个超喜欢中的一份子",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 61.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 101.158
+      }
+    },
+    {
+      "title": "魍魉之匣",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "剧情诡计印象已淡，旧书很有纪念价值。",
+      "quote": "之前的那本老书对我来说非常非常的有纪念价值",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 128.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 162.854
+      }
+    },
+    {
+      "title": "狂骨之梦",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "阅读最轻松，但存在感低，诡计表现较平。",
+      "quote": "也是金鸡堂系列中最没存在感的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 172.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 172.006
+      }
+    },
+    {
+      "title": "铁鼠之槛",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "认为很好看，个人给出五星。",
+      "quote": "这本也很好看，这本书我也打了五星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 192.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 192.006
+      }
+    },
+    {
+      "title": "络新妇之理",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列首推，复杂线索汇聚精彩，适合入门。",
+      "quote": "这本书非常推荐大家阅读啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 209.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 247.046
+      }
+    },
+    {
+      "title": "无人生还",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "比较豆瓣评分时明确列为神作。",
+      "quote": "有很多神作，比如说无人生还、绝交、恶意",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 218.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 218.086
+      }
+    },
+    {
+      "title": "绝叫",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "比较豆瓣评分时明确列为神作。",
+      "quote": "有很多神作，比如说无人生还、绝交、恶意",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 218.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 218.086
+      }
+    },
+    {
+      "title": "恶意",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "比较豆瓣评分时明确列为神作。",
+      "quote": "有很多神作，比如说无人生还、绝交、恶意",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 218.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 218.086
+      }
+    },
+    {
+      "title": "涂佛之宴",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示四册，感叹篇幅很长。",
+      "quote": "四本的厚度让人望而生畏啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 259.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 259.142
+      }
+    },
+    {
+      "title": "阴摩罗鬼之瑕",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，仅提及系列口碑。",
+      "quote": "我暂时都还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 259.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 271.846
+      }
+    },
+    {
+      "title": "邪魅之雫",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，仅提及系列口碑。",
+      "quote": "我暂时都还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 259.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 271.846
+      }
+    },
+    {
+      "title": "鵼之碑",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，仅提及系列口碑。",
+      "quote": "和空之杯我暂时都还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 271.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 271.846
+      }
+    },
+    {
+      "title": "百鬼夜行·阴",
+      "author": "京极夏彦",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍收录十篇短篇，风格阴郁压抑。",
+      "quote": "它收录了10篇短篇作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 285.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 285.926
+      }
+    },
+    {
+      "title": "百鬼夜行·阳",
+      "author": "京极夏彦",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍与《阴》结构相同，风格阴郁压抑。",
+      "quote": "阳它的结构是跟音一样的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 285.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 285.926
+      }
+    },
+    {
+      "title": "百器徒然袋·风",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为这本妖怪推理中篇集水准颇高。",
+      "quote": "也是水准颇高的一本了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 309.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 309.702
+      }
+    },
+    {
+      "title": "今昔百鬼拾遗·月",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍主角和收录故事，特别称赞装帧颜值。",
+      "quote": "它真的就是颜值特别高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 329.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 339.782
+      }
+    },
+    {
+      "title": "百器徒然袋·雨",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，明确尚未阅读。",
+      "quote": "剩下这两本我也都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 350.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 350.214
+      }
+    },
+    {
+      "title": "今昔续百鬼·云",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，明确尚未阅读。",
+      "quote": "剩下这两本我也都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 350.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 350.214
+      }
+    },
+    {
+      "title": "失踪假日",
+      "author": "乙一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示乙一作品刷边版。",
+      "quote": "失踪假日和寂寞的频率刷边板",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 380.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 380.55
+      }
+    },
+    {
+      "title": "寂寞的频率",
+      "author": "乙一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示乙一作品刷边版。",
+      "quote": "失踪假日和寂寞的频率刷边板",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 380.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 380.55
+      }
+    },
+    {
+      "title": "职场女孩的受难",
+      "author": "伊坂幸太郎以外作者待考",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "多位作者接龙创作的文库本，计划近期阅读。",
+      "quote": "职场女孩的售卖我也想读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 387.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 537.862
+      }
+    },
+    {
+      "title": "100年接了个龙",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍民国通俗小说作家合作的接龙小说。",
+      "quote": "是民国通俗小说作家天团在100年前创作的接龙小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 405.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 405.99
+      }
+    },
+    {
+      "title": "长安纪养哥",
+      "author": "陈渐",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "基本确定为个人年度国推第一，特地再收亲签版。",
+      "quote": "基本上可以确定是我今年的国推第一名了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 442.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 450.502
+      }
+    },
+    {
+      "title": "圈套",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "律师系列第五部，尚不清楚作品水准。",
+      "quote": "不知道水准会怎么样",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 471.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 471.398
+      }
+    },
+    {
+      "title": "第13位陪审员",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "曾给予高度赞誉，个人非常喜欢。",
+      "quote": "获得了我非常高的一个赞誉。我非常喜欢的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 471.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 471.398
+      }
+    },
+    {
+      "title": "推他一把的是",
+      "author": "宫西真冬",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "期待已久，准备首次尝试该作者的作品。",
+      "quote": "所以我会尽快读一下，尝试一下他的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 484.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 496.582
+      }
+    },
+    {
+      "title": "他所知晓的一切",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听观众介绍后购入实体书，计划近期阅读。",
+      "quote": "这本书一经出版，我就立刻立刻把它买回来了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 506.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 520.262
+      }
+    },
+    {
+      "title": "鱼猎",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾此前直播时推荐过的国推作品。",
+      "quote": "直播的时候推荐了呃鱼猎和河流之尺",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 506.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 506.438
+      }
+    },
+    {
+      "title": "河流之尺",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾此前直播时推荐过的国推作品。",
+      "quote": "直播的时候推荐了呃鱼猎和河流之尺",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 506.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 506.438
+      }
+    },
+    {
+      "title": "罗宾计划",
+      "author": "横山秀夫",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度推理第十，作者作品个人前三，强烈推荐。",
+      "quote": "我非常推荐大家阅读，我觉得所有的人都应该看一下这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 546.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 601.606
+      }
+    },
+    {
+      "title": "迷人的金子",
+      "author": "陆春吾",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因前作完成度不错购入，尚未给出阅读评价。",
+      "quote": "所以这个迷人的金子我也把它入了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 620.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 620.518
+      }
+    },
+    {
+      "title": "一生悬命",
+      "author": "陆春吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为完成水准还不错，因此购入作者新作。",
+      "quote": "我觉得完成的水准还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 620.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 620.518
+      }
+    },
+    {
+      "title": "无证之罪",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍破案桌游时借作品说明破案三要素。",
+      "quote": "如果看过无证之罪的话，会知道破案的三要素",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 748.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 748.454
+      }
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "bvid": "BV1Nx4y1J7gH",
+  "title": "三“强”争差赛｜5月推理月度复盘 烂作扎堆",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-06-01",
+  "pubdate": 1717178674,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 730,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "追诉时效倒计时",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一，六篇故事篇篇精彩，刑侦情节编织精巧。",
+      "quote": "是推荐给所有人的一本对题小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 23.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 85.67
+      }
+    },
+    {
+      "title": "密室王国",
+      "author": "柄刀一",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8分",
+      "reason": "前半冗长，后半密室设计惊艳，仅推荐本格爱好者。",
+      "quote": "值得一读，但是只推荐看本格的小伙伴去读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 94.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 106.406
+      }
+    },
+    {
+      "title": "方舟",
+      "author": "夕木春央",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "7分",
+      "reason": "部分解答巧妙，但文字枯燥，人物和推理乏味。",
+      "quote": "反转完全在了意料之中，不算特别惊喜，可以给到7分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 174.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.27
+      }
+    },
+    {
+      "title": "名侦探的献祭",
+      "author": "白井智之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及本格推理大奖评选中与《方舟》的竞争。",
+      "quote": "这本书是在本科大奖的时候输给了白景的名侦探的献祭",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 235.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.27
+      }
+    },
+    {
+      "title": "骤雨",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最大惊喜，时间闭环严谨烧脑，情感救赎动人。",
+      "quote": "哎呀这本书我是很强烈推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 262.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 383.302
+      }
+    },
+    {
+      "title": "求婚的密室",
+      "author": "笹泽左保",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，认为核心解答撞梗，水准远逊同类作品。",
+      "quote": "但是又因为这本书我就把它拉回了黑名单",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 391.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 424.39
+      }
+    },
+    {
+      "title": "荣誉物中",
+      "author": "笹泽左保",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人非常喜欢，曾因此对作者抱有很高期待。",
+      "quote": "因为荣誉物中那本书我个人很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 424.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 498.022
+      }
+    },
+    {
+      "title": "流星之绊",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "东野较优质的作品，解答不错，整体偏温情。",
+      "quote": "这本是东野比较优质的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 445.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 447.078
+      }
+    },
+    {
+      "title": "骗子家族",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《流星之绊》中的行骗情节。",
+      "quote": "行片的部分类似于骗子家族",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 456.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 456.358
+      }
+    },
+    {
+      "title": "湖畔的女人们",
+      "author": "吉田修一",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为删减严重，缺乏推理，明确劝退所有读者。",
+      "quote": "完全的病态，然后不推荐任何人购买",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 468.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 475.942
+      }
+    },
+    {
+      "title": "葡萄球菌",
+      "author": "道尾秀介",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为内容非常无聊，列入本月倒数第一候选。",
+      "quote": "道伟老师，你要不要看看你到底在写什么，好无聊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 482.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 484.198
+      }
+    },
+    {
+      "title": "莫比乌斯的圈套",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "认可逻辑收束，但设定不再吸引自己，比较后评价下降。",
+      "quote": "所以说我看完咒语之后再看他，我就觉得不行了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 511.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 535.43
+      }
+    },
+    {
+      "title": "吞秘密的人",
+      "author": "郑幸",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "肯定多重反转，认为人物塑造和核心议题仍需打磨。",
+      "quote": "社会派的作品呢它能有三重反转，还是很难得的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 551.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 556.294
+      }
+    },
+    {
+      "title": "明明不是我",
+      "author": "浅仓秋成",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽使用老梗，最终逆转和叙述诡计仍带来惊喜。",
+      "quote": "我觉得这边还是值得一睹的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 571.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 591.59
+      }
+    },
+    {
+      "title": "金色梦乡",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《明明不是我》的蒙冤逃亡情节。",
+      "quote": "类似于金色金色梦乡",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 580.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 580.23
+      }
+    },
+    {
+      "title": "真实身份",
+      "author": "染井为人",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《明明不是我》的蒙冤逃亡情节。",
+      "quote": "还有冉井为人的真实身份",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 580.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 580.23
+      }
+    },
+    {
+      "title": "清扫逝者房间的人",
+      "author": "中山七里",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "前三篇平淡难看，仅末篇有趣，部分描写令人不适。",
+      "quote": "前三篇很平淡，非常不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 595.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 595.206
+      }
+    },
+    {
+      "title": "赎罪",
+      "author": "凑佳苗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "3.5星",
+      "reason": "复读作品，关注事件对周围人的长期影响，尤其喜欢封面。",
+      "quote": "可以给到3.5星。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 662.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 678.406
+      }
+    },
+    {
+      "title": "钟城杀人事件",
+      "author": "北山猛邦",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "诡计如今显得落伍，文笔和设定较差，不适合入门。",
+      "quote": "文笔设定都一塌糊涂，不太适合入坑看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 696.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 713.51
+      }
+    }
+  ]
+}

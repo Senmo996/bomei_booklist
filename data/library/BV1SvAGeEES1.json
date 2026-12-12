@@ -1,0 +1,416 @@
+{
+  "bvid": "BV1SvAGeEES1",
+  "title": "新书开箱Vlog！过年回家开不开的门",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-02-16",
+  "pubdate": 1739703141,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 737,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "方舟",
+      "author": "夕木春央",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "结尾逆转惊艳，动机出色，伏笔和线索公平。",
+      "quote": "所以这本书还是非常推荐喜欢新本格的小伙伴看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 15.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 61.734
+      }
+    },
+    {
+      "title": "婚前一年",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "国产叙述性诡计佳作，故事轻松好读。",
+      "quote": "这个可以说是在国推里我见过的叙事性轨迹第一名的一个作品了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 15.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 78.182
+      }
+    },
+    {
+      "title": "恶意",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "将其动机设计作为极高水平的比较标杆。",
+      "quote": "继我看恶意之后见过的最最封神的一个动机吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 33.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 33.574
+      }
+    },
+    {
+      "title": "无凶之夜",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7分",
+      "reason": "七个短篇整体水准稳定，诡计不错，读起来不无聊。",
+      "quote": "这7个短篇故事呢总体来说都能达到一个7分的水准",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 120.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 120.102
+      }
+    },
+    {
+      "title": "白金数据",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，喜欢此次开箱的刷边装帧。",
+      "quote": "但这本书我暂时还没看过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 158.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 158.502
+      }
+    },
+    {
+      "title": "奇巧计程车",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "群像故事串联失踪事件，反转惊人，漫画值得入手。",
+      "quote": "这一套书还是非常非常的值得大家入手的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 188.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 260.07
+      }
+    },
+    {
+      "title": "体育馆之谜",
+      "author": "青崎有吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "逻辑推理极强，虽故事性稍弱，仍称得上准神作。",
+      "quote": "体育馆当初会，我会打出一个五星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 327.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 370.31
+      }
+    },
+    {
+      "title": "水族馆之谜",
+      "author": "青崎有吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "四星",
+      "reason": "喜欢其中的诡计，逻辑稍逊，动机有些牵强。",
+      "quote": "所以我只能给打一个四星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 327.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 370.31
+      }
+    },
+    {
+      "title": "图书馆之谜",
+      "author": "青崎有吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "认为动机在逻辑上不成立，列入黑榜，但值得读后讨论。",
+      "quote": "我觉得他不好看，但是我希望大家就是看完了之后来跟我呃",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 327.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 426.662
+      }
+    },
+    {
+      "title": "爆弹",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为阅读其中一篇获三津田信三评论的短篇而购买。",
+      "quote": "收录了，所以我就把这本书买回来了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 439.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 473.958
+      }
+    },
+    {
+      "title": "水魑之沉没之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为集齐吉林版刀城言耶系列小开本而购入。",
+      "quote": "六本小开本我已经都收齐了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 493.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 500.166
+      }
+    },
+    {
+      "title": "只有你知道",
+      "author": "森罗勒",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时介绍其获得松本清张奖，未评价内容。",
+      "quote": "森罗勒的只有你知道",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 520.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 520.646
+      }
+    },
+    {
+      "title": "一个都不会放过",
+      "author": "尖叫的羊驼",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍校园推理故事，准备阅读以了解作者水准。",
+      "quote": "我先把这本书呃买回来先看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 560.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 578.086
+      }
+    },
+    {
+      "title": "玻璃之家",
+      "author": "贵志祐介",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及此前已读完，前后共买过三次。",
+      "quote": "我这本书前后一共买过三次了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 605.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 609.478
+      }
+    },
+    {
+      "title": "弹丸论破雾切7",
+      "author": "北山猛邦",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "完结篇兼具出色的物理诡计和令人满意的情感收束。",
+      "quote": "所以说这个完结篇是不得不入的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 625.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 655.942
+      }
+    },
+    {
+      "title": "弹丸论破雾切5",
+      "author": "北山猛邦",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "全系列最喜欢的一册，密室诡计可列个人前十。",
+      "quote": "这一套1到7里面最好看的是5",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 638.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 638.822
+      }
+    },
+    {
+      "title": "弹丸论破雾切1",
+      "author": "北山猛邦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列为系列中仅次于第五册的佳作之一。",
+      "quote": "那从感情角度来说，七我觉得还是要比一更好的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 638.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 638.822
+      }
+    },
+    {
+      "title": "应必记之蓝二不不相容的梦梦魔",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱第二册，称赞精装设计，未评价内容。",
+      "quote": "说实话，它的妆帧非常非常的貌美啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 679.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 685.318
+      }
+    },
+    {
+      "title": "应必记之蓝1",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍第二册时提及已收藏第一册签名版。",
+      "quote": "那个一我收的是清浅版本的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 685.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 685.318
+      }
+    },
+    {
+      "title": "百年法",
+      "author": "山田宗树",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "经读者推荐后产生兴趣，绝版后购入两套。",
+      "quote": "我就种草了，但一直拖拖拖拖到它真的绝版了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 698.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 715.014
+      }
+    },
+    {
+      "title": "失去的过去，未来的犯罪",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "曾经读过，提及读者将其设定与《百年法》类比。",
+      "quote": "我当时看过小林泰三的失去的过去未来的犯罪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 698.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 698.918
+      }
+    }
+  ]
+}

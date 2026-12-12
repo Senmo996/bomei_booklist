@@ -1,0 +1,454 @@
+{
+  "bvid": "BV1xV411X7Gv",
+  "title": "推理书籍大开箱！有一套超难收的绝版！激动^_^",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-19",
+  "pubdate": 1705674152,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 360,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "罪恶不少",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因欧美作品口碑不错而购入，尚未评价。",
+      "quote": "然后这一本就口碑还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 28.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 37.03
+      }
+    },
+    {
+      "title": "亡灵之舞",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "短篇全集下册，因喜欢上册而购入。",
+      "quote": "所以这本就毫不犹豫的入了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 43.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 56.326
+      }
+    },
+    {
+      "title": "饿狼之夜",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常好看，在欧美推理作品中节奏出色。",
+      "quote": "非常嗯非常好看。在欧美总品里算是节奏很不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 43.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 43.11
+      }
+    },
+    {
+      "title": "一生悬命",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前探店时就感兴趣，此次购入。",
+      "quote": "其实当时我就对这本书挺感兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 65.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.558
+      }
+    },
+    {
+      "title": "希腊棺材之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "吐槽新版封面，读过旧版，准备重温。",
+      "quote": "这本之前那个新星版的我已经读过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 79.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 79.558
+      }
+    },
+    {
+      "title": "傲慢与善良",
+      "author": "辻村深月",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "借悬疑故事探讨相亲男女的心态，推荐男生读。",
+      "quote": "然后我比较推荐这本书适合",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 98.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 140.934
+      }
+    },
+    {
+      "title": "相亲中毒",
+      "author": "秋吉理香子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与《傲慢与善良》对照阅读，认为适合女生读。",
+      "quote": "那本书适合女生来读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 140.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 154.31
+      }
+    },
+    {
+      "title": "必须救出罗茜",
+      "author": "皮耶尔·勒迈特",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为补齐此前购入的作品，在孔夫子购得。",
+      "quote": "必须救出罗茜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 166.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 166.694
+      }
+    },
+    {
+      "title": "必须找到阿历克斯",
+      "author": "皮耶尔·勒迈特",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾上期已经收到的作品。",
+      "quote": "必须找到阿利克斯",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 172.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 172.038
+      }
+    },
+    {
+      "title": "必须牺牲凯米尔",
+      "author": "皮耶尔·勒迈特",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾上期已经收到的作品。",
+      "quote": "必须牺牲凯面",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 172.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 172.038
+      }
+    },
+    {
+      "title": "黑色回廊",
+      "author": "阿刀田高",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "另行购得的绝版颜色系列作品。",
+      "quote": "他没有这个黑色回廊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 199.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 267.526
+      }
+    },
+    {
+      "title": "水晶球占卜师",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "上期尚未到货，此次收到，品相较好。",
+      "quote": "水晶球詹卜斯和幽灵汽车",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.406
+      }
+    },
+    {
+      "title": "幽灵汽车",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "上期尚未到货，此次收到，品相较好。",
+      "quote": "幽灵汽车在上一期的时候还没有到货",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.406
+      }
+    },
+    {
+      "title": "微笑的上帝",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾上期收到的书，并比较品相。",
+      "quote": "刚收到了那个微笑的上帝",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.406
+      }
+    },
+    {
+      "title": "拿破仑狂",
+      "author": "阿刀田高",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "心心念念的绝版书，最终选择高价全新品。",
+      "quote": "它是全新的拿破仑狂",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 240.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 240.902
+      }
+    },
+    {
+      "title": "红色诱惑",
+      "author": "阿刀田高",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因他人书评介绍的猎奇情节产生阅读兴趣。",
+      "quote": "我还觉得挺猎奇，挺有趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 263.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 281.894
+      }
+    },
+    {
+      "title": "蓝色圈套",
+      "author": "阿刀田高",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入绝版颜色系列，对全新品相满意。",
+      "quote": "然后红和蓝这两本它是全新的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 263.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 281.894
+      }
+    },
+    {
+      "title": "白色魔术师",
+      "author": "阿刀田高",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入的版本缺少腰封，考虑继续收集。",
+      "quote": "我可能还会继续再去收这个白色魔术师",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 263.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 277.286
+      }
+    },
+    {
+      "title": "危险的童话",
+      "author": "阿刀田高",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "本次购入的绝版黑色系列作品。",
+      "quote": "危险的童话",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 311.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.014
+      }
+    },
+    {
+      "title": "他人同士",
+      "author": "阿刀田高",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "本次购入的绝版黑色系列作品。",
+      "quote": "他人同事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 311.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.014
+      }
+    },
+    {
+      "title": "多云飞雪",
+      "author": "阿刀田高",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "本次购入的绝版黑色系列作品。",
+      "quote": "多因飞雪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 311.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.014
+      }
+    },
+    {
+      "title": "圆梦",
+      "author": "阿刀田高",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "本次购入的绝版黑色系列作品。",
+      "quote": "多因飞雪和圆梦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 311.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.014
+      }
+    },
+    {
+      "title": "不可思议的声音",
+      "author": "阿刀田高",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前开箱时已经收齐的同系列单本。",
+      "quote": "我收了一个不可思议的声音",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 311.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.014
+      }
+    }
+  ]
+}

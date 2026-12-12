@@ -1,0 +1,759 @@
+{
+  "bvid": "BV1TXp9e2Eu7",
+  "title": "推理书单｜省钱大法好～快来抄作业！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-08-17",
+  "pubdate": 1723872733,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 588,
+      "source": "SenseVoice"
+    }
+  ],
+  "intro_kind": "开箱",
+  "items": [
+    {
+      "title": "地铁杀人魔",
+      "author": "山田正纪",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套诱饵搜查官系列。",
+      "quote": "这套书还是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 82.726
+      }
+    },
+    {
+      "title": "消瘦的摄影师",
+      "author": "山田正纪",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套诱饵搜查官系列。",
+      "quote": "这套书还是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 82.726
+      }
+    },
+    {
+      "title": "双胞胎案件",
+      "author": "山田正纪",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套诱饵搜查官系列。",
+      "quote": "这套书还是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 82.726
+      }
+    },
+    {
+      "title": "油家娃娃的诅咒",
+      "author": "山田正纪",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套诱饵搜查官系列。",
+      "quote": "这套书还是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 82.726
+      }
+    },
+    {
+      "title": "下蛋之许下蛋之选",
+      "author": "山田正纪",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套诱饵搜查官系列。",
+      "quote": "这套书还是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 82.726
+      }
+    },
+    {
+      "title": "自作聪明的杀手",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "短篇都很精彩，推荐给冷硬派爱好者。",
+      "quote": "每一篇都很精彩，喜欢冷硬派的可以看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 101.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 101.734
+      }
+    },
+    {
+      "title": "找麻烦是我的职业",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "短篇都很精彩，推荐给冷硬派爱好者。",
+      "quote": "每一篇都很精彩，喜欢冷硬派的可以看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 101.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 101.734
+      }
+    },
+    {
+      "title": "勒索者不开枪",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "短篇都很精彩，推荐给冷硬派爱好者。",
+      "quote": "每一篇都很精彩，喜欢冷硬派的可以看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 101.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 101.734
+      }
+    },
+    {
+      "title": "人间椅子",
+      "author": "江户川乱步",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "收录多篇名作，认为整套值得收藏。",
+      "quote": "所以这一套还是非常有收入的必要的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 138.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 170.63
+      }
+    },
+    {
+      "title": "天花板上的散步者",
+      "author": "江户川乱步",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读过并喜欢其中的短篇，推荐收藏整套。",
+      "quote": "所以这一套还是非常有收入的必要的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 138.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 170.63
+      }
+    },
+    {
+      "title": "红房间",
+      "author": "江户川乱步",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽未读此版本，但很喜欢其中的短篇。",
+      "quote": "一张收据超级好看，这几天是非常值得一看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 138.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 170.63
+      }
+    },
+    {
+      "title": "镜之孤城",
+      "author": "辻村深月",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是作者最高作，前段枯燥但结尾精彩催泪。",
+      "quote": "后20%超好看，就是巨催泪的一本强烈推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 195.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.838
+      }
+    },
+    {
+      "title": "琥珀之夏",
+      "author": "辻村深月",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍辻村深月上海签售的两本书时提及。",
+      "quote": "然后他签的两本就是琥珀之下的禁止孤城",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 195.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 195.206
+      }
+    },
+    {
+      "title": "燃烧的蜂鸟",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱确认亲签本，提到可能是系列第二部。",
+      "quote": "这个是燃烧蜂鸟，应该是第二组系列的二组",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 237.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 252.102
+      }
+    },
+    {
+      "title": "解密",
+      "author": "麦家",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "电影同名原著，计划尽快阅读。",
+      "quote": "我会尽快的看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 270.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 270.79
+      }
+    },
+    {
+      "title": "喜鹊谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示签名本，觉得套装售价昂贵。",
+      "quote": "他其实呢今芊是在喜鹊谋杀案上",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 297.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 297.254
+      }
+    },
+    {
+      "title": "猫头鹰谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍上下册装帧及售价，未评价内容。",
+      "quote": "猫头鹰谋杀案其实是个上下两侧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 297.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 308.998
+      }
+    },
+    {
+      "title": "现推理师",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示小伙伴赠送的书籍时提及。",
+      "quote": "现推理师怪话谜案和房思琪的初恋乐园",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 360.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 360.806
+      }
+    },
+    {
+      "title": "怪画谜案",
+      "author": "雨穴",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到赠书，表示自己比较喜欢。",
+      "quote": "怪画谜案，尤其还是一个很新的书，也是我比较喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 360.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 360.806
+      }
+    },
+    {
+      "title": "房思琪的初恋乐园",
+      "author": "林奕含",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示小伙伴赠送的书籍时提及。",
+      "quote": "怪话谜案和房思琪的初恋乐园",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 360.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 360.806
+      }
+    },
+    {
+      "title": "规则怪谈：消失的凶手",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍侦探团故事，初看觉得有趣。",
+      "quote": "看上去还挺有意思的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 375.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 424.166
+      }
+    },
+    {
+      "title": "蓝色的雪",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍新书情节，特别称赞封面。",
+      "quote": "这本书的封面巨美绝美",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 427.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 445.382
+      }
+    },
+    {
+      "title": "人偶为何被杀",
+      "author": "高木彬光",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到绝版赠书，自己也有收藏。",
+      "quote": "一个是人偶为何为被杀，一个是能面杀人事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 460.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 460.678
+      }
+    },
+    {
+      "title": "能面杀人事件",
+      "author": "高木彬光",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到绝版赠书，自己也有收藏。",
+      "quote": "一个是能面杀人事件。这两本我也是有的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 460.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 460.678
+      }
+    },
+    {
+      "title": "来自新世界",
+      "author": "贵志祐介",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "最喜欢的贵志祐介作品，认为非常经典。",
+      "quote": "这个是我最喜欢的桂之游界的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 475.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 475.174
+      }
+    },
+    {
+      "title": "替身",
+      "author": "绫辻行人",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示赠书时提及。",
+      "quote": "林居先人的替身",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 487.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 487.494
+      }
+    },
+    {
+      "title": "监禁",
+      "author": "秋吉理香子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示赠书时提及。",
+      "quote": "秋季李香子的肩禁",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 494.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 494.982
+      }
+    },
+    {
+      "title": "笔尖的杀意",
+      "author": "江户川乱步",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示赠书时提及。",
+      "quote": "江湖川乱布的笔尖的沙溢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 498.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 498.374
+      }
+    },
+    {
+      "title": "黑死馆杀人事件",
+      "author": "小栗虫太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "只读了二十页就难以继续，阅读体验十分吃力。",
+      "quote": "这20页耗费了我20年的时光，确实是太难读了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 502.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 516.742
+      }
+    },
+    {
+      "title": "空椅子",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是迪弗作品中的佼佼者，非常好看。",
+      "quote": "这本书在笛福的作品里算是佼佼者，非常好看的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 516.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 516.742
+      }
+    },
+    {
+      "title": "伽利略的苦恼",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示东野圭吾的一套赠书时提及。",
+      "quote": "伽利略的苦恼，这是东野圭吾的一套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 533.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 533.414
+      }
+    },
+    {
+      "title": "圣女的救济",
+      "author": "东野圭吾",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "介绍时称非常好看。",
+      "quote": "对，就是非常好看的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 537.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 539.462
+      }
+    },
+    {
+      "title": "变身",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示东野圭吾作品时提及。",
+      "quote": "非常好看的一本变身",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 539.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 539.462
+      }
+    },
+    {
+      "title": "第四扇门",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示赠书时提及。",
+      "quote": "保罗霍尔特第四扇门",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 543.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 543.334
+      }
+    },
+    {
+      "title": "荣誉物钟",
+      "author": "笹泽左保",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示个人很喜欢这本书。",
+      "quote": "还有一本我个人很喜欢的梯子索宝的荣誉物钟",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 543.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 543.334
+      }
+    },
+    {
+      "title": "女管家的心事",
+      "author": "露丝·伦德尔",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前已收藏，认为这套欧美推理作品不错。",
+      "quote": "这套书其实还挺不错的一套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 567.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 567.782
+      }
+    },
+    {
+      "title": "夏娃的苦果",
+      "author": "露丝·伦德尔",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此次补收，认为这套欧美推理作品不错。",
+      "quote": "这套书其实还挺不错的一套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 567.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 567.782
+      }
+    },
+    {
+      "title": "树林里的孩子",
+      "author": "露丝·伦德尔",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此次补收，认为这套欧美推理作品不错。",
+      "quote": "这套书其实还挺不错的一套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 567.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 567.782
+      }
+    },
+    {
+      "title": "入殓师推理事件簿",
+      "author": "时晨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "视频结尾展示新收的推理小说。",
+      "quote": "入殓师推理事践部",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 580.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 580.806
+      }
+    }
+  ]
+}

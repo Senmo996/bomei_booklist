@@ -1,0 +1,435 @@
+{
+  "bvid": "BV115FJzyEcX",
+  "title": "超长复盘｜月看25本，宝藏推理小说书单来了",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-02-07",
+  "pubdate": 1770411125,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 616,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "昭和64年绑架案",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一，警界内部与各方权力博弈写得极好。",
+      "quote": "社会派无法逾越的山峰，怎么能写的这么好呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 15.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 15.302
+      }
+    },
+    {
+      "title": "岛田流杀人事件",
+      "author": "御手洗熊猫",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "建筑诡计极为精彩，但阅读痛苦，难度和价格都高。",
+      "quote": "大家就没有必要去一定要去看这一本吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 46.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 96.55
+      }
+    },
+    {
+      "title": "高楼坠我：香港女佣坠亡实录",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7.5分左右",
+      "reason": "行文干净幽默，伏笔与反转自然，阅读体验极佳。",
+      "quote": "这是一本合格的社会派作品，可以达到7点5分左右",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 119.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 146.278
+      }
+    },
+    {
+      "title": "世界上最透明的故事",
+      "author": "杉井光",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "实体书诡计别致，发现隐藏彩蛋带来本月最大惊喜。",
+      "quote": "我惊喜于我发现了这本书的隐形彩蛋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 189.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 195.078
+      }
+    },
+    {
+      "title": "黄油",
+      "author": "柚木麻子",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，质疑社会派定位及女性自我解放的表达。",
+      "quote": "那本月最失望的作品就是这本黄油了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 235.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.878
+      }
+    },
+    {
+      "title": "多出来的第六人",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "暴风雪山庄式狼人杀，主打恐怖但吓人程度有限。",
+      "quote": "但是主打的是恐怖，你就说我都没害怕吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 285.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 287.398
+      }
+    },
+    {
+      "title": "神乐坂怪谈",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "贴近日常的怪谈压迫感强，最终串联也能自圆其说。",
+      "quote": "给了我极致的压迫感，非常的恐慌",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 302.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 315.654
+      }
+    },
+    {
+      "title": "低智商犯罪",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "重读仍觉得非常搞笑，多线叙事适合工作之余解压。",
+      "quote": "多线叙述，适合工作压力大的时候读一读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 327.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 329.926
+      }
+    },
+    {
+      "title": "寻找王者",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "四重交换杀人虽紧凑，但阅读疲累，缺乏突出亮点。",
+      "quote": "但是看着很累，也没有看出啥特别值得夸的点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 343.142
+      }
+    },
+    {
+      "title": "影响",
+      "author": "近藤史惠",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "偏社会派的交换杀人作品，观感不佳。",
+      "quote": "不太好看。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 357.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 365.798
+      }
+    },
+    {
+      "title": "金灵的风雨图",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "历史结合谍战，比较好读，但尚未完结。",
+      "quote": "还是比较好读的。但是嗯它还没有完结",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 373.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 373.702
+      }
+    },
+    {
+      "title": "卡拉马佐夫兄弟",
+      "author": "陀思妥耶夫斯基",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "漂流书目，千页篇幅读起来较吃力，观感欠佳。",
+      "quote": "这1000页的篇幅确实不是很好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 381.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 401.318
+      }
+    },
+    {
+      "title": "恶种起源",
+      "author": "郑柚井",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "第一人称描写犯罪心理，兼具血腥恐怖与真实感。",
+      "quote": "写出来的内容真实感很强",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 419.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 434.758
+      }
+    },
+    {
+      "title": "少女神探福尔摩斯1",
+      "author": "南希·斯普林格",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "福尔摩斯同人童书十分有趣，随手翻阅便一口气读完。",
+      "quote": "我本来想随手翻两页，然后一眨眼一本就看完了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 440.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 440.966
+      }
+    },
+    {
+      "title": "少女神探福尔摩斯2",
+      "author": "南希·斯普林格",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "故事特别有趣，读得津津有味，连续看完两本。",
+      "quote": "然后一眨眼一本就看完了，然后连续看了两本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 440.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 440.966
+      }
+    },
+    {
+      "title": "宠物侦探故事集",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "寻宠故事令其落泪，也感受到宠物侦探工作的危险。",
+      "quote": "宠物侦探故事集这本书看哭了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 458.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 458.598
+      }
+    },
+    {
+      "title": "伪证之书4",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "漂流书目，为保留其他读者的阅读体验暂不详评。",
+      "quote": "它也是一本漂流作品，嗯，我就不详细说了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 478.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 478.374
+      }
+    },
+    {
+      "title": "真实的面孔",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽然情节容易预料，但故事妙趣横生，读得很开心。",
+      "quote": "故事讲的好有趣，妙趣横生，嗯，看的特别开心",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 491.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 493.062
+      }
+    },
+    {
+      "title": "只剩你一个",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "难得的欧美惊悚悬疑佳作，受众广，重惊悚轻诡计。",
+      "quote": "非常难得的欧美惊悚类悬疑佳作是真的还不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 511.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 512.518
+      }
+    },
+    {
+      "title": "闪灵",
+      "author": "斯蒂芬·金",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "原著中的亲情与友谊令人动容，阅读体验远胜电影。",
+      "quote": "这个书是呃很建议大家去读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 525.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 554.438
+      }
+    },
+    {
+      "title": "坠落的王国",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "独立犯罪小说，读来更像主人公对一生的自述。",
+      "quote": "相比犯罪故事，这更像是一个人自述的一生",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 566.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 566.214
+      }
+    },
+    {
+      "title": "冬季限定夹心巧克力事件",
+      "author": "米泽穗信",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是小市民系列最佳作品，期待主人公故事延续。",
+      "quote": "也是这个系列最好的一篇，也是一个长篇作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 583.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 586.822
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "bvid": "BV188gT6wEdx",
+  "title": "保罗霍尔特来啦！签本发售规则+两天时间安排",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-08-15",
+  "pubdate": 1786734139,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 84,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "幻影小巷",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍作者亲签本的直播发售安排，未评价作品。",
+      "quote": "50套欢迎小象的亲签本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 3.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 16.23
+      }
+    },
+    {
+      "title": "名侦探大乱斗·光之卷",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍六人连签本发售及作者对谈活动。",
+      "quote": "50套名侦探大乱斗光之卷的6人连签本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 3.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 16.23
+      }
+    }
+  ]
+}

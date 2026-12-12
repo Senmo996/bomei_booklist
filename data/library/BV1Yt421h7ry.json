@@ -1,0 +1,283 @@
+{
+  "bvid": "BV1Yt421h7ry",
+  "title": "年前最后一次推理书籍开箱（下）——字幕失灵的一期！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-02-21",
+  "pubdate": 1708486649,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 311,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "伪装闺蜜",
+      "author": "凑佳苗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，介绍作者，未评价内容。",
+      "quote": "伪装闺蜜。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 16.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 16.902
+      }
+    },
+    {
+      "title": "百鬼夜行·阴",
+      "author": "京极夏彦",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "书友赠送刷边版，称赞装帧美观。",
+      "quote": "白鬼夜行阴和白鬼夜行阳",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 33.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 33.286
+      }
+    },
+    {
+      "title": "百鬼夜行·阳",
+      "author": "京极夏彦",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前没有这本，收到赠书后盛赞刷边设计。",
+      "quote": "这个羊我是真的没有，而且这个刷片太美了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 33.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 56.166
+      }
+    },
+    {
+      "title": "叙事妖怪百物语",
+      "author": "京极夏彦",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾自己读过的京极夏彦作品时提及。",
+      "quote": "还有那个叙事妖怪百物语",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 44.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 44.134
+      }
+    },
+    {
+      "title": "爱伦·坡故事集",
+      "author": "埃德加·爱伦·坡",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱后浪插图版，期待阅读。",
+      "quote": "后浪后浪出的一个插图版的那个艾伦坡的那个小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 78.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 79.974
+      }
+    },
+    {
+      "title": "悲惨世界",
+      "author": "维克多·雨果",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例介绍后浪出版的非推理类名著。",
+      "quote": "比如说像悲惨世界呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 85.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 85.99
+      }
+    },
+    {
+      "title": "远大前程",
+      "author": "查尔斯·狄更斯",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示自己特别喜欢这部作品。",
+      "quote": "像我自己特别喜欢的那个远大前程漂亮朋友",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 85.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 85.99
+      }
+    },
+    {
+      "title": "漂亮朋友",
+      "author": "居伊·德·莫泊桑",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列入自己特别喜欢的文学作品。",
+      "quote": "像我自己特别喜欢的那个远大前程漂亮朋友",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 85.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 85.99
+      }
+    },
+    {
+      "title": "推理大物陷",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍推理流派的科普读物，计划读完再分享。",
+      "quote": "等我看完了，具体再跟大家说一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 124.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 131.526
+      }
+    },
+    {
+      "title": "推理知",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍推理科普读物时用作类比。",
+      "quote": "推理知是吧？",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 139.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 139.014
+      }
+    },
+    {
+      "title": "粉曲",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "低价购入二手书，对品相不满意，未评价内容。",
+      "quote": "我在那个某夫子上买的粉曲，1块钱一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 145.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 145.222
+      }
+    },
+    {
+      "title": "宰割",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及同一作者的另一本书，尚未购买。",
+      "quote": "还有一本叫宰歌，我还没买",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 152.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 152.358
+      }
+    },
+    {
+      "title": "乱步异人馆",
+      "author": "江户川乱步",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因封面精美购入，认为收录篇目没有新意。",
+      "quote": "还是老的那一些没有什么新的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 180.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 251.686
+      }
+    },
+    {
+      "title": "你好，神奇的中国龙",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为迎接龙年给宝宝购买的绘本。",
+      "quote": "你好，神奇的中国龙，这不是龙年了吗？",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 289.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 289.126
+      }
+    }
+  ]
+}

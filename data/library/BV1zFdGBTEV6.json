@@ -1,0 +1,226 @@
+{
+  "bvid": "BV1zFdGBTEV6",
+  "title": "黑榜❗️踩雷，这些推理小说打死也不要看",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-05-08",
+  "pubdate": 1778247004,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 458,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "死亡卡巴莱",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "人物称谓混乱，布局粗糙，诡计陈旧，叙事平淡。",
+      "quote": "上面糟糕的四连磨杀了一切",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 14.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 85.062
+      }
+    },
+    {
+      "title": "三奇黑鸟馆白鸟馆连续杀人事件",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "为实现无聊的诡计牺牲可读性，完全不合个人口味。",
+      "quote": "一点点都不喜欢这本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 90.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 90.502
+      }
+    },
+    {
+      "title": "当我打开辅导员宿舍的门，看到的却是教务员",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "推理逻辑经不起推敲，大量电梯推导让阅读如同做题。",
+      "quote": "没有任何能够扛得住推敲的硬逻辑",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 110.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 123.046
+      }
+    },
+    {
+      "title": "死前留言",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "死前留言设计水准偏低，远逊于作者其他作品。",
+      "quote": "国内作家如果写成这样，应该没有办法被出版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.686
+      }
+    },
+    {
+      "title": "暹罗连体人之谜",
+      "author": "埃勒里·奎因",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为对照举例，认为其死前留言设计远胜《死前留言》。",
+      "quote": "先罗连体人的死前留言就远超这本的水准",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 149.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 149.606
+      }
+    },
+    {
+      "title": "黑色睡莲",
+      "author": "米歇尔·普西",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "诡计容易看破，假线索破坏公平性，结构公式化。",
+      "quote": "看完这本书之后，我就有多失望",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 167.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 173.606
+      }
+    },
+    {
+      "title": "虚构推理",
+      "author": "城平京",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "无法接受其设定和多重解答，阅读体验越来越差。",
+      "quote": "真的好难看，非常的难看。越到后来越不行",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 222.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 226.79
+      }
+    },
+    {
+      "title": "风的预谋",
+      "author": "鬼马星",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "感情戏冗长狗血，推理薄弱，悬疑节奏拖沓。",
+      "quote": "当推理小说看太无脑，当悬疑小说看太拖沓",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 241.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 241.606
+      }
+    },
+    {
+      "title": "避难所",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "核心构思令人极度失望，认为是作者的最低水准。",
+      "quote": "这绝对是他的地下室水准",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 262.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 262.982
+      }
+    },
+    {
+      "title": "夜之屋",
+      "author": "尤·奈斯博",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "阅读过程痛苦，始终未等到期待中的反转。",
+      "quote": "无法描述我看这本书时候的痛苦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 275.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 275.462
+      }
+    },
+    {
+      "title": "新年F岛漂流密室事件",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "一星",
+      "reason": "案件解答糟糕，人物言行和文字描写荒诞可笑。",
+      "quote": "我一定会给他打一星了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 323.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 329.638
+      }
+    }
+  ]
+}

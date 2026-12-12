@@ -1,0 +1,416 @@
+{
+  "bvid": "BV1mr421b7za",
+  "title": "3月推理月度复盘来啦～本月20本！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-03-30",
+  "pubdate": 1711776533,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 643,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "失去的过去与未来的犯罪",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7.8到8分，豆瓣四星",
+      "reason": "本月第一，脑洞丰富，失忆设定引发伦理思考。",
+      "quote": "太好看了，小林的脑洞真的多到用都用不完",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 33.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 38.662
+      }
+    },
+    {
+      "title": "关于那个人的备忘录",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比本月第一名的科幻风格。",
+      "quote": "跟关于那个人的备忘备忘录一个调调",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 42.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 42.118
+      }
+    },
+    {
+      "title": "象之首",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "仅读完六成，尚无法判断好坏，未列入月榜。",
+      "quote": "我也不知道我才看了60%",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 86.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 90.566
+      }
+    },
+    {
+      "title": "拨开迷雾",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第二，疑罪从无的主题引人深思，行文成熟自然。",
+      "quote": "这种能够引发大家讨论思考的社会派作品不应该被埋没",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 111.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 136.934
+      }
+    },
+    {
+      "title": "恶行",
+      "author": "费迪南德·冯·席拉赫",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "律师手记短小精悍，法庭辩论精彩，兼具人文关怀。",
+      "quote": "这本书是推荐大家阅读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 149.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 224.07
+      }
+    },
+    {
+      "title": "毒花束",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最大惊喜，前期铺垫漫长，逆转精彩，建议降低期待。",
+      "quote": "他的逆转非常精彩，完全被骗了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 227.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 246.214
+      }
+    },
+    {
+      "title": "逐心记",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "被列为本月最失望的作品，明确批评其水准。",
+      "quote": "669这个水准还要dis到尾吗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 282.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 287.11
+      }
+    },
+    {
+      "title": "心案推理师",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "首次尝试该作者作品，认为像习作，非常不好看。",
+      "quote": "仍然是喜作请勿发表，非常不好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 295.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 295.974
+      }
+    },
+    {
+      "title": "女佣异闻",
+      "author": "乙一",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "短篇整体远逊以往作品，仅偏爱个别故事，内封出色。",
+      "quote": "水准都远不如之前的作品不怎么好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 304.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 306.31
+      }
+    },
+    {
+      "title": "这一切纯属偶然",
+      "author": "伊坂幸太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "喜欢伊坂独有的成人童话式浪漫，结构诡计巧妙。",
+      "quote": "大人的童话有他的浪漫",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 336.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 340.486
+      }
+    },
+    {
+      "title": "那种可能性早已料及",
+      "author": "井上真伪",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "由书名联想到该作，提及两书路线截然不同。",
+      "quote": "那种可能性早已料极",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 353.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 353.446
+      }
+    },
+    {
+      "title": "华丽的绑架",
+      "author": "西村京太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢西村式故事，但觉得设定陈旧，读完又感到无聊。",
+      "quote": "我很爱看，但是看完又觉得无聊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 366.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 382.15
+      }
+    },
+    {
+      "title": "替身计划",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为文笔欠佳，诡计普通，整体平庸。",
+      "quote": "水准很一般，文笔也不好，轨迹也普通",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 390.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 390.118
+      }
+    },
+    {
+      "title": "假面游戏",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "属于东野中游水准，局部略有惊喜，整体平淡。",
+      "quote": "倒数第二张的小隐藏略有惊喜，整体比较平淡",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 405.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 427.91
+      }
+    },
+    {
+      "title": "深渊回响",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "罪犯心理访谈令人震撼，读得投入，因受众有限未上推荐榜。",
+      "quote": "但是最后一发不可收拾",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 434.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 435.878
+      }
+    },
+    {
+      "title": "黄金案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "本月对照不同译本阅读的狄公案作品之一。",
+      "quote": "这我最近看的这四个里面黄金案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 527.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 527.558
+      }
+    },
+    {
+      "title": "漆屏案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "本月对照不同译本阅读的狄公案作品之一。",
+      "quote": "七平安。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 530.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 530.886
+      }
+    },
+    {
+      "title": "湖滨案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "四部狄公案中表现较好，案情相对复杂，篇幅充实。",
+      "quote": "里面我认为古斌案和赵云官表现的更好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 532.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 534.534
+      }
+    },
+    {
+      "title": "朝云观",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人偏爱，鬼屋探险氛围浓厚，剧情曲折，凶手稍易猜。",
+      "quote": "招音官呢是我私心比较喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 532.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 544.454
+      }
+    },
+    {
+      "title": "玻璃长颈鹿",
+      "author": "加纳朋子",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7分",
+      "reason": "偏治愈的日常连作，认为适合女生阅读，封面漂亮。",
+      "quote": "嗯，是标准的7分作品，适合女生来阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 591.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 605.286
+      }
+    },
+    {
+      "title": "福尔摩斯中国奇遇记",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "调侃演绎法的滑稽推理，案件较少，个人不喜欢。",
+      "quote": "这边不是很推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 617.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 633.414
+      }
+    }
+  ]
+}

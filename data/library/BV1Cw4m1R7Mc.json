@@ -1,0 +1,150 @@
+{
+  "bvid": "BV1Cw4m1R7Mc",
+  "title": "头皮发麻！开年最有分享欲的推理小说！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-03-16",
+  "pubdate": 1710550992,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 802,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "失去过去与未来的犯罪",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "四星左右",
+      "reason": "阅读门槛低，世界观的延伸与科技伦理探讨令人惊叹。",
+      "quote": "很好，我是非常推荐阅读的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 50.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 699.622
+      }
+    },
+    {
+      "title": "关于那个人的备忘录",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比主推作品的阅读体验。",
+      "quote": "是类似关于那表人的备忘录的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 67.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.846
+      }
+    },
+    {
+      "title": "梦中的暗杀者",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来对比主推作品的阅读风格。",
+      "quote": "而不是说梦中的暗杀者那个调调",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 67.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.846
+      }
+    },
+    {
+      "title": "看海的人",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "物理相关内容理解吃力，仅比较喜欢其中两篇。",
+      "quote": "我看这本书看的脑瓜子疼，有那个高中学物理的感觉了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 713.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 726.31
+      }
+    },
+    {
+      "title": "杜子春的失败",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "故事结构轻巧，反PUA主旨鲜明，三本中最喜欢。",
+      "quote": "还是挺不错的。这本我是推荐大家看的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 748.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 766.47
+      }
+    },
+    {
+      "title": "暗祓",
+      "author": "辻村深月",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比《杜子春的失败》的故事风格。",
+      "quote": "有点类似于尺寸深乐的暗符",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 766.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 766.47
+      }
+    },
+    {
+      "title": "逃离未来",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "喜欢前半段，后半段的机器人相关设定令人困惑。",
+      "quote": "我个人后面就不是很喜欢了。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 772.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 774.182
+      }
+    }
+  ]
+}

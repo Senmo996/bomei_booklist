@@ -1,0 +1,587 @@
+{
+  "bvid": "BV1e7BJY2E5b",
+  "title": "推理开箱｜新入坑的作家就是要把他的作品都拿下！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-12-15",
+  "pubdate": 1734208312,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 556,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "葬礼组曲",
+      "author": "天祢凉",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "期待已久，听说结尾有强反转。",
+      "quote": "所以我对这本书期待值也是蛮高的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 33.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 45.83
+      }
+    },
+    {
+      "title": "厌魅附身之物",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱入手刀城言耶系列首作。",
+      "quote": "燕魅这本书呢是刀城岩椰系列的首部作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 45.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 45.83
+      }
+    },
+    {
+      "title": "山魔嗤笑之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍系列顺序及获奖情况，常规入手。",
+      "quote": "三三的书我们常规都是要入的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 45.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 59.782
+      }
+    },
+    {
+      "title": "我们偷走星座的理由",
+      "author": "北山猛邦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为短篇水准很不错，甚至优于《千年图书馆》。",
+      "quote": "而且水准很不错，呃今天图书馆的水准还要好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 77.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 92.518
+      }
+    },
+    {
+      "title": "千年图书馆",
+      "author": "北山猛邦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为北山猛邦另一部短篇集进行比较。",
+      "quote": "今天图书馆的水准还要好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 92.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 92.518
+      }
+    },
+    {
+      "title": "家鸭与野鸭的投币式寄物柜",
+      "author": "伊坂幸太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已有旧版，在实体书店补入新版。",
+      "quote": "然后这本书我有一个旧版，正好没有新版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 92.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 105.926
+      }
+    },
+    {
+      "title": "侠盗亚森·罗宾",
+      "author": "莫里斯·勒布朗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "阅读流畅，彩色插图、翻译和装帧质量都很好。",
+      "quote": "感兴趣的小伙伴可以来看一看这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 121.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 138.31
+      }
+    },
+    {
+      "title": "夜行",
+      "author": "森见登美彦",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因难买而入手，仅表示不太喜欢该作者。",
+      "quote": "它的品相已经不是很好了，但是因为已经不好买了嘛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 151.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 151.59
+      }
+    },
+    {
+      "title": "逝者之书",
+      "author": "秦明",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "一直想买的法医知识类作品，用于补齐收藏。",
+      "quote": "这本就是呃秦明我最后一本没有的了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 166.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 166.118
+      }
+    },
+    {
+      "title": "法医之书",
+      "author": "秦明",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《逝者之书》时提及的对应作品。",
+      "quote": "逝者之书是跟法医之书相对的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 166.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 166.118
+      }
+    },
+    {
+      "title": "海贼岛事件",
+      "author": "上远野浩平",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍事件系列第三作。",
+      "quote": "这个是他的第三座海贼岛事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 188.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 188.934
+      }
+    },
+    {
+      "title": "杀龙事件",
+      "author": "上远野浩平",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾《海贼岛事件》之前的系列作品。",
+      "quote": "这书的前面两本沙龙沙龙事件和子害虫事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 188.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 188.934
+      }
+    },
+    {
+      "title": "紫骸城事件",
+      "author": "上远野浩平",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾《海贼岛事件》之前的系列作品。",
+      "quote": "沙龙沙龙事件和子害虫事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 188.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 188.934
+      }
+    },
+    {
+      "title": "天谴者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已经读过，购买签名版却未收到亲签。",
+      "quote": "众生券天谴者和遗忘者我都读过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 216.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.454
+      }
+    },
+    {
+      "title": "遗忘者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾众生卷中已经读过的作品。",
+      "quote": "天谴者和遗忘者我都读过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 216.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.454
+      }
+    },
+    {
+      "title": "玩偶",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍秦明众生卷的另外两本作品。",
+      "quote": "还有一个玩偶和白卷",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 216.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.454
+      }
+    },
+    {
+      "title": "白卷",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍秦明众生卷的另外两本作品。",
+      "quote": "还有一个玩偶和白卷",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 216.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.454
+      }
+    },
+    {
+      "title": "蒲公英的约定",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐作者作品收藏，提到本书不偏推理。",
+      "quote": "这也不是一个偏推理的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 278.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 283.558
+      }
+    },
+    {
+      "title": "硬币机之狼",
+      "author": "天祢凉",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示抢到的作者亲签版本和小猫图案。",
+      "quote": "硬币机之狼啊是一个亲亲，还有只小猫咪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 311.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.686
+      }
+    },
+    {
+      "title": "犯罪动机3：很久很久以前",
+      "author": "黛西",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱第三册，认为系列侧重探究犯罪动机。",
+      "quote": "第三本叫很久很久以前",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 321.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.126
+      }
+    },
+    {
+      "title": "犯罪动机1：靠近你，成为你",
+      "author": "黛西",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍系列第一册及其绑架案故事背景。",
+      "quote": "书第一本叫靠近你成为你",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.126
+      }
+    },
+    {
+      "title": "犯罪动机2：永远叫不醒装睡的人",
+      "author": "黛西",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍相互关联的系列第二册。",
+      "quote": "第二本叫永远叫不醒装睡的人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.126
+      }
+    },
+    {
+      "title": "别放开我的手",
+      "author": "米歇尔·普西",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "近期喜欢上作者，集中购入其作品。",
+      "quote": "别放开我的手，我就一口气把这些拆开",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 412.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 412.166
+      }
+    },
+    {
+      "title": "直到那一天",
+      "author": "米歇尔·普西",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因品相问题重新购买，多余的一本拟作福利书。",
+      "quote": "我又买了全新，所以这本书也是可以做福利书的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 412.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 439.878
+      }
+    },
+    {
+      "title": "木偶的恨意",
+      "author": "米歇尔·普西",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍米歇尔·普西时提及的作品。",
+      "quote": "木偶的黑意的那个作者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 456.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 456.646
+      }
+    },
+    {
+      "title": "家族血缘",
+      "author": "米歇尔·普西",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "集中开箱米歇尔·普西作品时提及。",
+      "quote": "加族雪缘原以为它很美",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 517.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 517.446
+      }
+    },
+    {
+      "title": "原以为她很美",
+      "author": "米歇尔·普西",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "集中开箱米歇尔·普西作品时提及。",
+      "quote": "原以为它很美，诶，别放开我的手",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 517.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 517.446
+      }
+    },
+    {
+      "title": "她不是我妈妈",
+      "author": "米歇尔·普西",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍低价购买的米歇尔·普西作品。",
+      "quote": "他不是我妈妈，因为因为这个他家这个每一本书都是5块钱",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 523.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 523.782
+      }
+    },
+    {
+      "title": "黑色睡莲",
+      "author": "米歇尔·普西",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点作者作品时表示家中已有。",
+      "quote": "黑色睡莲我家里是有的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 535.91
+      }
+    },
+    {
+      "title": "替身",
+      "author": "米歇尔·普西",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点收藏时表示可能只差这一本。",
+      "quote": "应该只差一个替身了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 535.91
+      }
+    }
+  ]
+}

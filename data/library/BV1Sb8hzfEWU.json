@@ -1,0 +1,112 @@
+{
+  "bvid": "BV1Sb8hzfEWU",
+  "title": "2025年上半年红榜｜一口气读完惊呼好看的推理小说！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-07-27",
+  "pubdate": 1753554147,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 96,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "方舟",
+      "author": "夕木春央",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "电车难题与本格推理完美融合，结尾反转惊艳。",
+      "quote": "电车难题与本格推理的完美融合。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 6.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 17.35
+      }
+    },
+    {
+      "title": "怪屋谜案2",
+      "author": "雨穴",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "多个故事环环相扣，完整解答与后续反转令人震撼。",
+      "quote": "合成一个完整解答的时候，我真的不敢相信自己的眼睛。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 25.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 32.39
+      }
+    },
+    {
+      "title": "谋杀前夜",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "七篇短篇均引人入胜，尤其盛赞《不可儿戏》。",
+      "quote": "每一篇都引人入胜，尤其吹爆不可儿戏。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 44.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 53.894
+      }
+    },
+    {
+      "title": "毒巧克力命案",
+      "author": "安东尼·伯克莱",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "古典本格多重解答的神作，反转接连不断。",
+      "quote": "古典本格多重解答不得不提的神作反转反转再反转。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 63.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 70.502
+      }
+    },
+    {
+      "title": "帷幕",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "波洛最后一案，阅读体验令人遍体生寒。",
+      "quote": "这本书绝对是遍体生寒的真实体验。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 75.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 89.222
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "title": "替身（绫辻行人）",
+      "author": "绫辻行人",
+      "raw_title": "替身",
+      "title_id": 71,
+      "category": "悬疑与惊悚",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍同名书时说自己此前读过这本，未在此处评价。",
+      "evidence_id": 71,
+      "quote": "然后之前呢我看过临时新人的替身"
+    },
+    {
+      "title": "替身（青山七惠）",
+      "author": "青山七惠",
+      "raw_title": "替身",
+      "title_id": 72,
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到这本同名作品，对口碑有顾虑，尚未给出自己的读后评价。",
+      "evidence_id": 75,
+      "quote": "但是我还是有点被青山欺会的替身被劝退了"
+    }
+  ]
+}

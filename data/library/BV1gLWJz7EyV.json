@@ -1,0 +1,759 @@
+{
+  "bvid": "BV1gLWJz7EyV",
+  "title": "费钱vlog｜近期最贵的一本推理小说，钱包烧漏了！喜欢社会派的进来扫货",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-10-18",
+  "pubdate": 1760721386,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 840,
+      "source": "SenseVoice"
+    }
+  ],
+  "intro_kind": "开箱",
+  "items": [
+    {
+      "title": "恶魔的饱食：日本731细菌战部队揭秘",
+      "author": "森村诚一",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "支持作者揭露侵华罪证，但因价格过高不建议购入。",
+      "quote": "也不是特别建议大家去入啊，因为是真的挺贵的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 41.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 123.91
+      }
+    },
+    {
+      "title": "富士山禁恋",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "淘到的绝版书，品相尚可。",
+      "quote": "富士山进念，他说是全新的这个品相还凑合吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 143.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 143.462
+      }
+    },
+    {
+      "title": "坏人们",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "绝版溢价较高，购入两本准备留一本抽奖。",
+      "quote": "所以我就录了两本坏人们",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 171.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 171.878
+      }
+    },
+    {
+      "title": "撒旦的情歌",
+      "author": "阿加莎·克里斯蒂",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "爱情小说，再版装帧漂亮，推荐阿加莎爱好者入手。",
+      "quote": "如果非常喜欢加莎可以4D的，可以来入这套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 189.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.038
+      }
+    },
+    {
+      "title": "玫瑰与紫杉",
+      "author": "阿加莎·克里斯蒂",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "爱情小说，再版装帧漂亮，推荐阿加莎爱好者入手。",
+      "quote": "如果非常喜欢加莎可以4D的，可以来入这套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.038
+      }
+    },
+    {
+      "title": "母亲的女儿",
+      "author": "阿加莎·克里斯蒂",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "爱情小说，再版装帧漂亮，推荐阿加莎爱好者入手。",
+      "quote": "如果非常喜欢加莎可以4D的，可以来入这套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.038
+      }
+    },
+    {
+      "title": "幸福假面",
+      "author": "阿加莎·克里斯蒂",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "爱情小说，再版装帧漂亮，推荐阿加莎爱好者入手。",
+      "quote": "如果非常喜欢加莎可以4D的，可以来入这套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.038
+      }
+    },
+    {
+      "title": "未完成的肖像",
+      "author": "阿加莎·克里斯蒂",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "爱情小说，再版装帧漂亮，推荐阿加莎爱好者入手。",
+      "quote": "如果非常喜欢加莎可以4D的，可以来入这套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.038
+      }
+    },
+    {
+      "title": "爱的重量",
+      "author": "阿加莎·克里斯蒂",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "爱情小说，再版装帧漂亮，推荐阿加莎爱好者入手。",
+      "quote": "如果非常喜欢加莎可以4D的，可以来入这套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.038
+      }
+    },
+    {
+      "title": "重温",
+      "author": "法条遥",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入时空系列最后一本的签名版，另收到普通版。",
+      "quote": "这个是一个重温的签名本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 225.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 225.894
+      }
+    },
+    {
+      "title": "克苏鲁的呼唤",
+      "author": "霍华德·菲利普斯·洛夫克拉夫特",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示克苏鲁神话文库本，称赞装帧质感。",
+      "quote": "包括克苏鲁的呼唤，疯狂山脉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 238.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 238.63
+      }
+    },
+    {
+      "title": "疯狂山脉",
+      "author": "霍华德·菲利普斯·洛夫克拉夫特",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示克苏鲁神话文库本，称赞装帧质感。",
+      "quote": "包括克苏鲁的呼唤，疯狂山脉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 238.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 238.63
+      }
+    },
+    {
+      "title": "印斯茅斯的阴影",
+      "author": "霍华德·菲利普斯·洛夫克拉夫特",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示克苏鲁神话文库本，称赞装帧质感。",
+      "quote": "因s毛斯的阴影星之彩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 238.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 238.63
+      }
+    },
+    {
+      "title": "星之彩",
+      "author": "霍华德·菲利普斯·洛夫克拉夫特",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示克苏鲁神话文库本，称赞装帧质感。",
+      "quote": "因s毛斯的阴影星之彩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 238.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 238.63
+      }
+    },
+    {
+      "title": "梦寻秘境卡达斯",
+      "author": "霍华德·菲利普斯·洛夫克拉夫特",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示文库本的特殊封面材质和内页用纸。",
+      "quote": "梦寻秘境卡达斯，然后它的这个封面",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 255.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 255.142
+      }
+    },
+    {
+      "title": "国宝",
+      "author": "吉田修一",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "淘到品相很好的绝版书，对作者整体兴趣不高。",
+      "quote": "几天修一的国宝这本书豆瓣评分8.5",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 290.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 290.758
+      }
+    },
+    {
+      "title": "夺取",
+      "author": "真保裕一",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入小开本，一直未等到大开本。",
+      "quote": "珍宝御一的夺取这个小开本的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 303.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 303.686
+      }
+    },
+    {
+      "title": "越境",
+      "author": "真保裕一",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前购买小开本，后来因大开本出版而送人。",
+      "quote": "之前我买过乐界",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 303.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 303.686
+      }
+    },
+    {
+      "title": "高层饭店的死角",
+      "author": "森村诚一",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前已买过，这次为凑运费再次购入。",
+      "quote": "高层饭店的死角我又抓了一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 316.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 316.678
+      }
+    },
+    {
+      "title": "我的青春回头看了我一眼",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "看到网友分享书中画作，觉得有些酸但也颇有感悟。",
+      "quote": "很酸的同时我就觉得还蛮有感悟的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 359.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 369.094
+      }
+    },
+    {
+      "title": "海妖的诅咒",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到粉丝赠书，未评价内容。",
+      "quote": "海要的诅咒，这个也是伙伴投喂我的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 381.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 381.478
+      }
+    },
+    {
+      "title": "第七重解答",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "签名本已经送人，多余的书准备用作福利。",
+      "quote": "我把那个第七重解答的铅本拿出来，呃，送人了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 386.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 386.278
+      }
+    },
+    {
+      "title": "火神被杀",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "二手平台购入，满意全新品相。",
+      "quote": "火神贝杀和假笑，这两本品相很好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 423.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 423.814
+      }
+    },
+    {
+      "title": "假笑",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "二手平台购入，满意全新品相。",
+      "quote": "火神贝杀和假笑，这两本品相很好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 423.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 423.814
+      }
+    },
+    {
+      "title": "轮回前的告别",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前收到的品相差，这次低价买到带腰封的好品相。",
+      "quote": "非常便宜的轮回前的告别",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 445.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 445.094
+      }
+    },
+    {
+      "title": "日本的黑雾",
+      "author": "松本清张",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "绝版溢价较高，买到的二手本有不少斑点。",
+      "quote": "日本的黑雾，品乡普通",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 470.15
+      },
+      "evidence": {
+        "page": 1,
+        "start": 470.15
+      }
+    },
+    {
+      "title": "兽之道",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举松本清张溢价很高的绝版作品。",
+      "quote": "像日本的黑雾，然后兽知道",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 487.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 487.846
+      }
+    },
+    {
+      "title": "上演人偶",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "通过粉丝提供的信息买了两本，为年底活动做准备。",
+      "quote": "两本上演人偶那个粉丝伙伴说家里那边有那个全新",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 539.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 539.334
+      }
+    },
+    {
+      "title": "求是记录",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "浙江大学学生推理社社刊，上下两册，购入两套。",
+      "quote": "学生推理社社刊求室记录",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 566.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 566.79
+      }
+    },
+    {
+      "title": "人偶游戏",
+      "author": "东野圭吾",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "《濒死之眼》的再版，称赞紫色封面和精致刷边。",
+      "quote": "人偶游戏，它是濒死之眼的一个再板",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 587.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 587.718
+      }
+    },
+    {
+      "title": "逃出这本书：泰坦尼克号",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "互动冒险解谜书，有一定趣味，适合小学生或亲子共读。",
+      "quote": "逃出这本书，泰坦尼克号登月历险记金字塔谜团",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 641.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 641.542
+      }
+    },
+    {
+      "title": "逃出这本书：登月历险记",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "互动冒险解谜书，有一定趣味，适合小学生或亲子共读。",
+      "quote": "逃出这本书，泰坦尼克号登月历险记金字塔谜团",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 641.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 641.542
+      }
+    },
+    {
+      "title": "逃出这本书：金字塔谜团",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "互动冒险解谜书，有一定趣味，适合小学生或亲子共读。",
+      "quote": "逃出这本书，泰坦尼克号登月历险记金字塔谜团",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 641.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 641.542
+      }
+    },
+    {
+      "title": "复写",
+      "author": "法条遥",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购买签名版，之后又收到粉丝赠送的普通版。",
+      "quote": "一本是复写复写签名版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 703.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 703.078
+      }
+    },
+    {
+      "title": "改写",
+      "author": "法条遥",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示购入的签名版。",
+      "quote": "然后一个是改写的签名版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 703.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 703.078
+      }
+    },
+    {
+      "title": "禅讲歌",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到粉丝购买签名版后多出的普通版。",
+      "quote": "还有一本这个禅讲歌应该是一样的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 745.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 745.542
+      }
+    },
+    {
+      "title": "夜光的阶梯",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示购入的一套松本清张作品，未评价内容。",
+      "quote": "宋本清章的一套夜光的阶梯",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 776.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 776.39
+      }
+    },
+    {
+      "title": "苍白的轨迹",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "和《夜光的阶梯》一起购入，谈及价格和品相。",
+      "quote": "还有苍白的轨迹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 776.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 776.39
+      }
+    },
+    {
+      "title": "玉龙雪山",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为旅游专门购买的欧美作家作品，仅转述听说不好看。",
+      "quote": "叫玉龙雪山，传说不咋好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 806.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 806.598
+      }
+    }
+  ]
+}

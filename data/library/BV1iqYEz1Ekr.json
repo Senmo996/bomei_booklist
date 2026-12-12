@@ -1,0 +1,581 @@
+{
+  "bvid": "BV1iqYEz1Ekr",
+  "title": "八月推理小说魔鬼月，涂佛+大奥！月读23本书+12册漫画",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-09-08",
+  "pubdate": 1757267514,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 874,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "涂佛之宴",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "前期铺垫有趣，后期拖沓，解答和反转令人失望。",
+      "quote": "总的来说有好有坏，但是他的阅读体验并不好",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 711.27
+      }
+    },
+    {
+      "title": "大奥",
+      "author": "吉永史",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢后期宏大的视野和尖锐的权力冲突。",
+      "quote": "我总体呢是暂时是很喜欢的",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 94.598
+      }
+    },
+    {
+      "title": "监视",
+      "author": "松本清张",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "八个短篇都很精彩，推理性强，适合作为入门读物。",
+      "quote": "每一个短片都很精彩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 43.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 43.878
+      }
+    },
+    {
+      "title": "所有人都死了的天国",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "月度第三名，认为特殊的暴风雪山庄设定有趣。",
+      "quote": "这个设定还是比较有意思的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 129.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 141.862
+      }
+    },
+    {
+      "title": "谜底里的谜题",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最惊喜，行文和解答干净清新，阅读舒适。",
+      "quote": "读得非常的舒服。我很喜欢这本书的感觉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 145.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 159.974
+      }
+    },
+    {
+      "title": "当我打开辅导员宿舍的门，看到的却是教务员",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，逻辑薄弱，大段电梯推导影响阅读。",
+      "quote": "这个不是很推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 169.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 220.23
+      }
+    },
+    {
+      "title": "监管管事件",
+      "author": "霞流一",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "欣赏不来幽默风格，觉得啰嗦无聊，多重解答尚可。",
+      "quote": "这不是我喜欢的风格",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 225.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 227.43
+      }
+    },
+    {
+      "title": "失控的孤独",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "秋叶原案件分析流于表面，过度归因于原生家庭。",
+      "quote": "完全没有把这个案件分析的很好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 255.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 270.342
+      }
+    },
+    {
+      "title": "宽恕者迷宫",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "难以共鸣原生家庭题材，自怨自艾的感觉令人不适。",
+      "quote": "他给我一种自怨自义的感觉，让我非常的不适",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 278.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 278.854
+      }
+    },
+    {
+      "title": "爱的花束",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢其中两篇的设计，认为谜面非常有趣。",
+      "quote": "它的迷面非常的有趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 300.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 300.326
+      }
+    },
+    {
+      "title": "第46号密室",
+      "author": "有栖川有栖",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《爱的花束》中一篇故事的场景。",
+      "quote": "第46号密室发生的那个场景",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 316.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 316.262
+      }
+    },
+    {
+      "title": "今天班里无事发生",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "三星到三星半",
+      "reason": "整体较去年进步，第一、三篇表现较好，第二篇较弱。",
+      "quote": "可以达到三星到三星半的一个水准",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 347.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 347.11
+      }
+    },
+    {
+      "title": "我心底的潘多拉",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "只有第一篇尚可，其他篇目难以理解，推理性不足。",
+      "quote": "可能他是好的，但他的受众不是我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 443.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 460.934
+      }
+    },
+    {
+      "title": "谋杀前夜",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因封面相似而提及，认为明显优于《我心底的潘多拉》。",
+      "quote": "他跟谋杀前夜差",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 443.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 443.558
+      }
+    },
+    {
+      "title": "绿衣的美少年",
+      "author": "西尾维新",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍以多种推理形式重新演绎经典童话的内容。",
+      "quote": "根据推理形式的不同，展开不同的一个改编",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 472.422
+      }
+    },
+    {
+      "title": "皇帝的新衣",
+      "author": "安徒生",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《绿衣的美少年》重新演绎的经典童话提及。",
+      "quote": "对经典童话皇帝的新一进行一个现代的重新演绎",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 472.422
+      }
+    },
+    {
+      "title": "美少年M",
+      "author": "西尾维新",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "长篇表现普通，但收录的两个短篇非常好看。",
+      "quote": "这两个短片都非常的好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 491.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 491.014
+      }
+    },
+    {
+      "title": "演的气流",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "系列中稍显普通，后两篇尚可，新版装帧精致。",
+      "quote": "这本书在系列中稍显普通",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 507.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 507.206
+      }
+    },
+    {
+      "title": "新参者",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "重读仍非常喜欢，逻辑清晰又温暖，认为被低估。",
+      "quote": "他绝对是被低估了的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 533.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 547.046
+      }
+    },
+    {
+      "title": "当我的人生一帆风顺时",
+      "author": "真梨幸子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为作者风格癫狂，阅读感受颇有趣。",
+      "quote": "我只能说它挺有趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 559.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 566.022
+      }
+    },
+    {
+      "title": "人生相谈",
+      "author": "真梨幸子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "两本中更喜欢这本，转折和情节串联有趣，人物复杂。",
+      "quote": "我更喜欢人生相谈一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 581.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 581.83
+      }
+    },
+    {
+      "title": "络新妇之理",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为阅读《涂佛之宴》重新翻阅，建议两部连续阅读。",
+      "quote": "大家如果看了洛心赋之后，请立刻打开屠夫",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 609.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 609.414
+      }
+    },
+    {
+      "title": "狂骨之梦",
+      "author": "京极夏彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及其中人物朱美在《涂佛之宴》中再次出现。",
+      "quote": "这本书中还出现了狂谷里面的朱美",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 653.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 653.478
+      }
+    },
+    {
+      "title": "限时7日的委托",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "核心诡计缺乏新意，多重解答难以令人满意。",
+      "quote": "但是总体诗跟我预期严重不符的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 724.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 748.518
+      }
+    },
+    {
+      "title": "龙泉家族",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为比较对象，认为明显优于《限时7日的委托》。",
+      "quote": "我是觉得它跟龙泉家族还有蛮大的差距的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 748.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 748.518
+      }
+    },
+    {
+      "title": "奇岩馆事件",
+      "author": "高野结史",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "设定新颖，但主角行为缺乏逻辑，无法接受反转和结局。",
+      "quote": "最后的反转也好，结局也好，我都认不下来",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 768.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 783.238
+      }
+    },
+    {
+      "title": "纹身",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "前期故事尚可，文笔流畅，但结局反转令人难以接受。",
+      "quote": "结局这种反转完全不能忍",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 806.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 806.214
+      }
+    },
+    {
+      "title": "阿瑟·戈登·皮姆历险记",
+      "author": "埃德加·爱伦·坡",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "大段文字缺少分段，阅读过程极其痛苦。",
+      "quote": "噩梦般的阅读体验",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 823.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 823.27
+      }
+    },
+    {
+      "title": "黑暗胶囊",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "社会派倒叙悬疑作品，认为比《谋杀夏天》好不少。",
+      "quote": "比谋杀夏天是好不少的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 855.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 855.75
+      }
+    },
+    {
+      "title": "谋杀夏天",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为同一作者的作品与《黑暗胶囊》比较。",
+      "quote": "比谋杀夏天是好不少的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 855.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 855.75
+      }
+    }
+  ]
+}

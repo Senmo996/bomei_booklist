@@ -1,0 +1,530 @@
+{
+  "bvid": "BV1QT2tB5E7i",
+  "title": "唐朝诡实录后遗症！唐诡脑袋的推理开箱～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-12-03",
+  "pubdate": 1764775746,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 830,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "酉阳杂俎：大唐的1000个诡事奇谭",
+      "author": "段成式",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "盛赞为大唐千古奇书，注释译文齐全，阅读门槛低。",
+      "quote": "大家都可以放心的去看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 14.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 150.086
+      }
+    },
+    {
+      "title": "西游记",
+      "author": "吴承恩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明其中部分人物和故事的灵感来源。",
+      "quote": "以及西游记里面的孙悟空",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 48.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 48.358
+      }
+    },
+    {
+      "title": "伟大的马里尼",
+      "author": "克莱顿·劳森",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "旧书店淘到的高溢价书，介绍了购入价格。",
+      "quote": "一本是伟大的马里尼，这本书它卖50块钱",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 205.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 205.03
+      }
+    },
+    {
+      "title": "明智恭介的遗案",
+      "author": "今村昌弘",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍签名本及前传性质，内容以大学日常推理为主。",
+      "quote": "基本上都是一个日常推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 242.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 275.334
+      }
+    },
+    {
+      "title": "尸人庄谜案",
+      "author": "今村昌弘",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍系列阅读顺序时建议先读本书。",
+      "quote": "建议大家可以先看诗人装",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 242.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 242.79
+      }
+    },
+    {
+      "title": "女仆的凝视",
+      "author": "弗里达·麦克法登",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢前两部的快节奏，对第三部很期待。",
+      "quote": "我还是很期待这份的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 285.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 346.182
+      }
+    },
+    {
+      "title": "女仆",
+      "author": "弗里达·麦克法登",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为很好看，节奏快，爽感和美剧感强。",
+      "quote": "这个系列前两座也都挺好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 285.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 333.062
+      }
+    },
+    {
+      "title": "女仆的秘密",
+      "author": "弗里达·麦克法登",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为很好看，节奏快，爽感和美剧感强。",
+      "quote": "这个系列前两座也都挺好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 285.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 333.062
+      }
+    },
+    {
+      "title": "大限将至",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例提到曾登上日本推理小说海外榜。",
+      "quote": "像之前大象大限将至",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 314.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 314.438
+      }
+    },
+    {
+      "title": "凛冬之棺",
+      "author": "鸡丁",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为国内作品登上日本海外榜的例子提及。",
+      "quote": "纪典老师的领东之官在海外榜上也有上榜的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 314.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 314.438
+      }
+    },
+    {
+      "title": "白魔之塔",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢作者的民俗灵异恐怖风格，期待阅读。",
+      "quote": "我还是挺期待",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 369.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 381.158
+      }
+    },
+    {
+      "title": "黑面之狐",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《白魔之塔》时提及其前作。",
+      "quote": "应该是黑面之狐的第二作吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 381.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 381.158
+      }
+    },
+    {
+      "title": "金陵风雨图：汴京来客",
+      "author": "何慕",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "信赖出品方，准备尝试这部古风谍战新作。",
+      "quote": "我是准备尝试一下的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 395.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 438.95
+      }
+    },
+    {
+      "title": "貔貅行",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾出品方此前出版的古风作品。",
+      "quote": "貔貅行出过皮肤山",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 409.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 409.542
+      }
+    },
+    {
+      "title": "皮肤山",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾出品方此前出版的古风作品。",
+      "quote": "貔貅行出过皮肤山",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 409.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 409.542
+      }
+    },
+    {
+      "title": "长安吉养哥",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾出品方此前出版的古风作品。",
+      "quote": "然后还有长安吉养哥",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 409.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 409.542
+      }
+    },
+    {
+      "title": "西游八十一案",
+      "author": "陈渐",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍出品方此前的古风作品时顺带提及。",
+      "quote": "就是西游巴实验",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 409.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 409.542
+      }
+    },
+    {
+      "title": "三国谍影",
+      "author": "何慕",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍何慕的谍战新作时提及其旧作。",
+      "quote": "三国电影的作者一个新作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 423.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 423.782
+      }
+    },
+    {
+      "title": "骨与肉",
+      "author": "栉木理宇",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢作者病态疯癫的恐怖风格，非常期待新书。",
+      "quote": "我非常期待这一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 448.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 474.374
+      }
+    },
+    {
+      "title": "老风",
+      "author": "栉木理宇",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的作者作品，未单独评价。",
+      "quote": "我看过老风死刑之病",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 448.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 448.838
+      }
+    },
+    {
+      "title": "死刑之病",
+      "author": "栉木理宇",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的作者作品，未单独评价。",
+      "quote": "我看过老风死刑之病",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 448.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 448.838
+      }
+    },
+    {
+      "title": "下一个家",
+      "author": "栉木理宇",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的作者作品，未单独评价。",
+      "quote": "还有下一个家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 448.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 448.838
+      }
+    },
+    {
+      "title": "9月底事件",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "分享意外抽中亲签本的惊喜经历，未评价内容。",
+      "quote": "我又买9月底事件了吗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 483.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 495.814
+      }
+    },
+    {
+      "title": "冬季限定夹心巧克力事件",
+      "author": "米泽穗信",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "期待已久的小市民系列收官作，喜欢装帧设计。",
+      "quote": "我期待好久好久了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 603.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 603.878
+      }
+    },
+    {
+      "title": "米泽穗信与古典部",
+      "author": "米泽穗信",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍为古典部系列的解说及相关资料书。",
+      "quote": "算是一个冰果的一个解说吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 644.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 644.806
+      }
+    },
+    {
+      "title": "冰菓",
+      "author": "米泽穗信",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "说明《米泽穗信与古典部》的解说对象时提及。",
+      "quote": "算是一个冰果的一个解说吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 644.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 644.806
+      }
+    },
+    {
+      "title": "伊藤润二自选杰作集",
+      "author": "伊藤润二",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "首次尝试作者作品，期待阅读，翻看时被画面吓到。",
+      "quote": "这我倒是蛮期待的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 663.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 663.366
+      }
+    }
+  ]
+}

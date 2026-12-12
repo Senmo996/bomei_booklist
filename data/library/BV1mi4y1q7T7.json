@@ -1,0 +1,340 @@
+{
+  "bvid": "BV1mi4y1q7T7",
+  "title": "推理大开箱（下）来啦",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-10",
+  "pubdate": 1704870424,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 424,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "灰瞳侦探：未来危机",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入二印特签版，喜欢封面，担心科幻门槛。",
+      "quote": "辉同侦探未来危机这本书应该听说是一个二次印刷的特签版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 14.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 14.854
+      }
+    },
+    {
+      "title": "恶魔迷宫",
+      "author": "二阶堂黎人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "淘到二手书，对书籍品相非常满意。",
+      "quote": "我打开了，我非常非常满意",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 53.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 59.366
+      }
+    },
+    {
+      "title": "恶魔之家",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍虐童题材，预计阅读氛围较压抑。",
+      "quote": "这个恶魔之家应该是呃聚焦在虐童事件上的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 85.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 91.302
+      }
+    },
+    {
+      "title": "恶魔少年",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "已读，认为非常好，明确建议购买。",
+      "quote": "恶魔少年我读过了，非常非常好。建议大家入",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 85.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 85.158
+      }
+    },
+    {
+      "title": "恶狼之夜",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍保罗·霍尔特推理短篇全集上部。",
+      "quote": "保罗赫霍尔特的饿狼之夜，这是他的短片推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 109.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 109.734
+      }
+    },
+    {
+      "title": "亡灵之舞",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到短篇全集下部即将出版。",
+      "quote": "他的下部亡灵之舞现在应该已经下场了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 114.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 114.598
+      }
+    },
+    {
+      "title": "鼠男",
+      "author": "道尾秀介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍再版及外界口碑，反对因单部作品贬低作者。",
+      "quote": "这本属拿它的口碑不高不低吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 124.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 129.382
+      }
+    },
+    {
+      "title": "杀意的临界点",
+      "author": "道尾秀介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍故事起因，并提及日文原名《雷神》。",
+      "quote": "下面一本杀溢的临界点，这也是道尾修界的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 167.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 167.366
+      }
+    },
+    {
+      "title": "红线转特点",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "店家发现收藏缺失后附赠的《推理世界》特典。",
+      "quote": "呃，叫红线转特点。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 232.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 232.806
+      }
+    },
+    {
+      "title": "不务正业的杀人事件",
+      "author": "别问",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "特意搜电子版读过，明确表示特别喜欢、很好看。",
+      "quote": "我一直特别喜欢这个不务正业的杀人事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 276.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 278.854
+      }
+    },
+    {
+      "title": "记忆碎片",
+      "author": "别问",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读过电子版，整体推荐别问的短篇作品。",
+      "quote": "我推荐大家去看看他的短片，他短片写的真的很好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 294.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 318.374
+      }
+    },
+    {
+      "title": "孤独的门萨",
+      "author": "别问",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "翻阅杂志时认出，整体推荐别问的短篇作品。",
+      "quote": "我推荐大家去看看他的短片，他短片写的真的很好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 294.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 318.374
+      }
+    },
+    {
+      "title": "part的悲剧",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "翻阅杂志目录时提及，表示没有听过。",
+      "quote": "他的悲剧我没有听过。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 294.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 297.542
+      }
+    },
+    {
+      "title": "窥伺蓝色的蓝",
+      "author": "陈浩基",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "称其为超级好看的趣味短篇。",
+      "quote": "超级好看的一个趣伪短片",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 328.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 333.542
+      }
+    },
+    {
+      "title": "第欧根尼变奏曲",
+      "author": "陈浩基",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及收录《窥伺蓝色的蓝》的短篇集。",
+      "quote": "编奏曲里面的第一篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 328.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 333.542
+      }
+    },
+    {
+      "title": "文学少女对数学少女·连续统假设",
+      "author": "陆秋槎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "翻阅杂志时发现陆秋槎的作品。",
+      "quote": "哦，这里还有卢秋差的文学少女",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 337.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.862
+      }
+    },
+    {
+      "title": "昨日公园",
+      "author": "朱川凑人",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "翻阅推理杂志时顺带提及。",
+      "quote": "珠珠穿凑人的昨日公园。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 344.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 344.422
+      }
+    }
+  ]
+}

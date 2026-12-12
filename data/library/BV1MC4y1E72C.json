@@ -1,0 +1,379 @@
+{
+  "bvid": "BV1MC4y1E72C",
+  "title": "【推理&科幻】小林泰三作品全评～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2023-11-13",
+  "pubdate": 1699865144,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 392,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "看海的人",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "简介补充推荐，适合喜欢科幻的读者。",
+      "quote": "看海的人和逃离未来喜欢科幻的可以入",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": null
+    },
+    {
+      "title": "杜子春",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读完后明确表示好看。",
+      "quote": "杜子春好看",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": null
+    },
+    {
+      "title": "逃离未来",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "简介补充推荐，适合喜欢科幻的读者。",
+      "quote": "看海的人和逃离未来喜欢科幻的可以入",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": null
+    },
+    {
+      "title": "安乐侦探",
+      "author": "小林泰三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "喜欢黑色幽默和解谜节奏，但不建议作为入门书。",
+      "quote": "但我个人是比较喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 19.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 337.51
+      }
+    },
+    {
+      "title": "要来块水果挞吗？",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "题材丰富，尤其喜欢其中几篇反乌托邦科幻作品。",
+      "quote": "脑水工厂是绝对的神作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 24.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 314.31
+      }
+    },
+    {
+      "title": "破烂回收店",
+      "author": "小林泰三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "恐怖与推理结合出色，强推的入门短篇集。",
+      "quote": "我认为是一个超强的短篇合集",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 26.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 287.59
+      }
+    },
+    {
+      "title": "醉步男",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "记忆与时空设定极具创造力，推荐入门阅读。",
+      "quote": "就推荐这个破烂回收店，还有剧步男这两本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 26.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 369.606
+      }
+    },
+    {
+      "title": "关于那个人的备忘录",
+      "author": "小林泰三",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "记忆设定与智斗结合，推荐作为长篇入门。",
+      "quote": "建议看这个关于那个人的备忘录来入门",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 26.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 369.606
+      }
+    },
+    {
+      "title": "玩具修理者",
+      "author": "小林泰三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "创造力与行文俱佳，恐怖故事中蕴含生命哲思。",
+      "quote": "无论是故事的创造性还是写作的流畅度，都非常惊人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 76.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 120.294
+      }
+    },
+    {
+      "title": "谋杀克拉拉",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "阅读稍顺，但诡计与前作相似，整体体验差。",
+      "quote": "这四本的阅读体验都非常差",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 89.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 229.766
+      }
+    },
+    {
+      "title": "谋杀多萝西",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "作品联动令人惊喜，但核心诡计儿戏，整体体验差。",
+      "quote": "这四本的阅读体验都非常差",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 89.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 229.766
+      }
+    },
+    {
+      "title": "谋杀爱丽丝",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "无效对话密集，阅读过程非常煎熬，不适合入门。",
+      "quote": "初读第一本的时候真的特别煎熬，对话又密又没用",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 156.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 194.982
+      }
+    },
+    {
+      "title": "谋杀丁克铃",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "叙述性诡计离谱且缺乏公平性，阅读体验差。",
+      "quote": "就是已经到了离谱的境界了，一点功应性都没有",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 156.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 229.766
+      }
+    },
+    {
+      "title": "爱丽丝漫游仙境",
+      "author": "刘易斯·卡罗尔",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《谋杀爱丽丝》的改编原作提及。",
+      "quote": "分别改编词爱丽丝漫游仙境",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 156.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 156.262
+      }
+    },
+    {
+      "title": "胡桃夹子",
+      "author": "霍夫曼",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《谋杀克拉拉》的改编原作提及。",
+      "quote": "胡桃夹子越野仙踪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 156.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 156.262
+      }
+    },
+    {
+      "title": "绿野仙踪",
+      "author": "莱曼·弗兰克·鲍姆",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《谋杀多萝西》的改编原作提及。",
+      "quote": "胡桃夹子越野仙踪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 156.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 156.262
+      }
+    },
+    {
+      "title": "彼得·潘",
+      "author": "詹姆斯·马修·巴里",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为梦中的暗杀者系列第四本的改编原作提及。",
+      "quote": "越野仙踪和peter pan",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 156.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 156.262
+      }
+    },
+    {
+      "title": "谋杀辉夜姬",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "编辑回忆录提及的系列后续创作计划，未完成。",
+      "quote": "太空歌剧风格的谋杀会议机",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 261.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 261.958
+      }
+    },
+    {
+      "title": "谋杀红发安妮",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "编辑回忆录提及的系列后续创作计划，未完成。",
+      "quote": "谋杀红发安妮",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 271.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 271.526
+      }
+    },
+    {
+      "title": "谋杀镜之国的爱丽丝",
+      "author": "小林泰三",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "原计划首尾呼应的系列完结作，遗憾未能完成。",
+      "quote": "完结座谋杀禁制果的爱丽丝",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 271.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 271.526
+      }
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "bvid": "BV1B9C8YhEEq",
+  "title": "抄作业！2024年国推榜单来啦～今年阅读国推49本",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-12-28",
+  "pubdate": 1735390016,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 674,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "人鱼",
+      "author": "雷米",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选年度十佳，故事流畅，群像自然，但不喜欢结局。",
+      "quote": "故事是非常流畅丝滑的，人物群像塑造的也比较自然",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 29.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 63.398
+      }
+    },
+    {
+      "title": "宽恕之城",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度十佳的候选作品之一。",
+      "quote": "这个位置可以放的书有好几本宽恕之城",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 29.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 29.03
+      }
+    },
+    {
+      "title": "一生悬命",
+      "author": "陆春吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度十佳的候选作品之一。",
+      "quote": "宽恕之城一生玄命天谴者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 29.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 29.03
+      }
+    },
+    {
+      "title": "天谴者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度十佳的候选作品之一。",
+      "quote": "宽恕之城一生玄命天谴者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 29.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 29.03
+      }
+    },
+    {
+      "title": "河流之齿",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "文笔优美细腻，多线叙事有序，悬念环环相扣。",
+      "quote": "作者的文笔超美，情感细腻，破碎感极强",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 73.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 118.854
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记1：太学岳祠案",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "前三本质量出色，古韵自然，融合丰富法医学知识。",
+      "quote": "前三本的质量都非常不错，堪称古风推理教科书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 147.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 147.142
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记2：西湖沉尸案",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "前三本质量出色，古风浓郁，流畅易读。",
+      "quote": "前三本的质量都非常不错，堪称古风推理教科书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 147.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 147.142
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记3：骷髅爬坡案",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "前三本质量出色，兼具家国情怀与法医学知识。",
+      "quote": "前三本的质量都非常不错，堪称古风推理教科书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 147.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 147.142
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记4：客舍凶杀案",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "明确认为最后一本质量明显下滑。",
+      "quote": "除了最后一本相当拉胯之外",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 147.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 147.142
+      }
+    },
+    {
+      "title": "洗冤录",
+      "author": "宋慈",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《宋慈洗冤笔记》适合的读者时提及。",
+      "quote": "很适合喜欢喜冤录的小伙伴来读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 147.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 147.142
+      }
+    },
+    {
+      "title": "气球人",
+      "author": "陈浩基",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢反派主角，尤其欣赏后期篇目。",
+      "quote": "虽然气球人是个坏人，但是我还是非常非常喜欢他",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 183.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.878
+      }
+    },
+    {
+      "title": "寒夜无声",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "东北风貌真实，文笔出色，布局自然，结局略巧合。",
+      "quote": "这是一本非常优秀的社会派作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 249.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 264.39
+      }
+    },
+    {
+      "title": "鱼猎",
+      "author": "史迈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "文笔细腻，结构精巧，双女主塑造惊艳，略有网感。",
+      "quote": "这是我读过最经艳最好看的双女主作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 299.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 338.086
+      }
+    },
+    {
+      "title": "六个说谎的大学生",
+      "author": "浅仓秋成",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾上一年豆瓣悬疑榜首作品时提及。",
+      "quote": "去年的这个位置呢是6个收谎的大学生",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 299.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 299.558
+      }
+    },
+    {
+      "title": "恶女的告白",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍当年豆瓣悬疑榜首作品时提及，未评价质量。",
+      "quote": "今年呢是恶女的告白，质量先不说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 299.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 299.558
+      }
+    },
+    {
+      "title": "咒语",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "多次推荐，时间循环逻辑严密，救赎主题令人动容。",
+      "quote": "因为我反复推荐这本书不下十次了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 359.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 359.782
+      }
+    },
+    {
+      "title": "貔貅刑",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "古风悬疑布局精彩，十桩案件彼此关联，环环相扣。",
+      "quote": "所以说他跟咒语一样，都需要好好的被推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 446.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 545.286
+      }
+    },
+    {
+      "title": "虚拟街头漂流记",
+      "author": "宠物先生",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "题材新颖，结构平衡优美，推理与故事兼顾。",
+      "quote": "完整度极佳，兼顾了推理小说中推理和小说两个必要元素",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 569.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 583.526
+      }
+    },
+    {
+      "title": "长安击壤歌",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度第一，叙事与悬念设计精妙，文化内涵丰富。",
+      "quote": "非常喜欢这本书推荐给所有喜欢古风推理的小伙伴",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 602.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 655.558
+      }
+    }
+  ]
+}

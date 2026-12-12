@@ -1,0 +1,413 @@
+{
+  "bvid": "BV1aQ4y1j7Gs",
+  "title": "我的2023推理TOP10！孤岛第三，第一名是？",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-06",
+  "pubdate": 1704522684,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 458,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "孤岛的来访者",
+      "author": "方丈贵惠",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度第三，设定与多重解答出色，真相令人震撼。",
+      "quote": "这本书我读到真相的时候，震撼感太强了",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 278.118
+      }
+    },
+    {
+      "title": "罗苹计划",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度第十，情节紧张，反转意外，人物塑造鲜明。",
+      "quote": "每一个人在我脑海中都有一个确切的形象",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 10.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 49.446
+      }
+    },
+    {
+      "title": "莲实的课堂",
+      "author": "贵志祐介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度第九，人物塑造传神，攻防扎实，铺垫充分。",
+      "quote": "班级中每一个人都塑造的非常成功，相当传神",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 70.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 72.326
+      }
+    },
+    {
+      "title": "大逃杀",
+      "author": "高见广春",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为逃杀类小说，与《莲实的课堂》比较。",
+      "quote": "远超大淘杀和素清之门的淘杀类小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 72.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 72.326
+      }
+    },
+    {
+      "title": "肃清之门",
+      "author": "黑武洋",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为逃杀类小说，与《莲实的课堂》比较。",
+      "quote": "远超大淘杀和素清之门的淘杀类小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 72.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 72.326
+      }
+    },
+    {
+      "title": "六桩不可能犯罪",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度第八，谜面和解答精彩，但价值观令人难以接受。",
+      "quote": "有六桩不可能犯罪，呃，解答也非常的棒",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 99.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 111.27
+      }
+    },
+    {
+      "title": "未完成的手稿",
+      "author": "弗兰克·蒂利耶",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "并列年度第七，单读失望，与《两度》合读才完整。",
+      "quote": "没有两度的未完成的手稿是不完整的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 132.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.622
+      }
+    },
+    {
+      "title": "两度",
+      "author": "弗兰克·蒂利耶",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "并列年度第七，与前作的关联带来强烈震撼。",
+      "quote": "发现跟第一部的关联的那种震撼，才是这套书最大的亮点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 132.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 170.822
+      }
+    },
+    {
+      "title": "追捕",
+      "author": "西村寿行",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《未完成的手稿》和《两度》的精神内核。",
+      "quote": "精神内核有点类似追捕",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 141.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 141.094
+      }
+    },
+    {
+      "title": "黑牢城",
+      "author": "米泽穗信",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "年度第六，历史叙事、军事谋略和推理布局俱佳。",
+      "quote": "打出五星，一点犹豫都没有",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 179.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 225.158
+      }
+    },
+    {
+      "title": "永远是孩子",
+      "author": "天童荒太",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度第五，社会派悲剧感染力强，读后压抑，建议慎读。",
+      "quote": "第五名，永远是孩子，纯粹的社会派悲剧作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 240.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 240.07
+      }
+    },
+    {
+      "title": "献给名侦探的甜美死亡",
+      "author": "方丈贵惠",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度第四，双重密室手法精妙，伏笔、文笔和剧情俱佳。",
+      "quote": "无论是VR中的手法还是现实中的手法，都让人叹服",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 251.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 251.91
+      }
+    },
+    {
+      "title": "所罗门的伪证",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度第二，社会派必读，细腻呈现少年心事与社会百态。",
+      "quote": "社会派必读本革命绕路",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 296.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 301.19
+      }
+    },
+    {
+      "title": "13·67",
+      "author": "陈浩基",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年度第一，融合社会派与本格，串联香港历史与刑警人生。",
+      "quote": "我从没想过有一天我的年度推理第一名会是一部国推",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 356.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 363.078
+      }
+    },
+    {
+      "title": "名侦探的献祭",
+      "author": "白井智之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年末回顾中列为不错的好书，未进入个人前十。",
+      "quote": "本年度我还读了很多不错的好书，比如说像名侦探的献祭",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 437.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 437.574
+      }
+    },
+    {
+      "title": "凶人馆谜案",
+      "author": "今村昌弘",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年末回顾中列为不错的好书，未进入个人前十。",
+      "quote": "名侦探的献祭、胸人馆、双悦城",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 437.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 437.574
+      }
+    },
+    {
+      "title": "双月城",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年末回顾中列为不错的好书，书名尚待确认。",
+      "quote": "胸人馆、双悦城绝教融于雾中",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 437.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 437.574
+      }
+    },
+    {
+      "title": "绝叫",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年末回顾中列为不错的好书，未进入个人前十。",
+      "quote": "双悦城绝教融于雾中",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 437.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 437.574
+      }
+    },
+    {
+      "title": "融于雾中",
+      "author": "笹泽左保",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "年末回顾中列为不错的好书，未进入个人前十。",
+      "quote": "双悦城绝教融于雾中",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 437.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 437.574
+      }
+    },
+    {
+      "title": "密室黄金时代的杀人",
+      "author": "鸭崎暖炉",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为年度好书补充提及，未进入个人前十。",
+      "quote": "密室黄金时代、密室狂乱时代等等",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 445.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 445.446
+      }
+    },
+    {
+      "title": "密室狂乱时代的杀人",
+      "author": "鸭崎暖炉",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为年度好书补充提及，未进入个人前十。",
+      "quote": "密室黄金时代、密室狂乱时代等等",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 445.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 445.446
+      }
+    }
+  ]
+}

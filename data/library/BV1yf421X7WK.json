@@ -1,0 +1,1138 @@
+{
+  "bvid": "BV1yf421X7WK",
+  "title": "618战利品！超大开箱～看看我买了什么书吧",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-06-07",
+  "pubdate": 1717771482,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 856,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "虫卵之谜",
+      "author": "川濑七绪",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为系列水准均衡，原版书名更吸引人。",
+      "quote": "这四本的水准应该是都不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 51.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 80.134
+      }
+    },
+    {
+      "title": "八丁蜻蜓",
+      "author": "川濑七绪",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍系列第二本及其原作名称。",
+      "quote": "这个的原作应该叫同步效应",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 68.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 68.006
+      }
+    },
+    {
+      "title": "渊底之刺",
+      "author": "川濑七绪",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍系列第三本，预计水准不错。",
+      "quote": "第三本渊底之词",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 76.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 76.934
+      }
+    },
+    {
+      "title": "莫比乌斯的守护者",
+      "author": "川濑七绪",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍系列第四本，预计水准不错。",
+      "quote": "第四本莫比乌斯的守护者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 76.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 76.934
+      }
+    },
+    {
+      "title": "持续破产的女人",
+      "author": "青川环",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾读过的双女主社会派作品。",
+      "quote": "用一个本格的外壳去包装一个社会派的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 80.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 103.142
+      }
+    },
+    {
+      "title": "找麻烦是我的职业",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "凑单购入的冷硬派短篇集。",
+      "quote": "一个短片集找麻烦是我的职业",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 115.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 115.654
+      }
+    },
+    {
+      "title": "湖底女人",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾读过的钱德勒作品。",
+      "quote": "我读只读过蝴蝶女人漫长的告别",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 121.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 121.03
+      }
+    },
+    {
+      "title": "漫长的告别",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾读过的钱德勒作品。",
+      "quote": "蝴蝶女人漫长的告别",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 121.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 121.03
+      }
+    },
+    {
+      "title": "小妹妹",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾读过的钱德勒作品。",
+      "quote": "还有小妹妹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 127.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 127.014
+      }
+    },
+    {
+      "title": "自作聪明的杀手",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍尚未收齐的钱德勒短篇集。",
+      "quote": "自作聪明的杀手",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 142.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 142.022
+      }
+    },
+    {
+      "title": "勒索者不开枪",
+      "author": "雷蒙德·钱德勒",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍尚未收齐的钱德勒短篇集。",
+      "quote": "还有勒索者不开腔",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 144.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 144.102
+      }
+    },
+    {
+      "title": "新年F岛交流密室事件",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "非常期待，书名和装帧吸引了她。",
+      "quote": "非常非常期待的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 152.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 149.126
+      }
+    },
+    {
+      "title": "三色猫探案：怪盗猫",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐三色猫系列，喜欢轻薄便携的装帧。",
+      "quote": "怪盗猫。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 201.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 201.702
+      }
+    },
+    {
+      "title": "三色猫探案：梦纪行",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐三色猫系列，适合地铁阅读。",
+      "quote": "梦记行。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 203.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 203.302
+      }
+    },
+    {
+      "title": "三色猫探案：勘误表",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐三色猫系列时展示。",
+      "quote": "刊务表。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 205.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 205.126
+      }
+    },
+    {
+      "title": "三色猫探案：爱的花束",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐三色猫系列时展示。",
+      "quote": "爱的花束茶话会只偶新娘",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 206.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 206.374
+      }
+    },
+    {
+      "title": "三色猫探案：茶话会",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐三色猫系列时展示。",
+      "quote": "爱的花束茶话会只偶新娘",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 206.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 206.374
+      }
+    },
+    {
+      "title": "三色猫探案：纸偶新娘",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐三色猫系列时展示。",
+      "quote": "茶话会只偶新娘",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 206.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 206.374
+      }
+    },
+    {
+      "title": "暗路迷途",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐三色猫系列时展示，书名听写存疑。",
+      "quote": "暗路迷途。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 210.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 210.118
+      }
+    },
+    {
+      "title": "三色猫探案：岔路口",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐三色猫系列时展示。",
+      "quote": "人的岔到岔路口",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 211.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 211.43
+      }
+    },
+    {
+      "title": "三色猫探案：假面剧场",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐三色猫系列时展示。",
+      "quote": "岔路口、假面具场",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 211.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 211.43
+      }
+    },
+    {
+      "title": "三色猫探案：试映会",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐三色猫系列时展示。",
+      "quote": "还有适应会",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 211.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 211.43
+      }
+    },
+    {
+      "title": "白鸟坠入密林",
+      "author": "贝客邦",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱贝客邦的作品，顺带回顾旧作。",
+      "quote": "贝克帮的一本百鸟追入命云",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 235.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.718
+      }
+    },
+    {
+      "title": "海葵",
+      "author": "贝客邦",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读过，整体阅读观感不错。",
+      "quote": "那本书给我的观感还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 235.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.718
+      }
+    },
+    {
+      "title": "春明学",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "高价收购的知名推理社刊，交易体验不佳。",
+      "quote": "推理社刊里面最有名的一本春明学",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 248.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 248.838
+      }
+    },
+    {
+      "title": "雾灯",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谈及推理社刊价格时顺带介绍。",
+      "quote": "最新也有再出的雾灯",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 301.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 301.638
+      }
+    },
+    {
+      "title": "太阳坐落之处",
+      "author": "辻村深月",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐作者作品，整体高度认可作者水平。",
+      "quote": "这个是我最后没有的一本了，太阳座落之处",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 307.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 307.078
+      }
+    },
+    {
+      "title": "秘密指导",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为整套书都很难看，仅为横山秀夫短篇购入。",
+      "quote": "都不好看，都特别难看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 329.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 329.19
+      }
+    },
+    {
+      "title": "七个证人",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到即将另行出版，因此不太在意此次收录。",
+      "quote": "但是7个证人信信息马上就出了嘛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 346.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 350.598
+      }
+    },
+    {
+      "title": "晨曦将至",
+      "author": "辻村深月",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱新书，认为可能不属于推理作品。",
+      "quote": "这个应该不是一个推理作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 391.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 394.054
+      }
+    },
+    {
+      "title": "鸠笛草",
+      "author": "宫部美雪",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "非常喜欢封面，未评价正文。",
+      "quote": "封面我好喜欢呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 398.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 399.398
+      }
+    },
+    {
+      "title": "咒语",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "已读71页，剧情发展快且引人入胜，阅读愉快。",
+      "quote": "发展的非常之快，你对这个剧情非常感兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 404.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 422.374
+      }
+    },
+    {
+      "title": "吞秘密的人",
+      "author": "郑执",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "喜欢装帧，计划尽快阅读并呼吁大家支持。",
+      "quote": "希望大家也多多支持",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 452.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 479.334
+      }
+    },
+    {
+      "title": "杀手界·疾风号",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "核对赠送书单时提到尚未阅读。",
+      "quote": "一0信太狼的杀手界及封号",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 503.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 503.078
+      }
+    },
+    {
+      "title": "螳螂",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾自己读过的杀手系列作品，书名存疑。",
+      "quote": "我记得他这套书我只看过孔其家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 507.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 507.43
+      }
+    },
+    {
+      "title": "杀手界",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已经购入，计划阅读。",
+      "quote": "杀手界我也买了，这是我打算要看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 507.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 507.43
+      }
+    },
+    {
+      "title": "阴雷",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "在赠送书单中看到，打算找机会阅读。",
+      "quote": "第一个是因雷，这本我还真的不了解",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 519.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 519.238
+      }
+    },
+    {
+      "title": "星之继承者",
+      "author": "詹姆斯·P.霍根",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "书单中尚未读过的作品，本次因口碑好购入。",
+      "quote": "我买了这套新知继承者，虽然他是一个科幻",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 527.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 818.118
+      }
+    },
+    {
+      "title": "天使与魔鬼",
+      "author": "丹·布朗",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "核对书单时表示尚未读过丹·布朗的书。",
+      "quote": "丹布朗的书我也都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 531.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 531.59
+      }
+    },
+    {
+      "title": "雪人",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已买未读。",
+      "quote": "雪人和猎头游戏我都买了，但是都没读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 535.334
+      }
+    },
+    {
+      "title": "猎头游戏",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已买未读。",
+      "quote": "猎头游戏我都买了，但是都没读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 535.334
+      }
+    },
+    {
+      "title": "Blue",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "长期列在待读清单中，计划尽快阅读。",
+      "quote": "这本书我一直在我的代读清单里",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 539.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 539.942
+      }
+    },
+    {
+      "title": "死亡护理师",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《Blue》一同列为近期阅读计划。",
+      "quote": "我会尽快读一下布鲁和死亡护理师",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 544.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 544.102
+      }
+    },
+    {
+      "title": "满愿",
+      "author": "米泽穗信",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为米泽穗信有很多作品比这本更好。",
+      "quote": "有很多很多作品都比买院好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 547.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 556.614
+      }
+    },
+    {
+      "title": "邪魔（下）",
+      "author": "奥田英朗",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因读过作者其他作品产生兴趣，先拆到下册。",
+      "quote": "但他是个邪魔下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 574.15
+      },
+      "evidence": {
+        "page": 1,
+        "start": 582.054
+      }
+    },
+    {
+      "title": "直美与加奈子",
+      "author": "奥田英朗",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读后对作者的《邪魔》产生兴趣。",
+      "quote": "植美与佳奈子之后，对这本书就比较感兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 577.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 577.158
+      }
+    },
+    {
+      "title": "清扫逝者房间的人",
+      "author": "中山七里",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱中山七里新作，主要讨论封面。",
+      "quote": "独客的星座清扫逝者房间的人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 603.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 603.846
+      }
+    },
+    {
+      "title": "家日和",
+      "author": "奥田英朗",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时认为这本不太像推理作品。",
+      "quote": "这本书感觉也不太像推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 630.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 633.286
+      }
+    },
+    {
+      "title": "无理时代",
+      "author": "奥田英朗",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到家中已有此前购买的这本书。",
+      "quote": "我家里还有一本无理时代",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 640.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 640.23
+      }
+    },
+    {
+      "title": "石之碑",
+      "author": "杜撰",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为收藏绝版作品购入，过去不太喜欢作者旧作。",
+      "quote": "石之碑杜撰的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 648.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 648.934
+      }
+    },
+    {
+      "title": "魔法妄想症",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听闻口碑极佳，特意购买已绝版的作品。",
+      "quote": "传文超级好看，是国推里面能够进入国推长篇前十的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 668.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 675.334
+      }
+    },
+    {
+      "title": "无尽的休止符",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与同期另外两本绝版国推作品一起收集。",
+      "quote": "无尽的修止修止符，还有这个矢之碑",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 675.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 675.334
+      }
+    },
+    {
+      "title": "邪魔（上）",
+      "author": "奥田英朗",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "确认已买上册，发现上下册版本装帧不同。",
+      "quote": "呃，鞋膜上。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 703.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 703.046
+      }
+    },
+    {
+      "title": "连抽纱",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读过觉得还可以，本次购入用于抽奖赠书。",
+      "quote": "因为连抽纱这本我之前看了，我觉得还可以",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 739.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 746.566
+      }
+    },
+    {
+      "title": "球体之蛇",
+      "author": "道尾秀介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "以合适价格购入品相不错的绝版书。",
+      "quote": "价格还不错，甚至还有妖封品相也挺好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 773.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 774.534
+      }
+    },
+    {
+      "title": "后巷说百物语",
+      "author": "京极夏彦",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "价格便宜，作为凑单书购入。",
+      "quote": "这个是凑单的，后箱说白物语价格也很便宜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 782.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 782.342
+      }
+    },
+    {
+      "title": "喜鹊谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "买续作时表示前作还没有阅读。",
+      "quote": "喜鹊谋杀案我都还没看呢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 796.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 796.998
+      }
+    },
+    {
+      "title": "猫头鹰谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "前作尚未阅读，已经购入续作。",
+      "quote": "猫头鹰谋杀案，喜鹊谋杀案我都还没看呢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 796.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 796.998
+      }
+    },
+    {
+      "title": "关键句是死亡",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点霍洛维茨作品时提到尚缺这一本。",
+      "quote": "好像是关键句是什么那本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 808.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 808.646
+      }
+    }
+  ]
+}

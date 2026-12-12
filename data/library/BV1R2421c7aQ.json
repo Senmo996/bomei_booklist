@@ -1,0 +1,169 @@
+{
+  "bvid": "BV1R2421c7aQ",
+  "title": "【红黄黑榜】大山诚一郎7本短篇集全介绍",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-02-13",
+  "pubdate": 1707818018,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 306,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "字母表谜案",
+      "author": "大山诚一郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "红榜",
+      "reason": "适合新手入坑，前几篇铺垫巧妙，末篇尤其精彩。",
+      "quote": "建议整本阅读对新手入坑非常友好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 66.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 73.094
+      }
+    },
+    {
+      "title": "密室收藏家",
+      "author": "大山诚一郎",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "红榜",
+      "reason": "密室讲义精彩，多篇值得阅读，整体质量较好。",
+      "quote": "所以这两本呢如果大家想全本阅读还是OK的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 66.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 127.142
+      }
+    },
+    {
+      "title": "罪犯是谁",
+      "author": "江户川乱步",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为雪地无足迹诡计的相似作品提及。",
+      "quote": "江湖传乱步的短片罪犯是谁很类似",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 112.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 112.518
+      }
+    },
+    {
+      "title": "绝对不在场证明",
+      "author": "大山诚一郎",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "黄榜",
+      "reason": "推荐其中两篇，其余较平常，首篇诡计与其他作品重复。",
+      "quote": "其余的篇目都是比较平常的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 141.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 180.134
+      }
+    },
+    {
+      "title": "500个目击者",
+      "author": "大山诚一郎",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "黄榜",
+      "reason": "比前作复杂但精彩度稍逊，部分篇目逻辑精妙。",
+      "quote": "这个续作呢比前作复杂，但是没有前作精彩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 141.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 180.134
+      }
+    },
+    {
+      "title": "全员嫌疑人",
+      "author": "大山诚一郎",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "黑榜",
+      "reason": "少数篇目有亮点，其余作品均未达到及格线。",
+      "quote": "其余作品都完全不推荐，都是不达及格线的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 227.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 253.894
+      }
+    },
+    {
+      "title": "诡计博物馆",
+      "author": "大山诚一郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "黑榜",
+      "reason": "整体相对较弱，推荐《复仇日记》，部分解答较差。",
+      "quote": "推荐阅读的是复仇日记",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 267.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 267.334
+      }
+    },
+    {
+      "title": "诡计博物馆2",
+      "author": "大山诚一郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "黑榜",
+      "reason": "没有特别出色或值得推荐的篇目，仅适合打发时间。",
+      "quote": "没有任何篇目推荐吧，无聊的时候可以打发时间",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 267.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 293.798
+      }
+    }
+  ]
+}

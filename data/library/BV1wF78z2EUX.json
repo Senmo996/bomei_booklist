@@ -1,0 +1,169 @@
+{
+  "bvid": "BV1wF78z2EUX",
+  "title": "推理书单｜5本超好看大部头，一口气读完！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-06-03",
+  "pubdate": 1748936791,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 103,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "死亡救赎",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "时空穿梭题材，悬念迭起，厚而好读。",
+      "quote": "但是每一本都非常的好看，能够让你一口气读完",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 6.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.238
+      }
+    },
+    {
+      "title": "咒语",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《死亡救赎》时作为时空穿梭作品类比。",
+      "quote": "时空穿梭类型作品，类似想见你咒语",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 27.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 27.494
+      }
+    },
+    {
+      "title": "鬼笑石",
+      "author": "呼延云",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "通过命案书写一代人的命运，厚而好读。",
+      "quote": "但是每一本都非常的好看，能够让你一口气读完",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 30.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.238
+      }
+    },
+    {
+      "title": "扫鼠岭",
+      "author": "呼延云",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《鬼笑石》时提及，书写一个人的命运。",
+      "quote": "扫帚领写一个人的命运",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 39.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 39.334
+      }
+    },
+    {
+      "title": "空城计",
+      "author": "呼延云",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《鬼笑石》时提及，书写一群人的命运。",
+      "quote": "空城计写一群人的命运",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 41.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 41.318
+      }
+    },
+    {
+      "title": "维度",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "四条时间线交织，三重反转，伏笔丰富。",
+      "quote": "但是每一本都非常的好看，能够让你一口气读完",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 46.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.238
+      }
+    },
+    {
+      "title": "哈利·戈贝尔事件的真相",
+      "author": "若埃尔·迪克",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "跨越33年的少女失踪悬案，引人入胜。",
+      "quote": "但是每一本都非常的好看，能够让你一口气读完",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 58.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.238
+      }
+    },
+    {
+      "title": "11/22/63",
+      "author": "斯蒂芬·金",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "穿越时空改变历史的故事，令人一口气读完。",
+      "quote": "但是每一本都非常的好看，能够让你一口气读完",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 76.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.238
+      }
+    }
+  ]
+}

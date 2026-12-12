@@ -1,0 +1,226 @@
+{
+  "bvid": "BV1hA4m157Cg",
+  "title": "【推理大开箱】教你一百块买七本精装书！～上",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-02-05",
+  "pubdate": 1707128579,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 273,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "环界1：铃",
+      "author": "铃木光司",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "受朋友推荐购入，觉得剧情介绍有趣，尚待读。",
+      "quote": "看这个剧情介绍也是比较好好玩的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 49.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 91.366
+      }
+    },
+    {
+      "title": "环界3：环",
+      "author": "铃木光司",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及系列口碑，计划等活动购入。",
+      "quote": "然后三和4之后也会入的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 49.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 91.366
+      }
+    },
+    {
+      "title": "环界4：新生",
+      "author": "铃木光司",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及第四部口碑较差，仍计划购入。",
+      "quote": "然后第四步不太好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 49.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 49.542
+      }
+    },
+    {
+      "title": "环界2：螺旋",
+      "author": "铃木光司",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与第一部一起购入，准备先读。",
+      "quote": "我这次只入了一和二，先看看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 91.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 91.366
+      }
+    },
+    {
+      "title": "在黑暗中等",
+      "author": "乙一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍故事背景，泛称乙一的书好看。",
+      "quote": "一的书其实都挺好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 100.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 105.254
+      }
+    },
+    {
+      "title": "阳光劫匪倒转地球",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "将本次购入的伊坂作品一并评价为非常值得一看。",
+      "quote": "非常值得一看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 140.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 198.118
+      }
+    },
+    {
+      "title": "阳光劫匪友情测试",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍阳光劫匪系列时顺带提及豆瓣评分。",
+      "quote": "还有一个阳光劫匪，友情测试",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 140.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 140.134
+      }
+    },
+    {
+      "title": "阳光劫匪",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举系列第三本时书名疑似未说完整。",
+      "quote": "还有一个阳光劫匪豆瓣都在8分以上",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 140.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 140.134
+      }
+    },
+    {
+      "title": "潜水艇",
+      "author": "伊坂幸太郎",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "关注青少年犯罪造成的心理伤害，称值得一看。",
+      "quote": "非常值得一看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 164.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 198.118
+      }
+    },
+    {
+      "title": "孩子们",
+      "author": "伊坂幸太郎",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列为伊坂幸太郎的口碑之作，明确称值得一看。",
+      "quote": "非常值得一看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 186.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 198.118
+      }
+    },
+    {
+      "title": "巷说百物语",
+      "author": "京极夏彦",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示妖怪题材作品，主要评价书籍品相。",
+      "quote": "经济下演的香说百物语",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 201.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 201.158
+      }
+    }
+  ]
+}

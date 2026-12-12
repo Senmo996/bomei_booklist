@@ -1,0 +1,359 @@
+{
+  "bvid": "BV1s27mzMESM",
+  "title": "大部头之月！你绝对想不到的前三名，5月推理月度复盘",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-06-02",
+  "pubdate": 1748860736,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 613,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "三棱：死亡救赎",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第一，三重世界结构出色，悬念和节奏俱佳。",
+      "quote": "结构是真的好，阅读体验、悬念、节奏、故事都完成的不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 22.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 38.79
+      }
+    },
+    {
+      "title": "咒语",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "UP主最喜欢的穿越题材作品。",
+      "quote": "穿越题材里我最喜欢的还是咒语",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 63.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 63.366
+      }
+    },
+    {
+      "title": "夜旅人",
+      "author": "赵熙之",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较穿越题材作品时提及。",
+      "quote": "咒语、夜旅人都是穿越题材的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 63.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 63.366
+      }
+    },
+    {
+      "title": "侠盗的遗产",
+      "author": "时晨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第二，幽默风趣，反转精彩，极佳的本土化本格作品。",
+      "quote": "不要错过去读它，去读它",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 75.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 135.366
+      }
+    },
+    {
+      "title": "鬼笑石",
+      "author": "呼延云",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "文学性突出，推理和人物塑造未达预期，但仍非常值得读。",
+      "quote": "非常值得一看的，这个是肯定的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 146.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.302
+      }
+    },
+    {
+      "title": "朝雾",
+      "author": "北村薰",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最惊喜的作品，爱情主题和字谜带来深刻感动。",
+      "quote": "北村训的招物意外爱的非常喜欢这本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 255.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 255.206
+      }
+    },
+    {
+      "title": "火蛾",
+      "author": "古泉迦十",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "复杂的宗教哲理不合个人口味，推理信息也不够公平。",
+      "quote": "那这本不是不好，只是不适合我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 287.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 312.902
+      }
+    },
+    {
+      "title": "小红帽，在旅途中遇见了尸体",
+      "author": "青柳碧人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "童话改编新奇，斗智情节不错，整体不及日本民俗系列。",
+      "quote": "斗志的情节不错，但整体却不如他之前的日本民俗系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 329.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 343.078
+      }
+    },
+    {
+      "title": "小红帽，捡到匹诺曹的尸体",
+      "author": "青柳碧人",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "氛围轻松愉快，反转童话各有惊喜，但整体不算优秀。",
+      "quote": "每一篇都有惊喜，但都不算优秀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 343.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 357.51
+      }
+    },
+    {
+      "title": "侦探往事",
+      "author": "时晨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "剧情设定和文笔尚可，但逻辑硬伤多，远逊续作。",
+      "quote": "但是真的是有逻辑硬伤",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 384.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 400.326
+      }
+    },
+    {
+      "title": "绝妙逻辑（上）",
+      "author": "西尾维新",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回归密室与不可能犯罪，上册铺垫较长，整体有趣。",
+      "quote": "那上册呢到最后几页才出现死人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 430.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 445.062
+      }
+    },
+    {
+      "title": "绝妙逻辑（下）",
+      "author": "西尾维新",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "部分诡计牵强，整体仍有趣，可以独立阅读。",
+      "quote": "不过整体还是有趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 430.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 469.542
+      }
+    },
+    {
+      "title": "饕餮魔法",
+      "author": "西尾维新",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "铺垫冗长，诡计过于简单，严重依赖前四作。",
+      "quote": "那建议直接翻到320页之后阅读浓缩100页左右使用",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 477.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 494.598
+      }
+    },
+    {
+      "title": "死于精神控制",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7分",
+      "reason": "题材新颖，写实手法使离奇故事可信，富有想象力。",
+      "quote": "七分的一个国推作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 519.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 519.974
+      }
+    },
+    {
+      "title": "然后，化成海上的泡沫",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "短小易读，推理成分少，主要推荐社会派爱好者和作者粉丝。",
+      "quote": "你推荐喜欢社尾牌或者是夜间钟显死粉来读啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 535.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 547.942
+      }
+    },
+    {
+      "title": "绝叫",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为同作者作品比较，认为其水准明显更高。",
+      "quote": "跟绝窍也完全不是一个档次的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 547.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 547.942
+      }
+    },
+    {
+      "title": "我们都是孤独的",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "浪漫科幻作品，没有推理，不合个人口味。",
+      "quote": "没有推理，也不是我的菜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 568.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 568.806
+      }
+    },
+    {
+      "title": "最后的祈祷",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "赎罪与原谅的主题处理出色，适合社会派爱好者。",
+      "quote": "写的很好的一本，这本也可以推荐一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 576.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 601.382
+      }
+    }
+  ]
+}

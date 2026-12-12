@@ -1,0 +1,758 @@
+{
+  "bvid": "BV13u4m1g7yc",
+  "title": "三月推理开箱～法医秦明特辑（特点、系列介绍）",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-03-11",
+  "pubdate": 1710146833,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 774,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "法医之书",
+      "author": "秦明",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱翻阅，喜欢百科式内容及清晰的分类。",
+      "quote": "这种稍微有点百科性质的，我是比较愿意看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 24.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 105.062
+      }
+    },
+    {
+      "title": "逝者之书",
+      "author": "秦明",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为《法医之书》的前作提及，计划阅读。",
+      "quote": "那本书有机会我也要看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 62.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 69.222
+      }
+    },
+    {
+      "title": "白卷",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍法医秦明众生卷第四册。",
+      "quote": "它是众生卷的第四季，也是最新出的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 176.902
+      }
+    },
+    {
+      "title": "尸语者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为前三册文笔不成熟，过于直白。",
+      "quote": "太直白了，这完全不像是在写小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 209.574
+      }
+    },
+    {
+      "title": "无声的证词",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为前三册文笔不成熟，过于直白。",
+      "quote": "太直白了，这完全不像是在写小说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 209.574
+      }
+    },
+    {
+      "title": "第十一根手指",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为前三册文笔不成熟，可能引起阅读不适。",
+      "quote": "大家看的时候可能会有些不适",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 201.094
+      }
+    },
+    {
+      "title": "清道夫",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为万象卷后三册的文笔相对有所改善。",
+      "quote": "到后期清道福幸存者开笔者这三本相对来说好一些了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 218.886
+      }
+    },
+    {
+      "title": "幸存者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为万象卷后三册的文笔相对有所改善。",
+      "quote": "到后期清道福幸存者开笔者这三本相对来说好一些了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 218.886
+      }
+    },
+    {
+      "title": "偷窥者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为万象卷后三册的文笔相对有所改善。",
+      "quote": "到后期清道福幸存者开笔者这三本相对来说好一些了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 190.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 218.886
+      }
+    },
+    {
+      "title": "天谴者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "法医细节真实有趣，文笔进步明显，但人物塑造有硬伤。",
+      "quote": "这种真实感是最最吸引我的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 231.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 330.95
+      }
+    },
+    {
+      "title": "遗忘者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "法医细节真实有趣，文笔进步明显，但人物塑造有硬伤。",
+      "quote": "他书里面的一些细节是完全让人想不到的，切入点也非常的有趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 231.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 296.006
+      }
+    },
+    {
+      "title": "玩偶",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍众生卷第三册，尚未阅读。",
+      "quote": "玩偶玩偶我还没看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 245.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 245.478
+      }
+    },
+    {
+      "title": "蝼蚁之塔",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍众生卷计划中的第五册。",
+      "quote": "蝼椅之塔",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 254.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 254.918
+      }
+    },
+    {
+      "title": "女佣异闻",
+      "author": "乙一",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍读客新出的短篇集。",
+      "quote": "女佣译文。嗯，这本书也是一个短篇集",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 423.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 423.27
+      }
+    },
+    {
+      "title": "这一切纯属偶然",
+      "author": "伊坂幸太郎",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为读客新书开箱，仅点评封面。",
+      "quote": "一版新太郎的一个新书，这一切纯属偶然",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 423.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 423.27
+      }
+    },
+    {
+      "title": "第三时效",
+      "author": "横山秀夫",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "评价非常好，强烈建议读者入手。",
+      "quote": "所有的小伙伴都应该冲一下啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 442.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 449.51
+      }
+    },
+    {
+      "title": "心案推理师",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "经其他读者推荐购入，尚未读过该作者的作品。",
+      "quote": "也是被小伙伴安利的，我就买一本试试看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 454.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 454.502
+      }
+    },
+    {
+      "title": "恶行",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "一直想入手的律师实录，获赠及抽奖共得到两本。",
+      "quote": "这本恶行其实是一直我很想要的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 739.622
+      }
+    },
+    {
+      "title": "第十三种人格的恐怖",
+      "author": "贵志祐介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "已读电子版，认为不好看，明确不推荐。",
+      "quote": "这款其不是很好看，不推荐大家看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 486.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 499.494
+      }
+    },
+    {
+      "title": "失去的过去与未来的犯罪",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为小林泰三的新书开箱。",
+      "quote": "新书，失去的过去与未来的犯罪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 509.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 509.542
+      }
+    },
+    {
+      "title": "动机之后只剩沉默",
+      "author": "西泽保彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为补齐西泽保彦作品收藏而购入。",
+      "quote": "然后我发现我还少两本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 527.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 527.174
+      }
+    },
+    {
+      "title": "香代草叶青",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前推荐过旧版，非常喜欢，又购入新版收藏。",
+      "quote": "之前老板我就推荐过的，我特别特别喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 549.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 553.51
+      }
+    },
+    {
+      "title": "宝剑八",
+      "author": "约翰·狄克森·卡尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为分摊运费而凑单购入。",
+      "quote": "保健吧是凑单的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 564.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 564.294
+      }
+    },
+    {
+      "title": "小生物语",
+      "author": "乙一",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "低价凑单购入，提及库存书的品相。",
+      "quote": "像宝健斑和小生物语这两本都是8块钱",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 573.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 573.99
+      }
+    },
+    {
+      "title": "光媒之花",
+      "author": "道尾秀介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示道尾秀介的作品。",
+      "quote": "机会到尾的光美之花",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 583.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 583.654
+      }
+    },
+    {
+      "title": "异邦人",
+      "author": "西泽保彦",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为补齐西泽保彦作品收藏而购入的另一本。",
+      "quote": "我说的少的另外一本一一帮人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 587.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 587.142
+      }
+    },
+    {
+      "title": "铜钟案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "《大唐狄公案》第一辑到货，计划阅读并比较译本。",
+      "quote": "然后这次配到了呃同中案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 629.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 629.51
+      }
+    },
+    {
+      "title": "铁钉案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示《大唐狄公案》第一辑中的单本。",
+      "quote": "这个是铁钉啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 636.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 636.806
+      }
+    },
+    {
+      "title": "迷宫案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢这套书的外观，尚未开始阅读。",
+      "quote": "这真好看，越看越喜欢，又是迷宫啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 638.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 638.438
+      }
+    },
+    {
+      "title": "湖滨案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示《大唐狄公案》第一辑中的单本。",
+      "quote": "这个是湖斌",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 643.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 643.366
+      }
+    },
+    {
+      "title": "黄金案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示《大唐狄公案》第一辑中的单本。",
+      "quote": "这个是黄金",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 646.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 646.022
+      }
+    },
+    {
+      "title": "法医追凶",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "书店老板赠送的美国作者作品。",
+      "quote": "这个法医追凶",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 699.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 699.27
+      }
+    },
+    {
+      "title": "一个杀手的自白",
+      "author": "斯蒂芬·金",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "获赠时提及作品有名，平时较少读斯蒂芬·金。",
+      "quote": "一个杀手的自白挺5名的，但是我不太看斯蒂芬新",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 708.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 708.294
+      }
+    },
+    {
+      "title": "守夜者1：罪案终结者的觉醒",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "希望收齐系列，书店只有第一册可赠送。",
+      "quote": "我想凑点守夜者，可惜他们家只有一",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 708.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 708.294
+      }
+    },
+    {
+      "title": "非随机犯罪",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "获赠第一册，提及口碑一般，未给出个人评价。",
+      "quote": "他们家也是只有一，这口碑不是很好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 721.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 721.254
+      }
+    },
+    {
+      "title": "非随机犯罪2",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍系列时提及第二册，书店没有该册。",
+      "quote": "非随机犯罪，这个也是有一和2",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 721.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 721.254
+      }
+    },
+    {
+      "title": "百鬼夜行",
+      "author": "鸟山石燕",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示喜欢，意外收到这本赠书。",
+      "quote": "这一本是我喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 731.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 730.406
+      }
+    },
+    {
+      "title": "妄想症调查报告",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍获赠的国产推理作品。",
+      "quote": "这本叫妄想症调查报告，是个国推",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 751.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 751.494
+      }
+    },
+    {
+      "title": "鸟人计划",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "获赠作品，表示自己不会主动花钱购买。",
+      "quote": "不是白给的话，我就不会自己花钱买了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 751.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 758.342
+      }
+    }
+  ]
+}

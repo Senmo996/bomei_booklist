@@ -1,0 +1,36 @@
+{
+  "bvid": "BV1LkH7e9E5V",
+  "title": "全程高能反转！不到最后一刻都猜不到的凶手",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-08-31",
+  "pubdate": 1725034040,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 282,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "目击证人",
+      "author": "林伍德·巴克利",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "人物塑造出色，多线叙事严密，反转密集，情感动人。",
+      "quote": "这本书真的非常好看，推荐所有的小伙伴都入手看一看。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 7.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 268.358
+      }
+    }
+  ]
+}

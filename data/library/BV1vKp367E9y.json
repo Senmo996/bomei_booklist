@@ -1,0 +1,473 @@
+{
+  "bvid": "BV1vKp367E9y",
+  "title": "开箱地狱｜超多推理小说开箱！溢出桌面",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-10-10",
+  "pubdate": 1791625494,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 661,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "读心谜咒",
+      "author": "约翰·弗登",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "古典本格与现代刑侦结合的设定令她期待。",
+      "quote": "所以我还是蛮期待的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 15.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 55.782
+      }
+    },
+    {
+      "title": "让魔鬼沉睡",
+      "author": "约翰·弗登",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示侦探格尼系列，提到篇幅较厚。",
+      "quote": "然后是让魔鬼沉睡",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 15.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 15.206
+      }
+    },
+    {
+      "title": "闭上你的双眼",
+      "author": "约翰·弗登",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示侦探格尼系列，提到篇幅较厚。",
+      "quote": "最后是闭上你的双眼",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 15.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 15.206
+      }
+    },
+    {
+      "title": "怪奇物语：疑影重重",
+      "author": "格温达·邦德",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示怪奇物语官方小说套装的第一本。",
+      "quote": "一共是四本这个疑影重重",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 86.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 86.726
+      }
+    },
+    {
+      "title": "怪奇物语：城镇边缘的黑暗",
+      "author": "亚当·克里斯托弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "硬汉侦探搭配连环命案，建议推理读者优先看。",
+      "quote": "大家比较喜欢悬疑推理的，可以直接先看这两本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 99.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 149.094
+      }
+    },
+    {
+      "title": "怪奇物语：伊卡洛斯的飞行",
+      "author": "凯特琳·施耐德汉",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示怪奇物语官方小说套装的第三本。",
+      "quote": "这个是伊卡洛斯的飞行",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 106.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 106.534
+      }
+    },
+    {
+      "title": "怪奇物语：不归之路",
+      "author": "凯特·爱丽丝·马歇尔",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "灾后悬疑与双女主探案，建议推理读者优先看。",
+      "quote": "大家比较喜欢悬疑推理的，可以直接先看这两本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 110.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 149.094
+      }
+    },
+    {
+      "title": "无暇赴死",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍首发签售及收录的四篇作品，尚无读后评价。",
+      "quote": "咱们10月10号首发的无暇父死",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 155.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 155.558
+      }
+    },
+    {
+      "title": "谋杀前夜",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "阅读时非常惊艳，曾列七月月度复盘榜首。",
+      "quote": "去年的谋杀前夜也应该是我7月的月度复盘的榜首作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 155.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 169.734
+      }
+    },
+    {
+      "title": "凶手就在聊天记录中",
+      "author": "贾妮丝·哈利特",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "人物关系和信息差极难梳理，提醒畏难读者谨慎。",
+      "quote": "大家不喜欢读阅读难度超级大的这一本书还是要谨慎",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 207.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 263.014
+      }
+    },
+    {
+      "title": "14号推理当铺",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前提过的书已经到货。",
+      "quote": "还有之前我说的一本14号退给当铺也到了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 276.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 276.838
+      }
+    },
+    {
+      "title": "间谍先生：暗杀名单",
+      "author": "弗雷德里克·福赛斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱提及间谍先生系列中的单册。",
+      "quote": "这个间谍先生暗杀名单",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 286.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 286.022
+      }
+    },
+    {
+      "title": "谋杀喜剧13人",
+      "author": "芦边拓",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的芦边拓作品。",
+      "quote": "我之前看过谋杀喜剧13人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 296.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 296.102
+      }
+    },
+    {
+      "title": "大某城",
+      "author": "芦边拓",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾芦边拓旧作时明确表示超级喜欢。",
+      "quote": "然后大某城我是超级喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 296.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 296.102
+      }
+    },
+    {
+      "title": "奇谭贩卖店",
+      "author": "芦边拓",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示幻想短篇集分册，认可轻薄便携的设计。",
+      "quote": "这一本叫做奇谈贩卖店",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 321.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 321.638
+      }
+    },
+    {
+      "title": "乐谱与旅行的男人",
+      "author": "芦边拓",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示幻想短篇集分册，认为适合通勤阅读。",
+      "quote": "然后这一本乐谱与旅行的男人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 325.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 325.286
+      }
+    },
+    {
+      "title": "叔叔的旅行箱幻灯小剧场",
+      "author": "芦边拓",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听说该册口碑最好，尚未给出本人读后评价。",
+      "quote": "我听说这一套书理口碑最好的应该是这个舒叔的旅行箱",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 325.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 348.134
+      }
+    },
+    {
+      "title": "求世记录",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "订购两套浙大社刊，分别用于自留和漂流。",
+      "quote": "是我订的一套遮大的设刊求世记录",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 367.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 367.622
+      }
+    },
+    {
+      "title": "豺狼的日子",
+      "author": "弗雷德里克·福赛斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱谍战小说套装，未单独评价本书。",
+      "quote": "就是这一套豺狼的日子",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 394.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 394.502
+      }
+    },
+    {
+      "title": "复仇者",
+      "author": "弗雷德里克·福赛斯",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "朋友强烈推荐该书，促使她购入整套。",
+      "quote": "这一套书中有一个复仇者超级好看哦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 409.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 409.542
+      }
+    },
+    {
+      "title": "三幕悲剧",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "重新购买感兴趣的阿加莎图像小说。",
+      "quote": "我应该是订了一本三目悲剧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 427.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 427.622
+      }
+    },
+    {
+      "title": "死亡约会",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "重新购买图像小说，开箱时发现订单少发。",
+      "quote": "然后两本死亡约会",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 427.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 427.622
+      }
+    },
+    {
+      "title": "包拯局",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到朋友赠送的亲签套装，准备放入扭蛋池。",
+      "quote": "小伙伴投喂我的一套包拯局的亲签",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 465.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 465.542
+      }
+    },
+    {
+      "title": "花火20周年纪念刊",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购买二十周年纪念刊，回忆中学时期的阅读经历。",
+      "quote": "然后我现在就看到他出了1个20年周年纪念刊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 608.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 608.102
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "bvid": "BV1YJZrYWEah",
+  "title": "雨穴超进化！今年最值得期待的推理小说他来了！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-03-30",
+  "pubdate": 1743340905,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 510,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "怪屋谜案",
+      "author": "雨穴",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "个人不太看好，认为水平远逊于第二部。",
+      "quote": "那个怪物棉我个人不是特别特别的看好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 14.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 30.118
+      }
+    },
+    {
+      "title": "怪画谜案",
+      "author": "雨穴",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾雨穴前作，表示这本书带来了新的冲击。",
+      "quote": "那怪化棉已经让他给了我一个新的冲击",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 14.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 30.118
+      }
+    },
+    {
+      "title": "怪屋谜案2",
+      "author": "雨穴",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "四星（7.8到8分）",
+      "reason": "平面图运用巧妙，逻辑推演精彩，悬念密集，阅读体验极佳。",
+      "quote": "这本书建议所有的伙伴都冲",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 14.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 492.294
+      }
+    }
+  ]
+}

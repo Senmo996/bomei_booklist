@@ -1,0 +1,378 @@
+{
+  "bvid": "BV1uZ2uBtEfT",
+  "title": "10月复盘｜请查收这份恐怖推理书单～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-11-07",
+  "pubdate": 1762523039,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 475,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "作者不详",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "恐怖与本格推理结合出色，全书核心诡计精彩。",
+      "quote": "非常优秀的一篇恐怖和西本格结合的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 9.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 63.782
+      }
+    },
+    {
+      "title": "第八个侦探",
+      "author": "亚历克斯·帕韦西",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "古典本格趣味十足，阅读中的猜测也被巧妙利用。",
+      "quote": "古典本格万岁，读的超级开心的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 72.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 85.318
+      }
+    },
+    {
+      "title": "狂气之瞳",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "设定富有想象力，文笔流畅，双重解答表现不错。",
+      "quote": "很有想象力的设定系推理作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 120.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 120.262
+      }
+    },
+    {
+      "title": "所有玩诡的人",
+      "author": "时晨",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "推理圈八卦生动有趣，令人感同身受，笑中带泪。",
+      "quote": "每一个看推理小说的人都应该看的一本八卦指南",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 152.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 152.358
+      }
+    },
+    {
+      "title": "跳舞的小丑",
+      "author": "北山猛邦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望的作品，同名篇雷人，仅部分短篇尚可。",
+      "quote": "最最失望的作品就是这一本北山梦妈的跳舞的小丑",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 191.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 191.302
+      }
+    },
+    {
+      "title": "余生皆假期",
+      "author": "伊坂幸太郎",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "七分",
+      "reason": "不太喜欢这种伊坂风格，碎片化阅读也影响了体验。",
+      "quote": "依旧是我不太喜欢的这一种一版的风格七分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 237.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 239.014
+      }
+    },
+    {
+      "title": "粗糙且含糊不清的怪盗预告信",
+      "author": "仓知淳",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "故事讲得很差，浪费好点子，但第二篇解答巧妙。",
+      "quote": "故事讲的是一塌糊涂，白瞎了这么好的点子",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 249.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 253.574
+      }
+    },
+    {
+      "title": "轻知读",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "七分",
+      "reason": "书信体结尾反转有惊喜，解答普通，武侠关联较弱。",
+      "quote": "最后的反转是有惊喜的，产生反转的原因是比较有趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 273.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 273.638
+      }
+    },
+    {
+      "title": "箱庭图书馆",
+      "author": "乙一",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "改编粉丝创意的选材有趣，尤其喜欢《白色足迹》。",
+      "quote": "这本的选材很有趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 291.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 291.206
+      }
+    },
+    {
+      "title": "全员名侦探",
+      "author": "大山诚一郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为是作者简体出版作品中最差的一本。",
+      "quote": "大山陈一郎简体中最差的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 311.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.558
+      }
+    },
+    {
+      "title": "三体1（图像小说）",
+      "author": "刘慈欣",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "适合科幻入门，读后直接购入整套原著小说。",
+      "quote": "图像小说版本它很适合我这种科幻小白",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 324.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 324.614
+      }
+    },
+    {
+      "title": "从密室里救出黑猫的方法",
+      "author": "北山猛邦",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "三部曲中表现最好，多数短篇有趣，叙述代入感强。",
+      "quote": "如果想要选一本的话，就要选这个",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 340.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 340.454
+      }
+    },
+    {
+      "title": "天空之船",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "首篇表现尚可，后续篇目评价很差。",
+      "quote": "表现是尚可的，但是后面依旧是没眼看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 365.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 370.086
+      }
+    },
+    {
+      "title": "忌馆",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "虽有惊吓效果，但除此之外没有喜欢的地方。",
+      "quote": "除了我确实被吓了一跳之外，没有任何我喜欢的点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 380.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 382.214
+      }
+    },
+    {
+      "title": "十字街杀局",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及其改编自《兰亭序十字街记》，引出原作。",
+      "quote": "十字街杀菊那一本作品，是根据这个兰亭序十字街记",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 388.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 388.614
+      }
+    },
+    {
+      "title": "兰亭序十字街记",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "古风逻辑流融入志怪元素，易读且逻辑经得起推敲。",
+      "quote": "喜欢罗辑溜的小伙伴可以放心的去尝试一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 388.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 410.278
+      }
+    },
+    {
+      "title": "八仙汤",
+      "author": "鬼马星",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽有浓重的八卦和言情味，却很合个人阅读喜好。",
+      "quote": "但是我真的还挺喜欢看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 416.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 416.966
+      }
+    },
+    {
+      "title": "风的预谋",
+      "author": "鬼马星",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读完《八仙汤》后已开始阅读的系列第二本。",
+      "quote": "已经开始看第二本风的预谋了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 416.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 416.966
+      }
+    },
+    {
+      "title": "此刻禁止生还",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "节奏快、氛围好，尚未完结，等待后续解答再评价。",
+      "quote": "得等到看完之后才知道有没有推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 434.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 449.222
+      }
+    }
+  ]
+}

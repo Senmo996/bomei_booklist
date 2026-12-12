@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "raw_title": "都是他的错",
+      "title_id": 3,
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "顶级",
+      "reason": "这期最看好的一本。易读、反转强，吸引力主要来自悬疑，而非逻辑推演。",
+      "evidence_id": 6,
+      "quote": "总体的评级我会给到一个顶级"
+    },
+    {
+      "raw_title": "毒心迷咒",
+      "title_id": 7,
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "顶级",
+      "reason": "古典本格结合现代刑侦，剧情紧凑，感情线分寸恰当。",
+      "evidence_id": 9,
+      "quote": "总体上还是可以达到一个顶级"
+    },
+    {
+      "raw_title": "傀儡杀溢",
+      "title_id": 11,
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "人上人",
+      "reason": "读起来轻松，结尾的抉择有看点，反转和推理并非强项。",
+      "evidence_id": 12,
+      "quote": "我觉得这本书还是可以值得一看的"
+    },
+    {
+      "raw_title": "凶手就在聊天记录中",
+      "title_id": 14,
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "NPC",
+      "reason": "推理性强，但人物多，梳理邮件中的信息差很费力。她认为喜欢这种形式的读者可能很享受。",
+      "evidence_id": 20,
+      "quote": "可能喜欢这个风格的人会很喜欢，但是我不喜欢这个风格"
+    },
+    {
+      "raw_title": "植物学家的质疑",
+      "title_id": 21,
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "？",
+      "reason": "反转冲击大，但对解答和推理性有保留；04:58 的画面总评为问号，未明确劝退。",
+      "evidence_id": 24,
+      "quote": "他推理性。如果你说他有的话，嗯，总之它不是一个古典本格的一个作品"
+    }
+  ]
+}

@@ -1,0 +1,1100 @@
+{
+  "bvid": "BV1af421m799",
+  "title": "挑战：一口气拆75本推理小说！五一回家门推不开了",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-05-11",
+  "pubdate": 1715423592,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 871,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "蓝色骇客",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍迪弗最有名的作品，自己已有收藏。",
+      "quote": "他最有名的书肯定是蓝色骇客",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 32.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 39.942
+      }
+    },
+    {
+      "title": "人骨拼图",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍迪弗的代表作，本次套装未收录。",
+      "quote": "蓝色骇客呃，人骨拼图",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 32.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 32.262
+      }
+    },
+    {
+      "title": "空椅子",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前已有收藏，本次套装未收录。",
+      "quote": "空椅子好像都不在这里面",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 39.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 39.942
+      }
+    },
+    {
+      "title": "冷月",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "曾因绝版价格高涨而专门单收。",
+      "quote": "当时冷月一本已经炒到了300块钱一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 61.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 64.326
+      }
+    },
+    {
+      "title": "消逝的人",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前已购买典藏版，本次随套装再次购入。",
+      "quote": "销售的人我应该买的是典藏版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 64.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 64.326
+      }
+    },
+    {
+      "title": "第十二张牌",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前已有收藏，本次介绍套装收录作品。",
+      "quote": "还有第12张牌",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 64.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 64.326
+      }
+    },
+    {
+      "title": "安葬时刻",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍林肯·莱姆系列套装单本。",
+      "quote": "安葬时刻。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 94.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 94.054
+      }
+    },
+    {
+      "title": "燃烧的电缆",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍林肯·莱姆系列套装单本。",
+      "quote": "燃烧的电缆。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 97.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 97.958
+      }
+    },
+    {
+      "title": "狙击手",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍林肯·莱姆系列套装单本。",
+      "quote": "狙击室。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 100.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 100.326
+      }
+    },
+    {
+      "title": "天使的号角",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍林肯·莱姆系列套装单本。",
+      "quote": "天使的号角。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 102.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 102.438
+      }
+    },
+    {
+      "title": "致命雕刻",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍林肯·莱姆系列套装单本。",
+      "quote": "致名雕刻。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 104.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 104.87
+      }
+    },
+    {
+      "title": "破窗",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍林肯·莱姆系列套装单本。",
+      "quote": "破窗。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 107.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 107.046
+      }
+    },
+    {
+      "title": "钢吻",
+      "author": "杰夫里·迪弗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍林肯·莱姆系列套装单本。",
+      "quote": "刚稳。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 109.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 109.766
+      }
+    },
+    {
+      "title": "三色猫探案·首席女高音",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示三色猫探案第二辑单本。",
+      "quote": "首席女高音心中海岸。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 203.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 203.398
+      }
+    },
+    {
+      "title": "三色猫探案·心中海岸",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示三色猫探案第二辑单本。",
+      "quote": "首席女高音心中海岸。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 203.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 203.398
+      }
+    },
+    {
+      "title": "三色猫探案·感伤之旅",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示三色猫探案第二辑单本。",
+      "quote": "感伤之旅。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 207.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 207.078
+      }
+    },
+    {
+      "title": "三色猫探案·游泳俱乐部",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示三色猫探案第二辑单本。",
+      "quote": "游泳俱乐部。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 209.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 209.606
+      }
+    },
+    {
+      "title": "三色猫探案·安息日",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示三色猫探案第二辑单本。",
+      "quote": "安息日。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 211.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 211.462
+      }
+    },
+    {
+      "title": "三色猫探案·黑将军",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示三色猫探案第二辑单本。",
+      "quote": "黑将军。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 212.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 212.71
+      }
+    },
+    {
+      "title": "三色猫探案·黄昏酒店",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示三色猫探案第二辑单本。",
+      "quote": "黄昏酒店。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 214.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 214.886
+      }
+    },
+    {
+      "title": "三色猫探案·离家出走",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示三色猫探案第二辑单本。",
+      "quote": "离家出出走，这一共是8本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 217.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 217.19
+      }
+    },
+    {
+      "title": "骸之爪",
+      "author": "道尾秀介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "较难收集，担心继续涨价而购入全新本。",
+      "quote": "所以没忍住，还是把它收了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 233.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 252.454
+      }
+    },
+    {
+      "title": "指接",
+      "author": "道尾秀介",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前低价收得的另一本难收作品。",
+      "quote": "指接。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 249.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 249.894
+      }
+    },
+    {
+      "title": "流星之绊",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "在东野作品中属中等水平，比较温情，可以读。",
+      "quote": "可以看的比较温情的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 268.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 278.63
+      }
+    },
+    {
+      "title": "三色猫探案·战争与和平",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补购三色猫探案第二辑缺少的两本之一。",
+      "quote": "战争与和平还有四舍五入",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 301.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 301.318
+      }
+    },
+    {
+      "title": "三色猫探案·四舍五入",
+      "author": "赤川次郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补购后集齐三色猫探案第二辑。",
+      "quote": "四舍五入。这下第二集是全啦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 301.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 301.318
+      }
+    },
+    {
+      "title": "求婚的密室",
+      "author": "笹泽左保",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢作者此前的作品，期待本书表现。",
+      "quote": "看看这本它完成的怎么样",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 313.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 323.142
+      }
+    },
+    {
+      "title": "溶于雾中",
+      "author": "笹泽左保",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾同作者旧作，明确表示超级喜欢。",
+      "quote": "啊，那本书我超级喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 317.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 320.614
+      }
+    },
+    {
+      "title": "联愁杀",
+      "author": "西泽保彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "在作者作品中水准不错，但没有达到预期。",
+      "quote": "没有我想的那么好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 351.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 365.606
+      }
+    },
+    {
+      "title": "岛和我们",
+      "author": "辻村深月",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补收辻村深月较难买到的作品。",
+      "quote": "这个也是我说不太好买的一本道和我们",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 372.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 382.47
+      }
+    },
+    {
+      "title": "太阳坐落之处",
+      "author": "辻村深月",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未收齐的作品，准备等促销时购买。",
+      "quote": "我还差两个，好像还有一个太阳坐落之处",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 373.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 373.414
+      }
+    },
+    {
+      "title": "单挑",
+      "author": "伊坂幸太郎",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为购物凑单用书购入。",
+      "quote": "单挑，这个应该是我凑单的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 392.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 392.966
+      }
+    },
+    {
+      "title": "那种可能性早已料及",
+      "author": "井上真伪",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示亲签版并检查签名。",
+      "quote": "他这个上面写了签名本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 419.558
+      },
+      "evidence": {
+        "page": 1,
+        "start": 433.926
+      }
+    },
+    {
+      "title": "13·67",
+      "author": "陈浩基",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "心中国推第一，去年榜单第一，特意购入台版。",
+      "quote": "他是我心中的国推number one",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 468.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 470.918
+      }
+    },
+    {
+      "title": "这里是中国",
+      "author": "星球研究所、中国青藏高原研究会",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "趁活动购入地理书礼盒，高度称赞装帧。",
+      "quote": "这套这里是中国呃特别特别的精美",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 584.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 610.406
+      }
+    },
+    {
+      "title": "2011年悬疑小说年度选",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "持续收藏年度选，但认为2014年以前的都不太好看。",
+      "quote": "其实从2014年之前的呃都不是特别的好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 622.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 636.134
+      }
+    },
+    {
+      "title": "2015年悬疑小说年度选",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "在二手书平台补收悬疑小说年度选。",
+      "quote": "然后下面还收到了1个2015年的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 636.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 636.134
+      }
+    },
+    {
+      "title": "起飞！柏林的指令",
+      "author": "佐佐木让",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍与此前提到的作品同属一个系列。",
+      "quote": "下面一本起飞柏林的指令",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 636.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 636.134
+      }
+    },
+    {
+      "title": "密使斯德哥尔摩",
+      "author": "佐佐木让",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前介绍过的同系列作品。",
+      "quote": "之前我有说过密史斯德哥尔摩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 636.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 636.134
+      }
+    },
+    {
+      "title": "献给谋杀的供物",
+      "author": "弇凡",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前对作者其他系列印象不佳，经朋友推荐尝试本书。",
+      "quote": "然后有伙伴推荐我试试看这一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 650.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 650.502
+      }
+    },
+    {
+      "title": "螺旋之底",
+      "author": "深木章子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐作者作品，提及本书口碑较差。",
+      "quote": "这本螺旋之底是他口碑最差的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 674.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 674.342
+      }
+    },
+    {
+      "title": "衣更月一族",
+      "author": "深木章子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的深木章子作品。",
+      "quote": "之前我有看过一更一月一族",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 674.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 674.342
+      }
+    },
+    {
+      "title": "欺瞒的动机",
+      "author": "深木章子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的深木章子作品。",
+      "quote": "清蛮的动机，鬼畜之家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 674.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 674.342
+      }
+    },
+    {
+      "title": "鬼畜之家",
+      "author": "深木章子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的深木章子作品。",
+      "quote": "清蛮的动机，鬼畜之家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 674.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 674.342
+      }
+    },
+    {
+      "title": "疾风号",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此次购买以补齐杀手系列收藏。",
+      "quote": "我缺这本疾风号，所以这次就把它收一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 693.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 693.286
+      }
+    },
+    {
+      "title": "瓢虫",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《疾风号》时提及的同系列作品，原音不清。",
+      "quote": "他跟孔七佳，还有杀手界",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 693.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 693.286
+      }
+    },
+    {
+      "title": "杀手界",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《疾风号》时提及同系列作品。",
+      "quote": "还有杀手界，他们三个是一套的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 693.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 693.286
+      }
+    },
+    {
+      "title": "掟上今日子的备忘录",
+      "author": "西尾维新",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套忘却侦探，设定推理兼有轻小说风格。",
+      "quote": "这一套也是比较推荐大家入的忘却侦探系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 735.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 771.174
+      }
+    },
+    {
+      "title": "掟上今日子的推荐文",
+      "author": "西尾维新",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套忘却侦探，设定推理兼有轻小说风格。",
+      "quote": "这一套也是比较推荐大家入的忘却侦探系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 744.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 771.174
+      }
+    },
+    {
+      "title": "掟上今日子的挑战状",
+      "author": "西尾维新",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套忘却侦探，设定推理兼有轻小说风格。",
+      "quote": "这一套也是比较推荐大家入的忘却侦探系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 748.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 771.174
+      }
+    },
+    {
+      "title": "掟上今日子的遗言书",
+      "author": "西尾维新",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套忘却侦探，设定推理兼有轻小说风格。",
+      "quote": "这一套也是比较推荐大家入的忘却侦探系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 748.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 771.174
+      }
+    },
+    {
+      "title": "掟上今日子的辞职信",
+      "author": "西尾维新",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套忘却侦探，设定推理兼有轻小说风格。",
+      "quote": "这一套也是比较推荐大家入的忘却侦探系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 753.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 771.174
+      }
+    },
+    {
+      "title": "掟上今日子的婚姻届",
+      "author": "西尾维新",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套忘却侦探，设定推理兼有轻小说风格。",
+      "quote": "这一套也是比较推荐大家入的忘却侦探系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 757.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 771.174
+      }
+    },
+    {
+      "title": "掟上今日子的家计簿",
+      "author": "西尾维新",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套忘却侦探，设定推理兼有轻小说风格。",
+      "quote": "这一套也是比较推荐大家入的忘却侦探系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 760.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 771.174
+      }
+    },
+    {
+      "title": "掟上今日子的旅行记",
+      "author": "西尾维新",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套忘却侦探，设定推理兼有轻小说风格。",
+      "quote": "这一套也是比较推荐大家入的忘却侦探系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 763.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 771.174
+      }
+    },
+    {
+      "title": "掟上今日子的色卡本",
+      "author": "西尾维新",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套忘却侦探，设定推理兼有轻小说风格。",
+      "quote": "这一套也是比较推荐大家入的忘却侦探系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 766.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 771.174
+      }
+    },
+    {
+      "title": "密室王国",
+      "author": "柄刀一",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补充开箱，展示长沙朋友代购的上下册亲签版。",
+      "quote": "我在长沙的闺蜜帮我请到的一套密食王国的新签",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 791.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 791.494
+      }
+    }
+  ]
+}

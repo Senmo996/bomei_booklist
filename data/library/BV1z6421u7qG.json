@@ -1,0 +1,112 @@
+{
+  "bvid": "BV1z6421u7qG",
+  "title": "看看我都选了什么书回家过年～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-02-08",
+  "pubdate": 1707323850,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 56,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "奶不狂",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为过年带回家的书提及，称是作者最有名的一本。",
+      "quote": "爱德年糕最有名的一本奶不狂",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 23.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 23.846
+      }
+    },
+    {
+      "title": "外科医生",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列入过年带回家的书单。",
+      "quote": "外科医生一本学徒",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 27.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 27.91
+      }
+    },
+    {
+      "title": "学徒",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《外科医生》一同列入返乡书单。",
+      "quote": "外科医生一本学徒",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 27.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 27.91
+      }
+    },
+    {
+      "title": "必须找到阿历克斯",
+      "author": "皮耶尔·勒迈特",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列入过年带回家的书单。",
+      "quote": "必须找到阿利克斯",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 27.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 27.91
+      }
+    },
+    {
+      "title": "网内人",
+      "author": "陈浩基",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及陈浩基有国内简体版的作品，作为返乡选书。",
+      "quote": "有翻有国内简体版的最后一本马的银",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 40.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 40.518
+      }
+    }
+  ]
+}

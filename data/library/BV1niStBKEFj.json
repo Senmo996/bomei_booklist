@@ -1,0 +1,530 @@
+{
+  "bvid": "BV1niStBKEFj",
+  "title": "一个月读了19本推理小说。快来判断是不是真的～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-12-03",
+  "pubdate": 1764704724,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 611,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "世界尽头最后的谋杀案",
+      "author": "斯图尔特·特顿",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "末日设定新奇，世界观与反乌托邦内核引人入胜",
+      "quote": "这本书我是非常非常推荐大家去读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 23.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 82.342
+      }
+    },
+    {
+      "title": "伊芙琳的七次死亡",
+      "author": "斯图尔特·特顿",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍同一作者此前的设定系作品",
+      "quote": "他之前还出过一个伊芙琳的7次死亡",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 82.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 82.342
+      }
+    },
+    {
+      "title": "永劫馆超连续杀人事件",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "无限流结合暴风雪山庄，逻辑烧脑且好读",
+      "quote": "这是一本被封面的美貌掩盖了实力的佳作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 97.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 97.99
+      }
+    },
+    {
+      "title": "我是幸存者吗",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "梨泰院踩踏事件的后续记录令人感动，适合幸存者阅读",
+      "quote": "可以推荐他来读这本书进行自救",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 118.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 144.454
+      }
+    },
+    {
+      "title": "当世界摇晃时：心理急救简易指南",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "随书附赠的心理急救指南，可供灾难幸存者自救",
+      "quote": "可以推荐他来读这本书进行自救",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 131.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 144.454
+      }
+    },
+    {
+      "title": "被杀死的真理子",
+      "author": "今村昌弘",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "巧妙利用本格推理的阅读惯性，带来强烈惊喜",
+      "quote": "但是我真的超超超级喜欢这本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 163.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.366
+      }
+    },
+    {
+      "title": "限时七日的委托",
+      "author": "方丈贵惠",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "调侃比较今村昌弘与方丈贵惠时提及",
+      "quote": "之前出了限时期日的委托嘛",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 191.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 191.846
+      }
+    },
+    {
+      "title": "风的预谋",
+      "author": "鬼马星",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "篇幅冗长，情节混乱，主角团人设崩坏",
+      "quote": "这个是完全不推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 236.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 253.382
+      }
+    },
+    {
+      "title": "黄粱一梦",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "恐怖与搞笑结合得好，百余页番外略显多余",
+      "quote": "除掉番外之外，我还是挺喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 253.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 270.054
+      }
+    },
+    {
+      "title": "无人之家",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍由尸体引出多年家庭往事的故事",
+      "quote": "无人之家，这是一篇原生家庭的文",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 281.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 281.03
+      }
+    },
+    {
+      "title": "逃不出去的苹果",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "前期慢热，后期渐入佳境，多处反转有伏笔",
+      "quote": "原生家庭的正确打开方式这一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 292.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 292.774
+      }
+    },
+    {
+      "title": "绑架游戏",
+      "author": "东野圭吾",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "故事意外好看，认为作品被低估，设定系标签不当",
+      "quote": "绑架游戏这个意外的好看，东野被低估的一部作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 308.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 308.038
+      }
+    },
+    {
+      "title": "觅时侦查组：命运突然交换",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "85分",
+      "reason": "系列收官保持快节奏，水准与首作不相上下",
+      "quote": "我觉得作为收术来说，可以打85分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 358.182
+      }
+    },
+    {
+      "title": "半仙探案书",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "古风单元探案反转丰富，动机设计尤其亮眼",
+      "quote": "反转比较多，最亮眼的是动机部分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 369.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 369.702
+      }
+    },
+    {
+      "title": "吉祥纹莲花楼",
+      "author": "藤萍",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比古风单元剧式探案模式",
+      "quote": "类似莲花楼单元剧的探案模式",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 369.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 369.702
+      }
+    },
+    {
+      "title": "明智恭介的遗案",
+      "author": "今村昌弘",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "虽有感情分，整体日常推理过于平淡",
+      "quote": "有感情分，但还是不怎么好看，平淡如空气的日常推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 395.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 395.462
+      }
+    },
+    {
+      "title": "异乡人",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "前期冗长且转场杂乱，后期反转与情感打动人心",
+      "quote": "这是今年我看过的为数不多打动我的国产社会派作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 409.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 451.398
+      }
+    },
+    {
+      "title": "洛丽塔原型",
+      "author": "莎拉·温曼",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "探讨真实绑架案与经典小说的关联，对书中结论存疑",
+      "quote": "没办法完全相信书中所述",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 460.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 482.918
+      }
+    },
+    {
+      "title": "洛丽塔",
+      "author": "弗拉基米尔·纳博科夫",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍纪实作品所探讨的经典小说及其创作原型",
+      "quote": "他启发了那布科夫创作了经典小说洛丽塔",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 463.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 463.206
+      }
+    },
+    {
+      "title": "嫌疑人来喝下午茶",
+      "author": "杰西·苏坦托",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "人物孤独而温暖，茶馆主人讨喜，推理性较弱",
+      "quote": "我是又气又爱，这小老太太咋这么愁人呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 491.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 503.878
+      }
+    },
+    {
+      "title": "饭桌追凶",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于比较《嫌疑人来喝下午茶》的风格",
+      "quote": "这本跟饭桌追凶完全没有一丝相似之处",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 491.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 491.078
+      }
+    },
+    {
+      "title": "照耀浅海之星",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "推理成分弱，连作短篇之间缺少串联",
+      "quote": "这个我不是特别喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 522.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 522.534
+      }
+    },
+    {
+      "title": "大限将至",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "叙述风格合胃口，邻居形象鲜明，阅读流畅",
+      "quote": "超级丝滑的一本，这本也还是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 537.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 537.926
+      }
+    },
+    {
+      "title": "虚拟的真凶",
+      "author": "理查德·奥斯曼",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "逃亡破案穿插搞笑，但节奏依旧过慢",
+      "quote": "这本完全不是我的菜，我不是很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 558.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 558.182
+      }
+    },
+    {
+      "title": "周四推理俱乐部",
+      "author": "理查德·奥斯曼",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《虚拟的真凶》的慢节奏",
+      "quote": "这本延续了周四推理俱乐部的慢节奏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 558.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 558.182
+      }
+    },
+    {
+      "title": "炼金术士的密室",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "设定系结合三重密室，完成度比预期好",
+      "quote": "出乎意料的完成的还算不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 573.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 573.094
+      }
+    },
+    {
+      "title": "炼金术士的消失",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因续作口碑好而期待，尚未读完，留待下月复盘",
+      "quote": "就剩了一点点，所以留到下个月吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 573.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 591.494
+      }
+    }
+  ]
+}

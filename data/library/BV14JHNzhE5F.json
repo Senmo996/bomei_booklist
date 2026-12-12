@@ -1,0 +1,606 @@
+{
+  "bvid": "BV14JHNzhE5F",
+  "title": "9月推理小说复盘！我的年度之书出现了～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-10-02",
+  "pubdate": 1759403585,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 967,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "龙纹身的女孩",
+      "author": "斯蒂格·拉森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "开篇冗长，独立案件一般，但推荐耐心读完整套。",
+      "quote": "这套书绝对值得大家耐下心来阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 106.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 313.286
+      }
+    },
+    {
+      "title": "玩火的女孩",
+      "author": "斯蒂格·拉森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "故事渐入佳境，多线交织，情节越来越精彩。",
+      "quote": "使得情节越到后面越紧张，越精彩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 161.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 224.614
+      }
+    },
+    {
+      "title": "捅马蜂窝的女孩",
+      "author": "斯蒂格·拉森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "三部曲中最精彩的一本，对抗精彩，议题深入。",
+      "quote": "我就确信他可以拿到我的五星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 253.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 268.966
+      }
+    },
+    {
+      "title": "模仿的杀意",
+      "author": "中町信",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "古朴扎实，双线叙事巧妙，叙述性诡计完成度极高。",
+      "quote": "这个蓄鬼完成质量非常的高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 348.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 404.966
+      }
+    },
+    {
+      "title": "第三年了",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读过此书后对《模仿的杀意》产生兴趣。",
+      "quote": "这本书是我在读过第三年了之后",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 348.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 348.006
+      }
+    },
+    {
+      "title": "占星术杀人魔法",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为比较《模仿的杀意》创作年代的例子。",
+      "quote": "到填写占心术之前",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 363.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 363.942
+      }
+    },
+    {
+      "title": "天启的杀意",
+      "author": "中町信",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "叙述性诡计有新意，动机加分，但稍逊于《模仿的杀意》。",
+      "quote": "这是一位老作家写的很有新意的虚鬼，动机可以加分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 413.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 426.406
+      }
+    },
+    {
+      "title": "空白的杀意",
+      "author": "中町信",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及同系列尚未阅读的作品。",
+      "quote": "空白的沙溢和三木的沙意，我还没来得及看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 413.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 413.926
+      }
+    },
+    {
+      "title": "三幕的杀意",
+      "author": "中町信",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及同系列尚未阅读的作品。",
+      "quote": "三木的沙意，我还没来得及看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 413.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 413.926
+      }
+    },
+    {
+      "title": "777",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最大惊喜，幽默荒诞，反转出人意料。",
+      "quote": "我非常喜欢这本啼笑皆非，很幽默，疯狂乱杀的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 442.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 442.374
+      }
+    },
+    {
+      "title": "杀手界",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，情节无聊，实体书气味也令人不适。",
+      "quote": "身体和精神的双重打击差评，非常差评",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 489.35
+      }
+    },
+    {
+      "title": "螳螂",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "此前读过但不太喜欢，一度搁置了整个系列。",
+      "quote": "我看了孔其家不咋喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 472.326
+      }
+    },
+    {
+      "title": "疾风号",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "节奏很好，评价略高于另外两部系列作品。",
+      "quote": "它的节奏是很好的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 472.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 808.55
+      }
+    },
+    {
+      "title": "重温",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "系列收束能够自圆其说，但中规中矩，缺乏亮点。",
+      "quote": "中规中矩没有什么亮点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 514.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 514.886
+      }
+    },
+    {
+      "title": "美女",
+      "author": "连城三纪彦",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作者中上水准的作品，但反复的出轨题材令人疲惫。",
+      "quote": "这是连城三金艳中上水准的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 532.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 532.326
+      }
+    },
+    {
+      "title": "草花",
+      "author": "连城三纪彦",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "评价《美女》时提及，认为此作更出色。",
+      "quote": "它不如草花和鼠",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 532.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 532.326
+      }
+    },
+    {
+      "title": "鼠",
+      "author": "连城三纪彦",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "评价《美女》时提及，认为此作更出色。",
+      "quote": "它不如草花和鼠",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 532.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 532.326
+      }
+    },
+    {
+      "title": "黑珍珠",
+      "author": "连城三纪彦",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为比较对象，认为《美女》比此作好很多。",
+      "quote": "比前一阵子出的黑珍珠要好很多",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 532.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 532.326
+      }
+    },
+    {
+      "title": "凶手何时来访",
+      "author": "张小猫",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "行文流畅，悬疑轻松好玩，但推理存在不严谨之处。",
+      "quote": "解答虽然不惊喜，但是能扎扎实实的自圆其说",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 544.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 604.678
+      }
+    },
+    {
+      "title": "拍卖时间的人",
+      "author": "张小猫",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "设定开始混乱，完成度不及第一部，须按顺序阅读。",
+      "quote": "我个人觉得他没有第一步完成的好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 544.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 657.99
+      }
+    },
+    {
+      "title": "七次死去的男人",
+      "author": "西泽保彦",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《凶手何时来访》的时间循环设定。",
+      "quote": "妻子男的梗，但是全书也只有设定一样",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 591.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 591.174
+      }
+    },
+    {
+      "title": "人偶游戏",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "封面好看，适合喜欢惊悚灵异的读者，基本没有推理。",
+      "quote": "喜欢惊悚灵异的，可以考虑看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 666.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 666.406
+      }
+    },
+    {
+      "title": "少年日记杀人事件",
+      "author": "歌野晶午",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作者讲故事能力强，日记体读起来轻松，诡计普通。",
+      "quote": "他是一个日记体的小说，轨迹呢是比较普通的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 681.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 681.382
+      }
+    },
+    {
+      "title": "美少年蜥蜴（光）",
+      "author": "西尾维新",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与影篇一起回顾，对系列人物已有感情。",
+      "quote": "因为对这几位少年已经有了感情",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 703.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 703.59
+      }
+    },
+    {
+      "title": "美少年蜥蜴（影）",
+      "author": "西尾维新",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "系列收尾之作，对少年们和系列结束非常不舍。",
+      "quote": "美少年侦探团系列就结束了，就是非常不舍",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 703.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 703.59
+      }
+    },
+    {
+      "title": "刺骨之晨",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "篇幅长且排版密集，但剧情吸引人，适合社会派爱好者。",
+      "quote": "一生玄命这个风格的你就可以来入了啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 718.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 755.11
+      }
+    },
+    {
+      "title": "一生悬命",
+      "author": "陆春吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为介绍《刺骨之晨》时的风格类比。",
+      "quote": "你喜欢一生玄命",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 755.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 755.11
+      }
+    },
+    {
+      "title": "沉默的影子",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为介绍《刺骨之晨》时的风格类比。",
+      "quote": "不是沉默的真相啊，沉默的影子",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 755.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 755.11
+      }
+    },
+    {
+      "title": "完全无罪",
+      "author": "大门刚明",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "借冤案再审故事讨论疑罪从无及社会偏见。",
+      "quote": "这是一个冤案再审的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 766.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 766.31
+      }
+    },
+    {
+      "title": "同栖生活",
+      "author": "吉田修一",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "缺少期待的悬疑惊悚感，反转缺乏伏笔和铺垫。",
+      "quote": "我个人不是很喜欢它",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 845.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 845.254
+      }
+    },
+    {
+      "title": "消失",
+      "author": "中西智明",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "叙述性诡计在技术上值得一读，但故事平淡，需降低期待。",
+      "quote": "这本书是值得一读，但是大家要放低期待的一本书啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 889.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 952.102
+      }
+    }
+  ]
+}

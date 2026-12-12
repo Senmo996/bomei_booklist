@@ -1,0 +1,568 @@
+{
+  "bvid": "BV1oJ4m1t7Nk",
+  "title": "推理小说每周开箱｜苔丝格里森 宝藏作家",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-02-01",
+  "pubdate": 1706768640,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 387,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "宽恕之城",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购上下两册，认可作者，尚未评价本书。",
+      "quote": "好像是上下两侧的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 12.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 17.51
+      }
+    },
+    {
+      "title": "智齿",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读过此书后开始认可雷米。",
+      "quote": "自从那本智齿之后，我对雷米还是非常认可的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 39.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 39.622
+      }
+    },
+    {
+      "title": "不完整的密室",
+      "author": "东川笃哉",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "二手购入，主要查看书籍品相。",
+      "quote": "东川都灾的不完整的密室",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 76.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 76.646
+      }
+    },
+    {
+      "title": "鬼火之家",
+      "author": "贵志祐介",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为补齐作者作品购入，尚未阅读。",
+      "quote": "只有红宇和这鬼谷之家没有读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 83.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 138.566
+      }
+    },
+    {
+      "title": "来自新世界",
+      "author": "贵志祐介",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点贵志祐介已读藏书时提及。",
+      "quote": "你看一下来自新世界",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 95.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.334
+      }
+    },
+    {
+      "title": "青之炎",
+      "author": "贵志祐介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点贵志祐介已读藏书时提及。",
+      "quote": "来自新世界金鼻炎",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 95.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.334
+      }
+    },
+    {
+      "title": "上锁的房间",
+      "author": "贵志祐介",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点贵志祐介已读藏书时提及。",
+      "quote": "上锁的房间崔李时钟",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 95.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.334
+      }
+    },
+    {
+      "title": "玻璃之锤",
+      "author": "贵志祐介",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点贵志祐介藏书，疑为《玻璃之锤》。",
+      "quote": "上锁的房间崔李时钟",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 95.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 95.334
+      }
+    },
+    {
+      "title": "恶之教典",
+      "author": "贵志祐介",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点贵志祐介已读藏书，原音存疑。",
+      "quote": "连石的课堂，天使的迷南",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 100.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 100.262
+      }
+    },
+    {
+      "title": "天使的呢喃",
+      "author": "贵志祐介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点贵志祐介已读藏书时提及。",
+      "quote": "天使的迷南",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 100.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 100.262
+      }
+    },
+    {
+      "title": "深红色的迷宫",
+      "author": "贵志祐介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点贵志祐介已读藏书时提及。",
+      "quote": "深红色的迷宫",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 100.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 100.262
+      }
+    },
+    {
+      "title": "黑屋吊影",
+      "author": "贵志祐介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "盘点贵志祐介已读藏书时提及。",
+      "quote": "加上黑屋吊影",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 100.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 100.262
+      }
+    },
+    {
+      "title": "红雨",
+      "author": "贵志祐介",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，听说是科幻中短篇，有些望而却步。",
+      "quote": "红宇听说是科幻的中短篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 138.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 138.566
+      }
+    },
+    {
+      "title": "废墟中的少女侦探",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因购入第二册而补买第一册。",
+      "quote": "刚才为什么我去抓这个少女侦探一",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 151.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 254.886
+      }
+    },
+    {
+      "title": "外科医生",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "阅读顺畅，读后对作者产生兴趣并收集其作品。",
+      "quote": "对这个作家还蛮感兴趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 179.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 185.67
+      }
+    },
+    {
+      "title": "载歌",
+      "author": "苔丝·格里森",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及另外收集的作者作品，书名转写存疑。",
+      "quote": "还有一本载歌，一本粉曲",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 192.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 192.198
+      }
+    },
+    {
+      "title": "粉曲",
+      "author": "苔丝·格里森",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及另外收集的作者作品，书名转写存疑。",
+      "quote": "一本粉曲，是我另外收的了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 192.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 192.198
+      }
+    },
+    {
+      "title": "露露姐的超本格事件簿",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "特价购入，未评价内容。",
+      "quote": "这本书它是搞特价",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 205.318
+      }
+    },
+    {
+      "title": "与黑夜嬉戏的孩子们",
+      "author": "辻村深月",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "折扣购入上下册，认为价格划算。",
+      "quote": "与黑夜嬉戏的孩子们尺分深乐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 215.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 215.622
+      }
+    },
+    {
+      "title": "0708",
+      "author": "辻村深月",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明作者作品的购买渠道减少。",
+      "quote": "包括什么0708呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 230.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 230.758
+      }
+    },
+    {
+      "title": "樱花盛放",
+      "author": "辻村深月",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明作者作品现在较少见到促销。",
+      "quote": "什么樱花盛放呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 232.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 232.806
+      }
+    },
+    {
+      "title": "进进堂世界一周",
+      "author": "岛田庄司",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听说内容无聊，因缺藏且促销而购入。",
+      "quote": "听说是很无聊的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 245.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 245.446
+      }
+    },
+    {
+      "title": "废墟中的少女侦探2",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "折扣购入第二册，并为此补齐第一册。",
+      "quote": "就是废旭中的少女侦探2",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 254.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 254.886
+      }
+    },
+    {
+      "title": "皇帝的咒语",
+      "author": "呼延云",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "口碑不佳，预期较低，等到再版才购入。",
+      "quote": "这本书应该不是很好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 275.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 283.462
+      }
+    },
+    {
+      "title": "无痕迹",
+      "author": "呼延云",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《皇帝的咒语》一同提及，称口碑不佳。",
+      "quote": "还有无痕迹，其实口碑都不是很好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 293.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 293.158
+      }
+    },
+    {
+      "title": "替身",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购的四本系列作品之一，期待阅读。",
+      "quote": "替升学徒消失",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 308.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 308.294
+      }
+    },
+    {
+      "title": "学徒",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购待读，提及阅读顺序紧接《外科医生》。",
+      "quote": "这个学徒是跟着外科医生",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 308.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 321.414
+      }
+    },
+    {
+      "title": "消失",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购的四本系列作品之一，期待阅读。",
+      "quote": "替升学徒消失",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 308.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 308.294
+      }
+    },
+    {
+      "title": "我知道一个秘密",
+      "author": "苔丝·格里森",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "新购的四本系列作品之一，期待阅读。",
+      "quote": "我知道一个秘密",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 308.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 308.294
+      }
+    }
+  ]
+}

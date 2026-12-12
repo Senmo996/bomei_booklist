@@ -1,0 +1,112 @@
+{
+  "bvid": "BV1PNKrzXEA8",
+  "title": "码住！三津田信三刀城系列推荐阅读顺序，快递版～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-06-28",
+  "pubdate": 1751053128,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 94,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "如首无作祟之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列最值得一读的作品，本格推理与民俗恐怖结合出色。",
+      "quote": "但是却是最值得一读的读推理小说就绝不能错过的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 0.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 15.558
+      }
+    },
+    {
+      "title": "如山魔嗤笑之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列最适合入门的一本，开篇紧凑，恐怖氛围出色。",
+      "quote": "刀圣系列里最适合入门的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 29.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 29.318
+      }
+    },
+    {
+      "title": "如凶鸟忌讳之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "个人很喜欢离奇的解答，除玄学部分外节奏不错。",
+      "quote": "但是我个人很喜欢这个解答",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 44.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 47.43
+      }
+    },
+    {
+      "title": "如厌魅附身之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "玄学铺垫过长，结尾反转精彩，不建议作为入门读物。",
+      "quote": "忍受到最后一页，最后一行才能明白的精彩剧情",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 58.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.782
+      }
+    },
+    {
+      "title": "如幽女怨怼之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "风格独特，跨越三个时代的谜题与四重叙事富有奇想。",
+      "quote": "四重叙事揭开不可预料的奇想骗局",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 67.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 80.422
+      }
+    }
+  ]
+}

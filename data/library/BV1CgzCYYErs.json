@@ -1,0 +1,359 @@
+{
+  "bvid": "BV1CgzCYYErs",
+  "title": "读爽了｜11月推理月度复盘，本月19本！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-12-03",
+  "pubdate": 1733168382,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 421,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "长夜",
+      "author": "阿加莎·克里斯蒂",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "本月第一名，结局极具感染力，读完久久不能平静。",
+      "quote": "这是阿加莎最伟大的作品之一",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 19.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 47.302
+      }
+    },
+    {
+      "title": "木偶的恨意",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第二名，诡计令人震撼，故事充满意外和惊喜。",
+      "quote": "这出戏真的演的非常不错，强烈推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 83.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 105.766
+      }
+    },
+    {
+      "title": "龙卧亭幻想",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第三名，除诡计外都很喜欢，情怀与内容兼具。",
+      "quote": "我真的好喜欢好喜欢这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 123.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 123.59
+      }
+    },
+    {
+      "title": "占星术杀人魔法",
+      "author": "岛田庄司",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "评价《龙卧亭幻想》时提及，认为找回了当年的阅读感受。",
+      "quote": "占星树的感觉又来了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 135.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 135.91
+      }
+    },
+    {
+      "title": "余烈",
+      "author": "时迈",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最惊喜，双女主故事感人，文笔细腻，悬念出色。",
+      "quote": "那这本是我读过最好的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 148.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 162.694
+      }
+    },
+    {
+      "title": "河流之齿",
+      "author": "时迈",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "同类作品中的佼佼者，情感细腻，叙事线索多而不乱。",
+      "quote": "这本呢在这个赛道上也是佼佼者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.358
+      },
+      "evidence": {
+        "page": 1,
+        "start": 243.494
+      }
+    },
+    {
+      "title": "不在场证明你案",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望的作品，改名不佳，诡计缺乏新意。",
+      "quote": "嗯，看起来还是比较失望的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 189.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 189.99
+      }
+    },
+    {
+      "title": "第三个女人",
+      "author": "夏树静子",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽然谜底容易猜到，但很欣赏作者对情感故事的驾驭。",
+      "quote": "情感类的故事是哪把掐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 203.622
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.07
+      }
+    },
+    {
+      "title": "必艺美学",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "表达了喜爱之情，但与《长夜》相比稍显逊色。",
+      "quote": "如果没有长夜的话，我对这本书的爱应该会更多一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 216.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 216.07
+      }
+    },
+    {
+      "title": "死刑之病",
+      "author": "栉木理宇",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "精神控制题材令人印象深刻，一度考虑列入本月前三。",
+      "quote": "这也是很不错的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 228.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 228.55
+      }
+    },
+    {
+      "title": "幽灵棚子",
+      "author": "冈本绮堂",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "传说与推理兼具，妙趣横生，适合睡前阅读。",
+      "quote": "当睡前小故事看还是很不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 297.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 297.062
+      }
+    },
+    {
+      "title": "17岁少女失踪事件",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "文笔出乎意料地好，故事流畅易读，但回味较少。",
+      "quote": "嗯，可以易读吧。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 307.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 321.798
+      }
+    },
+    {
+      "title": "爱丽丝梦境事件",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "考虑到1981年的创作年代，认可其开创性和作品价值。",
+      "quote": "这个作品其实还是非常有含金量的一部作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 326.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 339.654
+      }
+    },
+    {
+      "title": "现在开始推理吧",
+      "author": "知念实希人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "挑战读者的部分设计不错，适合小学生阅读。",
+      "quote": "挑战读者部分做的不错，很适合小学生来读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 347.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 347.366
+      }
+    },
+    {
+      "title": "马可波罗",
+      "author": "陈舜臣",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "以马可波罗为主角的历史推理短篇，不合个人口味。",
+      "quote": "都是短篇，不太是我的菜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 356.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 356.902
+      }
+    },
+    {
+      "title": "谁是窃书之人？",
+      "author": "深绿野分",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍为奇幻无限流作品，指出推理含量很少。",
+      "quote": "推理含量真的是比较少了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 365.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 365.83
+      }
+    },
+    {
+      "title": "人面疮",
+      "author": "横沟正史",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "五篇短篇好看够劲，个人很欣赏横沟正史的作品。",
+      "quote": "好看够劲儿",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 365.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 378.342
+      }
+    },
+    {
+      "title": "侠盗亚森·罗宾",
+      "author": "莫里斯·勒布朗",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "主角极具人格魅力，装帧、排版和美工都很出色。",
+      "quote": "都非常的好看，很值得入手",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 397.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 397.254
+      }
+    }
+  ]
+}

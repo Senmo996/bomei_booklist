@@ -1,0 +1,239 @@
+{
+  "bvid": "BV1yK421k7qC",
+  "title": "我的推理TOP10推荐～【去年古早存货】",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-02-17",
+  "pubdate": 1708183588,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 365,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "13·67",
+      "author": "陈浩基",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "第10名",
+      "reason": "更新榜单时表示会将本书列为第十名。",
+      "quote": "现在第十名应该会放1367",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": null
+    },
+    {
+      "title": "孤岛的来访者",
+      "author": "方丈贵惠",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "原榜第十，逻辑严密，伏线回收缜密，近期本格佳作。",
+      "quote": "绝对是近年来的本科佳作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 8.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 26.054
+      }
+    },
+    {
+      "title": "时空旅行者的沙漏",
+      "author": "方丈贵惠",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《孤岛的来访者》时提及其前作。",
+      "quote": "本书是时空旅行者的沙漏续作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 8.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 8.39
+      }
+    },
+    {
+      "title": "东方快车谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "第9名",
+      "reason": "推理入门之作，欣赏严密布局与人文关怀。",
+      "quote": "第9名东方快车谋杀案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 39.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 39.206
+      }
+    },
+    {
+      "title": "奇想，天动",
+      "author": "岛田庄司",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "第8名",
+      "reason": "谜团宏大，真相感人，是该系列中最喜爱的作品。",
+      "quote": "这个系列中我最喜爱的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 64.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 64.518
+      }
+    },
+    {
+      "title": "罗杰疑案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "第7名",
+      "reason": "诡计精妙且具有开创性，建议推理新人尽早阅读。",
+      "quote": "建议推理爱好的萌新尽早阅读这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 91.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 91.59
+      }
+    },
+    {
+      "title": "爱的成人式",
+      "author": "乾胡桃",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "第6名",
+      "reason": "诡计自然融入故事，阅读体验震撼，值得重读。",
+      "quote": "而是完美的融入了这故事的内容",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 112.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 141.414
+      }
+    },
+    {
+      "title": "占星术杀人魔法",
+      "author": "岛田庄司",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "第5名",
+      "reason": "非常喜欢这部经典诡计作品，收藏了三个版本。",
+      "quote": "我实在非常喜欢这个书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 159.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 159.046
+      }
+    },
+    {
+      "title": "宵待草夜情",
+      "author": "连城三纪彦",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "第4名",
+      "reason": "认为是作者最高作，文笔出众，人物心理刻画精妙。",
+      "quote": "这本书绝对是连城三剑宴的最高作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 192.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 192.614
+      }
+    },
+    {
+      "title": "无人生还",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "第3名",
+      "reason": "非常喜欢这部童谣杀人经典，建议新手尽早阅读。",
+      "quote": "无需多言，建议新手尽早阅读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 240.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 242.118
+      }
+    },
+    {
+      "title": "超越极限",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "第2名",
+      "reason": "人物和情节张力十足，引人思考生命与职场的意义。",
+      "quote": "不管你喜欢什么类型的书，这本书都是值得一读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 264.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 311.686
+      }
+    },
+    {
+      "title": "白夜行",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "第1名",
+      "reason": "个人最喜欢的小说，情感冲击深刻，收藏多个版本。",
+      "quote": "就一定要把我自己最喜欢的小说排在这这个位置",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 317.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 320.006
+      }
+    }
+  ]
+}

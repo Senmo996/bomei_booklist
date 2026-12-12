@@ -1,0 +1,815 @@
+{
+  "bvid": "BV1p7mhYUEiw",
+  "title": "双十一推理小说巨型开箱！尤奈斯博套装绝美",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-11-13",
+  "pubdate": 1731430103,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 849,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "失踪假日",
+      "author": "乙一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已经读过，此次购入刷边版，称赞装帧。",
+      "quote": "这个刷边真的超级貌美",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 309.414
+      }
+    },
+    {
+      "title": "寂寞的频率",
+      "author": "乙一",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "经常推荐，认为是乙一最好的白乙一作品之一。",
+      "quote": "寂寞的频率呃，这本书我经常推荐",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 322.118
+      }
+    },
+    {
+      "title": "假面游戏",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "去年已读，对假面系列观感一般，为刷边购入。",
+      "quote": "就是纯粹是为了刷边来买的",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 368.166
+      }
+    },
+    {
+      "title": "设局",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢，电子版已经读了三次，复读次数最多。",
+      "quote": "但我真的非常喜欢非常喜欢这本书",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 390.662
+      }
+    },
+    {
+      "title": "支仓事件",
+      "author": "甲贺三郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因译者而有购买兴趣，觉得封面有点丑。",
+      "quote": "我其实是看到他的翻译是林敏生",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 419.878
+      }
+    },
+    {
+      "title": "V的悲剧",
+      "author": "阿刀田高",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱时介绍为阿刀田高很小众的作品。",
+      "quote": "很小众很小众的一个阿雕田高的作品V的悲剧",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 419.878
+      }
+    },
+    {
+      "title": "化工女王的逆袭",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢，在紫金陈作品中仅次于《设局》。",
+      "quote": "我非常喜欢这个化工女王的逆袭，就仅次于社局吧",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 436.102
+      }
+    },
+    {
+      "title": "罪之声",
+      "author": "盐田武士",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对日本世纪悬案改编的故事感兴趣，准备阅读。",
+      "quote": "所以想看看这个写的怎么样",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 482.214
+      }
+    },
+    {
+      "title": "第三个女人",
+      "author": "夏树静子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱新购作品，并回顾此前读过的夏树静子作品。",
+      "quote": "下世镜子第三个女人",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 498.406
+      }
+    },
+    {
+      "title": "假面饭店",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝赠书，认为在假面系列中水准比较不错。",
+      "quote": "假面饭店算是水准比较不错的吧",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 561.094
+      }
+    },
+    {
+      "title": "红手指",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "亲子情感催人泪下，认为水准很高，强烈推荐。",
+      "quote": "也非常催人泪下的一本书强烈推荐",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 601.99
+      }
+    },
+    {
+      "title": "夜行第五期",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱第五期，介绍自己的往期收藏情况。",
+      "quote": "夜行，第五期之前第四期我有",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 632.39
+      }
+    },
+    {
+      "title": "河流之齿",
+      "author": "史迈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听朋友评价不错，与《鱼猎》一起购入，期待阅读。",
+      "quote": "河流支持我有伙伴看了也不错",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 693.734
+      }
+    },
+    {
+      "title": "鱼猎",
+      "author": "史迈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因口碑和榜单成绩购入，期待阅读。",
+      "quote": "呃，鱼烈的口碑就很好",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 693.734
+      }
+    },
+    {
+      "title": "瓦斯灯",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "整体中规中矩，其中一篇感觉挺好。",
+      "quote": "算是连城中规中矩的一个作品吧",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 784.39
+      }
+    },
+    {
+      "title": "联愁杀",
+      "author": "西泽保彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前做过书评，此次补购实体书，未展开评价。",
+      "quote": "连周纱嗯，这本之前我出过书屏了",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 771.846
+      }
+    },
+    {
+      "title": "愚者之毒",
+      "author": "宇佐美真纪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐喜欢《绝叫》风格的读者尝试，但要降低预期。",
+      "quote": "嗯，这本还是比较推荐大家",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 820.422
+      }
+    },
+    {
+      "title": "无颜的肖像",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为作品水准不如《瓦斯灯》。",
+      "quote": "无言的肖像呃，这本的水准不如瓦斯登",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 794.662
+      }
+    },
+    {
+      "title": "扫鼠岭",
+      "author": "呼延云",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为这部社会派作品的口碑有些夸张。",
+      "quote": "其实我觉得这一本的口碑有一些夸张吧",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 759.718
+      }
+    },
+    {
+      "title": "蝙蝠",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍哈利·霍勒系列第一部，尚未阅读。",
+      "quote": "哈利霍勒的第一本书，就是蝙蝠系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 45.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 45.99
+      }
+    },
+    {
+      "title": "猎豹",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听说剧情好看，计划阅读，喜欢旧版封面。",
+      "quote": "这个我也后续想要看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 82.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 235.014
+      }
+    },
+    {
+      "title": "知更鸟",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐作为系列入门选择，自己也计划从此书补读。",
+      "quote": "或者是知风鸟奥斯陆三部曲也可以",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 137.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 229.414
+      }
+    },
+    {
+      "title": "雪人",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8分以上",
+      "reason": "月度阅读复盘第一名，可独立阅读，推荐作为入门。",
+      "quote": "推荐就从雪人开始入手，可以看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 137.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 220.294
+      }
+    },
+    {
+      "title": "蟑螂",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示系列第二部，提及豆瓣评分，尚未阅读。",
+      "quote": "第二把蟑螂。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 165.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 165.478
+      }
+    },
+    {
+      "title": "复仇者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍奥斯陆三部曲第二部及旧译名，计划补读。",
+      "quote": "斯录三部曲的第二部复仇者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 186.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 186.054
+      }
+    },
+    {
+      "title": "五芒星",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍奥斯陆三部曲第三部及旧译名，计划补读。",
+      "quote": "第三步，五芒星这三本书呢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 189.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 189.83
+      }
+    },
+    {
+      "title": "救赎者",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8分以上",
+      "reason": "系列中已读的两部之一，非常喜欢。",
+      "quote": "一个是救赎者，我都非常的喜欢都能打在8分以上",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 198.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 269.318
+      }
+    },
+    {
+      "title": "幽灵",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "按顺序展示哈利·霍勒系列作品，尚未阅读。",
+      "quote": "下面一步幽灵。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 245.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 245.606
+      }
+    },
+    {
+      "title": "警察",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "按顺序展示哈利·霍勒系列作品，尚未阅读。",
+      "quote": "警查。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 251.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 251.75
+      }
+    },
+    {
+      "title": "刀锋",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "按顺序展示哈利·霍勒系列作品，尚未阅读。",
+      "quote": "在下面兜锋。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 256.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 256.294
+      }
+    },
+    {
+      "title": "焦渴",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为套装最后展示的作品，明确表示一定会读。",
+      "quote": "然后教可是一定要看的是个结束的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 260.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 282.886
+      }
+    },
+    {
+      "title": "只有你听到",
+      "author": "乙一",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是乙一最好的白乙一作品之一，明确推荐。",
+      "quote": "然后我也推荐只只有你听到那一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 322.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 349.702
+      }
+    },
+    {
+      "title": "M的悲剧",
+      "author": "夏树静子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾去年读过的夏树静子作品。",
+      "quote": "去年我应该读了M的悲剧和C的悲剧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 498.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 498.406
+      }
+    },
+    {
+      "title": "C的悲剧",
+      "author": "夏树静子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾去年读过的夏树静子作品。",
+      "quote": "去年我应该读了M的悲剧和C的悲剧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 498.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 498.406
+      }
+    },
+    {
+      "title": "W的悲剧",
+      "author": "夏树静子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "很早以前读过，特别喜欢，并想推荐给大家。",
+      "quote": "特别特别喜欢W的悲剧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 511.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 511.014
+      }
+    },
+    {
+      "title": "蒸发",
+      "author": "夏树静子",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与《W的悲剧》一起提及，想推荐给大家。",
+      "quote": "给大家推推W的悲剧蒸发",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 511.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 511.014
+      }
+    },
+    {
+      "title": "有人不见了",
+      "author": "夏树静子",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "致敬阿加莎的轮船孤岛式推理，写得普通但值得一看。",
+      "quote": "那本书写的普通，但是也值得一看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 511.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 511.014
+      }
+    },
+    {
+      "title": "夜行第四期",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱第五期时提及自己已收藏第四期。",
+      "quote": "之前第四期我有",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 632.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 632.39
+      }
+    },
+    {
+      "title": "夜行第一期",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《夜行》收藏情况时提及尚未拥有第一期。",
+      "quote": "但是123，我没有",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 632.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 632.39
+      }
+    },
+    {
+      "title": "夜行第二期",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《夜行》收藏情况时提及尚未拥有第二期。",
+      "quote": "但是123，我没有",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 632.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 632.39
+      }
+    },
+    {
+      "title": "夜行第三期",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《夜行》收藏情况时提及尚未拥有第三期。",
+      "quote": "但是123，我没有",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 632.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 632.39
+      }
+    },
+    {
+      "title": "虚拟街头漂流记",
+      "author": "宠物先生",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "截至视频录制时，位居个人年度国推榜首。",
+      "quote": "现在我的国推榜首是虚拟街头漂流记",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 693.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 693.734
+      }
+    },
+    {
+      "title": "鼠之夜",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为当之无愧能排进连城三纪彦作品前三。",
+      "quote": "连城的可以排进前三的作品吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 794.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 794.662
+      }
+    },
+    {
+      "title": "绝叫",
+      "author": "叶真中显",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用作《愚者之毒》的风格和水准参照。",
+      "quote": "绝窍和白夜型的杂糅版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 807.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 807.174
+      }
+    },
+    {
+      "title": "白夜行",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用作《愚者之毒》的风格和水准参照。",
+      "quote": "绝窍和白夜型的杂糅版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 807.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 807.174
+      }
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "bvid": "BV1feACeJEtW",
+  "title": "超重磅推理套装书！一百年前的推理什么样？",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-02-23",
+  "pubdate": 1740254436,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 485,
+      "source": "SenseVoice"
+    }
+  ],
+  "intro_kind": "开箱",
+  "items": [
+    {
+      "title": "福尔摩斯侦探集",
+      "author": "阿瑟·柯南·道尔",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍程小青创作霍桑探案的灵感来源。",
+      "quote": "在翻译福尔摩斯侦探集的时候",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 73.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 73.638
+      }
+    },
+    {
+      "title": "魔窟双花",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示霍桑探案第二册。",
+      "quote": "第二本是这个叫做蘑菇双花",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 123.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 123.526
+      }
+    },
+    {
+      "title": "雨夜枪声",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示霍桑探案分册。",
+      "quote": "雨夜枪声",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 141.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 141.35
+      }
+    },
+    {
+      "title": "断指团",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示封面，印象中是中篇作品。",
+      "quote": "指纹断指团，这应该是个中篇码",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 143.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 143.366
+      }
+    },
+    {
+      "title": "白衣怪",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示霍桑探案分册。",
+      "quote": "白衣怪。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 150.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 150.854
+      }
+    },
+    {
+      "title": "双刃碧血",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示霍桑探案分册。",
+      "quote": "这个是双刃碧雪",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 159.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 159.174
+      }
+    },
+    {
+      "title": "紫信笺",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示霍桑探案分册。",
+      "quote": "子信间。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 164.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 164.486
+      }
+    },
+    {
+      "title": "博士",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示霍桑探案分册，书名待核。",
+      "quote": "博士。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 167.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 167.59
+      }
+    },
+    {
+      "title": "胡情女",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示霍桑探案分册，书名待核。",
+      "quote": "胡情女。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 170.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 170.502
+      }
+    },
+    {
+      "title": "五福党",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示霍桑探案分册。",
+      "quote": "五福挡。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 173.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 173.606
+      }
+    },
+    {
+      "title": "乌骨鸡",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示霍桑探案分册。",
+      "quote": "乌骨机。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 175.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 175.942
+      }
+    },
+    {
+      "title": "矛盾圈",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示霍桑探案分册。",
+      "quote": "矛盾圈这样最后一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 178.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 178.758
+      }
+    },
+    {
+      "title": "第二张照",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示霍桑探案最后一册。",
+      "quote": "最后一本叫做第二张照",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 178.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 178.758
+      }
+    },
+    {
+      "title": "恐怖的话剧",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "计划从这本开始阅读，月底再反馈。",
+      "quote": "我会从这个恐怖的话剧开始看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 178.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 178.758
+      }
+    },
+    {
+      "title": "长安击壤歌",
+      "author": "陈渐",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "2024年度国推第一名、年度推理第五名",
+      "reason": "非常喜爱的童谣杀人推理，建议优先阅读。",
+      "quote": "也是我年度推理的第五名作品。由此可见，我对他有多么的喜爱",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 238.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 238.47
+      }
+    },
+    {
+      "title": "大唐泥犁狱",
+      "author": "陈渐",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列整体推荐，认为从本书开始越写越好。",
+      "quote": "从大唐迷密寓开始，他一路高走啊，越写越好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 268.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 330.95
+      }
+    },
+    {
+      "title": "大唐梵天记",
+      "author": "陈渐",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套作品，各册故事可独立阅读。",
+      "quote": "这个大框架推荐这一套也是推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 268.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 330.95
+      }
+    },
+    {
+      "title": "西域列王纪",
+      "author": "陈渐",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推荐整套作品，本书以取经途中为背景。",
+      "quote": "这个大框架推荐这一套也是推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 268.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 330.95
+      }
+    },
+    {
+      "title": "大唐敦煌变",
+      "author": "陈渐",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为作品非常惊人，非常好看。",
+      "quote": "大唐敦煌变和长安纪染歌都非常非常的惊人，非常好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 268.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 330.95
+      }
+    },
+    {
+      "title": "解忧杂货店",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "称为东野四大神作之一，故事非常感人。",
+      "quote": "解忧杂货店，这个是东野的四大神作之一了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 352.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 352.39
+      }
+    },
+    {
+      "title": "祈愿女神",
+      "author": "东野圭吾",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍治愈系新书，称赞刷边版外观。",
+      "quote": "全缘女神是他的新书，这个西服的刷片版也极其貌美",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 352.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 352.39
+      }
+    },
+    {
+      "title": "使命与魂的尽头",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "从东北老家带回的此前漏掉的藏书。",
+      "quote": "之前漏掉了的使命女魂的镜头，也是东野的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 372.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 372.55
+      }
+    },
+    {
+      "title": "追捕",
+      "author": "西村寿行",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "难得非常喜欢的冷硬派作品，给出五星。",
+      "quote": "也是我给了五仙的一个作品，很难得的我很喜欢的冷硬派",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 372.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 372.55
+      }
+    },
+    {
+      "title": "金色梦乡",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比《追捕》的故事风格。",
+      "quote": "风格其实是跟金色梦想差不多的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 389.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 389.798
+      }
+    },
+    {
+      "title": "请记得乐园",
+      "author": "那多",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍为悬疑感较重、推理成分较弱的作品。",
+      "quote": "悬疑感比较重，但其实推理成分是比较弱的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 397.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 397.318
+      }
+    },
+    {
+      "title": "十九年间谋杀小叙",
+      "author": "那多",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前唯一读过的那多作品，介绍新书时提及。",
+      "quote": "虽然我只读过那个19年间谋杀小叙",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 397.318
+      },
+      "evidence": {
+        "page": 1,
+        "start": 397.318
+      }
+    },
+    {
+      "title": "下雨了，交个朋友",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍一位B站百大UP主的作品。",
+      "quote": "叫下雨了，交个朋友，他是一个B站百大up主写的一个书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 429.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 429.862
+      }
+    },
+    {
+      "title": "三叉戟",
+      "author": "吕铮",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "典型刑侦作品，明确推荐给刑侦爱好者。",
+      "quote": "如果喜欢刑侦的小伙伴，这一本书是你的不二选择",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 441.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 453.702
+      }
+    },
+    {
+      "title": "梦幻花",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示磨铁精装版本，称赞装帧好看。",
+      "quote": "也是一个精装的版本，很好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 468.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 474.374
+      }
+    }
+  ]
+}

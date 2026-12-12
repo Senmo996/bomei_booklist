@@ -1,0 +1,872 @@
+{
+  "bvid": "BV1t74DemE1h",
+  "title": "沉浸式开箱｜阿加莎诞辰134周年，来查缺补漏吧～重磅！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-09-16",
+  "pubdate": 1726431527,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 724,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "糖果子弹",
+      "author": "樱庭一树",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及译林即将出版的新书。",
+      "quote": "一个是糖果子蛋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 14.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 14.374
+      }
+    },
+    {
+      "title": "亚森·罗宾探案集",
+      "author": "莫里斯·勒布朗",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及译林即将出版的新书。",
+      "quote": "一个是养森罗平探极",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 14.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 14.374
+      }
+    },
+    {
+      "title": "在巴黎失踪的女孩",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍由十二张女孩照片展开的案件。",
+      "quote": "第一本呢是叫巴在巴黎失踪的女孩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 50.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 50.182
+      }
+    },
+    {
+      "title": "魔鬼藏身处",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍古堡与精神失常罪犯的故事。",
+      "quote": "魔鬼藏身处好像讲的是在一个古堡里",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 67.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.014
+      }
+    },
+    {
+      "title": "杜子春的失败",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前推荐过，三本中最喜欢这部短篇连作。",
+      "quote": "我最喜欢的是这本杜子穿的失败",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 79.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 79.238
+      }
+    },
+    {
+      "title": "看海的人",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前推荐过，认为兼具浪漫与硬科幻魅力。",
+      "quote": "非常浪漫，非常呃硬核的一本科幻的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 95.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 108.038
+      }
+    },
+    {
+      "title": "逃离未来",
+      "author": "小林泰三",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前推荐过，介绍了类似密室逃脱的科幻设定。",
+      "quote": "剩下这三本是我之前就给大家推荐过的了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 116.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 79.238
+      }
+    },
+    {
+      "title": "雅典谋杀案",
+      "author": "何塞·卡洛斯·索莫萨",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为脑洞很大，非常烧脑，阅读难度较高。",
+      "quote": "非常烧脑啊，看起来其实难度挺高的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 175.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 175.078
+      }
+    },
+    {
+      "title": "火星救援",
+      "author": "安迪·威尔",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因豆瓣评分较高而感兴趣，购入待读。",
+      "quote": "我就非常感兴趣，所以就入了这两本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 175.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 188.166
+      }
+    },
+    {
+      "title": "罪与罚",
+      "author": "陀思妥耶夫斯基",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "观看其他博主视频后购入，准备耐心阅读。",
+      "quote": "我准备有空的时候耐心的去读一读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 199.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 199.942
+      }
+    },
+    {
+      "title": "非自然死亡",
+      "author": "理查德·谢泼德",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对英国法医的纪实类作品感兴趣。",
+      "quote": "我还挺感兴趣的这种类型的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 213.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 230.406
+      }
+    },
+    {
+      "title": "院长选举",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍四位副院长竞选院长的故事。",
+      "quote": "叫院长选举，讲的是呃，院长突然离世",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 234.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 234.598
+      }
+    },
+    {
+      "title": "寻找利贝凯",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "译林选书开箱时顺带展示。",
+      "quote": "还有就是寻找利贝凯",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 246.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 246.406
+      }
+    },
+    {
+      "title": "卡莉小姐的黄金屋",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "译林选书开箱时顺带展示。",
+      "quote": "再加上卡莉小姐的黄金屋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 248.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 248.87
+      }
+    },
+    {
+      "title": "无人生还",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示纪念套装中的非系列作品及装帧。",
+      "quote": "除了这个无人生还，都是波乐系列的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 306.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 306.534
+      }
+    },
+    {
+      "title": "罗杰疑案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示纪念套装时简要介绍作品特点。",
+      "quote": "罗杰一按不用说了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 306.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 329.478
+      }
+    },
+    {
+      "title": "阳光下的罪恶",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "除五部神作外最喜欢的作品，满意套装选书。",
+      "quote": "这个是除了武神作之外，我最最喜欢的一个作品了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 306.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 340.198
+      }
+    },
+    {
+      "title": "波洛圣诞探案记",
+      "author": "阿加莎·克里斯蒂",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是阿加莎较少创作且表现不错的密室作品。",
+      "quote": "不是很经常写密室的，所以还挺不错的吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 306.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 358.726
+      }
+    },
+    {
+      "title": "东方快车谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "自己的入门作，尤其喜欢此次版本的装帧。",
+      "quote": "是我见过最好看的东方快车谋杀案的这个设计",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 306.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 377.382
+      }
+    },
+    {
+      "title": "伪中书",
+      "author": "上海交通大学推理协会",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "上下册订购三套，分别用于自留和粉丝福利。",
+      "quote": "上海交通大学推理协会的伪中书书上下册的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 397.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 397.254
+      }
+    },
+    {
+      "title": "逆风跑者",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示赠送的周边袋子，提及是非推理新作。",
+      "quote": "蜜风跑者也是他们最近出的一个非推理的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 425.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 427.366
+      }
+    },
+    {
+      "title": "秋天遇见春天的你",
+      "author": "赵小赵",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍国产作家赵小赵的新书及创作风格。",
+      "quote": "赵小赵的秋天遇见春天的你",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 439.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 439.366
+      }
+    },
+    {
+      "title": "谋杀夏天",
+      "author": "赵小赵",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的赵小赵作品。",
+      "quote": "之前写过谋杀夏天，我有读过他的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 439.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 439.366
+      }
+    },
+    {
+      "title": "幸存者游戏",
+      "author": "宁航一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因喜欢作者以往的套装作品而购入新书。",
+      "quote": "宁阿一的新书一套幸存者游戏幸存者记忆",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 461.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 461.798
+      }
+    },
+    {
+      "title": "幸存者记忆",
+      "author": "宁航一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因喜欢作者以往的套装作品而购入新书。",
+      "quote": "幸存者游戏幸存者记忆",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 461.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 461.798
+      }
+    },
+    {
+      "title": "1/14：必须犯规的游戏",
+      "author": "宁航一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾非常喜欢的宁航一套装作品。",
+      "quote": "我之前非常喜欢14分之1",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 476.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 461.798
+      }
+    },
+    {
+      "title": "超禁忌游戏",
+      "author": "宁航一",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与《必须犯规的游戏》并列为非常喜欢的作品。",
+      "quote": "必须犯规的游戏和超竞技游戏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 476.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 476.038
+      }
+    },
+    {
+      "title": "模仿罪",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，尚未阅读的国产作品。",
+      "quote": "国产的一本模仿罪，没有读过的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 484.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 484.934
+      }
+    },
+    {
+      "title": "最后一幕",
+      "author": "布拉德·帕克斯",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "听说是较少见的欧美社会派作品。",
+      "quote": "布拉德帕克斯的最后一幕",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 490.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 490.854
+      }
+    },
+    {
+      "title": "我的赛克洛斯",
+      "author": "山白朝子",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍作者笔名、装帧及外界口碑。",
+      "quote": "我的赛克洛斯这本口碑上是比胚胎奇谭要好一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 508.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 508.038
+      }
+    },
+    {
+      "title": "胚胎奇谭",
+      "author": "山白朝子",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为同作者作品比较装帧和口碑。",
+      "quote": "它跟胚胎奇谭的装帧其实蛮像的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 508.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 508.038
+      }
+    },
+    {
+      "title": "偶像杀人事件",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读其他版本，决定退掉签名版，暂未详评。",
+      "quote": "我要退掉的。因为这本书我看过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 527.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 527.366
+      }
+    },
+    {
+      "title": "替身",
+      "author": "厌返",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，准备阅读并制作同名书专题。",
+      "quote": "厌反的替身，我想出一个那个替身的专辑",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 550.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 550.022
+      }
+    },
+    {
+      "title": "痛哭",
+      "author": "贯井德郎",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，提及该书版次可能不多。",
+      "quote": "关穿德郎的痛哭",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 574.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 574.214
+      }
+    },
+    {
+      "title": "推理小史",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前已经推荐过，认为非常好看。",
+      "quote": "这个我上次已经推荐过的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 588.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 588.838
+      }
+    },
+    {
+      "title": "零的蜜月",
+      "author": "高木彬光",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因口碑不佳迟迟未收，考虑供应情况建议尽快购入。",
+      "quote": "但这本书口碑一直不太行，所以一直没收",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 600.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 600.582
+      }
+    },
+    {
+      "title": "虚拟街头漂流记",
+      "author": "宠物先生",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "确定入选九月阅读前三，有望获得榜首。",
+      "quote": "这本书肯定是要入选我9月的阅读前三的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 615.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 615.686
+      }
+    },
+    {
+      "title": "奇风岁月",
+      "author": "罗伯特·麦卡蒙",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未读完，预计可能影响九月阅读榜首。",
+      "quote": "如果看完起风岁月，也不知道他还能不能获得榜首",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 615.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 615.686
+      }
+    },
+    {
+      "title": "溯洄",
+      "author": "青稞",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示青稞作品，尚未阅读。",
+      "quote": "然后土楼和溯洄都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 638.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 638.502
+      }
+    },
+    {
+      "title": "钟楼",
+      "author": "青稞",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾唯一读过的青稞作品。",
+      "quote": "青轲我只读过钟楼",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 638.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 638.502
+      }
+    },
+    {
+      "title": "土楼",
+      "author": "青稞",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及尚未阅读的青稞作品。",
+      "quote": "然后土楼和溯洄都没有读过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 638.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 638.502
+      }
+    },
+    {
+      "title": "超越极限",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢且强烈推荐，送人后又购入一本。",
+      "quote": "这个是我超级超级喜欢的一本书，超越极限",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 648.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 655.718
+      }
+    },
+    {
+      "title": "失控的照护",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "已读并发布书评，强烈推荐，预计入选九月前三。",
+      "quote": "这本书真的非常强推，我已经看过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 676.902
+      },
+      "evidence": {
+        "page": 1,
+        "start": 676.902
+      }
+    },
+    {
+      "title": "双手诗文",
+      "author": "法月纶太郎",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示从多抓鱼购入的旧书，评价品相很好。",
+      "quote": "是法越轮太郎的双手诗文",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 701.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 701.19
+      }
+    },
+    {
+      "title": "献给死者的音乐",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为粉丝抽奖购入的书。",
+      "quote": "还有一本先给死者的音乐，这是给粉丝抽的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 709.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 709.094
+      }
+    }
+  ]
+}

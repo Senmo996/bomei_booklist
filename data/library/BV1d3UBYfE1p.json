@@ -1,0 +1,683 @@
+{
+  "bvid": "BV1d3UBYfE1p",
+  "title": "阿婆谜不冲不行了！来看我双十一战果！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-11-17",
+  "pubdate": 1731791430,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 1022,
+      "source": "SenseVoice"
+    }
+  ],
+  "intro_kind": "开箱",
+  "items": [
+    {
+      "title": "长夜",
+      "author": "阿加莎·克里斯蒂",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽非诡计巅峰，却成为最喜欢的阿婆作品，文字极具感染力。",
+      "quote": "他已经跃居成了我心中最最喜欢的阿加莎克里斯一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 69.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 96.486
+      }
+    },
+    {
+      "title": "斯泰尔斯庄园奇案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍阿婆1920年的处女作及套装设计。",
+      "quote": "斯泰尔斯庄园是阿加莎处女座",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 157.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 157.83
+      }
+    },
+    {
+      "title": "底牌",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍波洛系列中取证方式较特殊的一部。",
+      "quote": "底牌1936年的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 165.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 165.542
+      }
+    },
+    {
+      "title": "谋杀启事",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "高度评价其心理描写，称为心理学教科书。",
+      "quote": "也是心理学的教科书了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 170.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 170.886
+      }
+    },
+    {
+      "title": "阳光下的罪恶",
+      "author": "阿加莎·克里斯蒂",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "私心非常喜欢的不在场证明诡计作品。",
+      "quote": "阳光下的罪恶是我非常喜欢私心非常喜欢的一个阿加莎的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 170.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 170.886
+      }
+    },
+    {
+      "title": "尼罗河上的惨案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍阿婆故事屋拼图中的作品彩蛋。",
+      "quote": "尼罗河的小彩蛋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 277.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 277.638
+      }
+    },
+    {
+      "title": "ABC谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍阿婆故事屋拼图中的作品彩蛋。",
+      "quote": "ABC谋杀案的小彩蛋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 277.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 277.638
+      }
+    },
+    {
+      "title": "东方快车谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍阿婆故事屋拼图中的作品彩蛋。",
+      "quote": "东方快车的小彩蛋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 277.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 277.638
+      }
+    },
+    {
+      "title": "半七捕物帐",
+      "author": "冈本绮堂",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "融合江户捕快、妖怪与刑侦元素，开本小巧，强烈推荐。",
+      "quote": "喜欢妖怪推理，那这一套你毫不犹豫的可以入",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 311.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 421.926
+      }
+    },
+    {
+      "title": "日本妖怪图鉴",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示《半七捕物帐》套装附赠的图鉴。",
+      "quote": "只有一个日本妖怪图鉴",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 341.958
+      }
+    },
+    {
+      "title": "幽灵棚子",
+      "author": "冈本绮堂",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "喜欢怪谈与推理结合的方式，尤其喜欢其中几篇。",
+      "quote": "怪谈和推理结合的这种方式很吸引我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 383.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 383.91
+      }
+    },
+    {
+      "title": "十角馆事件",
+      "author": "绫辻行人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "展示漫画版套装，喜欢封面，推荐作者及漫画爱好者入手。",
+      "quote": "喜欢林时行人的，然后喜欢漫画的小伙伴不要错过这一套哟",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 464.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 525.766
+      }
+    },
+    {
+      "title": "黑暗坡食人树",
+      "author": "岛田庄司",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为是岛田代表作之外尚可一读的新本格作品。",
+      "quote": "也还能看的一本新新本格作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 542.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 554.438
+      }
+    },
+    {
+      "title": "长安异闻录2",
+      "author": "远宁",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "长期关注作者，称赞此次新书封面。",
+      "quote": "远宁的长安异文录2",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 554.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 554.438
+      }
+    },
+    {
+      "title": "如果我们将在25岁死去",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍以人类寿命仅有25岁为设定的科幻短篇集。",
+      "quote": "如果我们将在25岁死去",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 554.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 554.438
+      }
+    },
+    {
+      "title": "17岁少女失踪事件",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "故事普通且推理较少，但叙事流畅，吸引人一口气读完。",
+      "quote": "所以说这故事还是很好读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 610.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 624.998
+      }
+    },
+    {
+      "title": "死刑之病",
+      "author": "栉木理宇",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "精神控制题材发挥作者长处，节奏不错，恐惧感强。",
+      "quote": "这本书还是比较推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 650.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 696.614
+      }
+    },
+    {
+      "title": "老风",
+      "author": "栉木理宇",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾作者旧作，肯定恐怖悬疑氛围，但认为推理较弱。",
+      "quote": "他的恐怖啊，悬疑氛围写的很不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 652.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 652.038
+      }
+    },
+    {
+      "title": "谁是窃书之人",
+      "author": "深绿野分",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍偏科幻的新书，被封面吸引。",
+      "quote": "我也是被他的封面吸引了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 700.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 700.998
+      }
+    },
+    {
+      "title": "马可波罗",
+      "author": "陈舜臣",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示历史推理小开本，肯定作者的历史推理功力。",
+      "quote": "也是很小小开本的马可波罗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 720.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 720.166
+      }
+    },
+    {
+      "title": "饭桌追凶",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为后续抽奖购入的赠书。",
+      "quote": "饭桌追凶和沉香结触节",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 739.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 739.59
+      }
+    },
+    {
+      "title": "沉香结触节",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为后续抽奖购入的赠书，书名转写不清。",
+      "quote": "沉香结触节来来给大家抽奖的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 739.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 739.59
+      }
+    },
+    {
+      "title": "零目击者现场",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读作品，再购入用于后续抽奖。",
+      "quote": "铃目击者现场这也是要后续给大家抽奖的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 762.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 762.982
+      }
+    },
+    {
+      "title": "奇谈百景",
+      "author": "小野不由美",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示购入的小野不由美灵异鬼话集套装。",
+      "quote": "分别是棋丹白景残",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 777.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 777.574
+      }
+    },
+    {
+      "title": "残秽",
+      "author": "小野不由美",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举灵异鬼话集套装中的第二本书。",
+      "quote": "分别是棋丹白景残",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 777.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 777.574
+      }
+    },
+    {
+      "title": "黑祠之岛",
+      "author": "小野不由美",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举灵异鬼话集套装中的第三本书。",
+      "quote": "和黑色之岛它的价格也还挺不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 790.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 790.95
+      }
+    },
+    {
+      "title": "离别的火焰",
+      "author": "藤原伊织",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示淘到的较难买的日系硬汉派作品。",
+      "quote": "藤原一知的离别的火焰",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 798.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 798.758
+      }
+    },
+    {
+      "title": "手掌上的黑暗",
+      "author": "藤原伊织",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示淘到的旧书，认为品相很好。",
+      "quote": "手掌上的黑暗，这两本书的品相也很好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 798.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 798.758
+      }
+    },
+    {
+      "title": "恐怖分子的洋伞",
+      "author": "藤原伊织",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍藤原伊织时顺带询问观众是否读过。",
+      "quote": "不知道大家读没读过恐怖分子的洋伞",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 812.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 812.326
+      }
+    },
+    {
+      "title": "形容管精物语",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示枣庄学院推理协会社刊，特别喜欢封面。",
+      "quote": "枣庄学院推理协会的形容管精物语",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 826.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 826.47
+      }
+    },
+    {
+      "title": "九部的检察官",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入同名小说用于抽奖，对演员名字印在书上有意见。",
+      "quote": "这也是抽奖用的呃，九部的检察官",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 885.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 885.926
+      }
+    },
+    {
+      "title": "暗夜与黎明",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入影视联名同名小说用于抽奖。",
+      "quote": "暗夜雨黎明",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 891.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 891.462
+      }
+    },
+    {
+      "title": "七只黑猫",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "原有藏书被雨水泡坏，趁活动重新购买。",
+      "quote": "我的那个7只黑猫被雨泡了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 935.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 935.942
+      }
+    },
+    {
+      "title": "狄仁杰奇案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "建议已购《大唐狄公案》套装的读者补收此书。",
+      "quote": "所以建议大家就这本也收权一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 969.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 990.086
+      }
+    },
+    {
+      "title": "我们的身体",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为儿子购买的儿童科普书。",
+      "quote": "给我儿子买了一个我们的身体",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 997.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 997.51
+      }
+    }
+  ]
+}

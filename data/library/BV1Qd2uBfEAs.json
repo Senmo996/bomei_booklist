@@ -1,0 +1,1746 @@
+{
+  "bvid": "BV1Qd2uBfEAs",
+  "title": "双十一推理小说开箱第二波！已经离世的国推女作家～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-11-07",
+  "pubdate": 1762524304,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 1630,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "江南燕",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍百年中国侦探小说精选集第一册。",
+      "quote": "第一步霍桑的这个江南苑艳",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 58.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 58.63
+      }
+    },
+    {
+      "title": "雀语",
+      "author": "孙了红",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍民国侦探小说选集第二册。",
+      "quote": "第二部是这个孙柳红老师的雀语",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 58.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 58.63
+      }
+    },
+    {
+      "title": "血尸",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为民国时期侦探小说选集介绍。",
+      "quote": "然后就是雪诗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 58.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 58.63
+      }
+    },
+    {
+      "title": "木锡镇",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因收到这本书而开始集中收藏鬼马星作品。",
+      "quote": "我才对鬼马星突然间产生了兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 76.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1413.062
+      }
+    },
+    {
+      "title": "我这样的人",
+      "author": "水天一色",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "喜欢其中的选篇，认为这册很有收藏价值。",
+      "quote": "所以这一本其实还蛮有收藏价值的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 80.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 89.734
+      }
+    },
+    {
+      "title": "犯罪红线",
+      "author": "宠先生",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列入自己超级喜欢的选篇。",
+      "quote": "这个里面有我超级喜欢的选片",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 87.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 80.23
+      }
+    },
+    {
+      "title": "雾影庄杀人事件",
+      "author": "林斯谚",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举《我这样的人》收录的作品。",
+      "quote": "还有林思燕的悟影装杀人事件",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 89.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 89.734
+      }
+    },
+    {
+      "title": "日本娃娃之谜",
+      "author": "罗修",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍选集收录篇目。",
+      "quote": "罗修的日本娃娃之谜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 89.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 89.734
+      }
+    },
+    {
+      "title": "罪恶天使之黑客",
+      "author": "午夜",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍选集收录篇目。",
+      "quote": "午夜的罪恶天使之黑客",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 89.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 89.734
+      }
+    },
+    {
+      "title": "白色讲义",
+      "author": "文泽尔",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍选集收录篇目。",
+      "quote": "文泽尔的白色讲义",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 89.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 89.734
+      }
+    },
+    {
+      "title": "蝴蝶标本飞走了",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍套装中的儿童侦探读物。",
+      "quote": "下面一本蝴蝶标本飞走了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 101.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 101.67
+      }
+    },
+    {
+      "title": "外星人绑架之谜",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍适合孩子阅读的侦探作品。",
+      "quote": "还有外星男绑架之谜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 115.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 115.75
+      }
+    },
+    {
+      "title": "傍晚敲门的女人",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示百年中国侦探小说精选集分册。",
+      "quote": "是一本傍晚敲门的女人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 121.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 121.062
+      }
+    },
+    {
+      "title": "黑色愤怒",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示百年中国侦探小说精选集分册。",
+      "quote": "再来就是黑色愤怒",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 124.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 124.294
+      }
+    },
+    {
+      "title": "无林的满帮",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示十册套装的最后一本，书名转写不清。",
+      "quote": "最后一本是无林的满帮",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 127.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 127.174
+      }
+    },
+    {
+      "title": "我有一座冒险屋",
+      "author": "我会修空调",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "连载时就在追，特别喜欢这部恐怖小说。",
+      "quote": "我特别喜欢这一套作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 138.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 152.422
+      }
+    },
+    {
+      "title": "法医异闻录",
+      "author": "鹿葱",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍一线法医亲历的六宗奇案。",
+      "quote": "像有比较有名的法医译文录",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 189.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 189.222
+      }
+    },
+    {
+      "title": "非常疑犯",
+      "author": "红眸",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍法医相关作品。",
+      "quote": "然后包括非常疑犯",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 189.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 189.222
+      }
+    },
+    {
+      "title": "法医奇案",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍法医相关作品。",
+      "quote": "鹿安老师的法医奇案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.566
+      }
+    },
+    {
+      "title": "痕迹检验师",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为非虚构刑侦读物展示。",
+      "quote": "一些痕迹检验师",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 208.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 208.838
+      }
+    },
+    {
+      "title": "重案检察官",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为非虚构刑侦读物展示。",
+      "quote": "重案检察官",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 212.582
+      },
+      "evidence": {
+        "page": 1,
+        "start": 212.582
+      }
+    },
+    {
+      "title": "作案笔记",
+      "author": "刘星辰",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍刘星辰的非虚构刑侦作品。",
+      "quote": "和作案笔记",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 214.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 214.886
+      }
+    },
+    {
+      "title": "凶手正等着被拆穿",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为非虚构刑侦读物展示。",
+      "quote": "还有这本凶手正等着被拆穿",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 221.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 221.446
+      }
+    },
+    {
+      "title": "洛丽塔原型",
+      "author": "莎拉·温曼",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "女记者追踪四年记录真实案件，认为值得一读。",
+      "quote": "这一本书其实还挺值得大家看看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 228.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 246.15
+      }
+    },
+    {
+      "title": "洛丽塔",
+      "author": "弗拉基米尔·纳博科夫",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍追溯小说原型案件的非虚构作品时提及。",
+      "quote": "洛丽塔背后的一个绑架案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 234.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 234.63
+      }
+    },
+    {
+      "title": "阴兽",
+      "author": "江户川乱步",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示喜欢这部经典作品。",
+      "quote": "我比较喜欢的就是一张收据和阴售",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 296.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 305.478
+      }
+    },
+    {
+      "title": "一张收据",
+      "author": "江户川乱步",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "是这册选篇中比较喜欢的作品。",
+      "quote": "我比较喜欢的就是一张收据和阴售",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 305.478
+      },
+      "evidence": {
+        "page": 1,
+        "start": 305.478
+      }
+    },
+    {
+      "title": "D坂杀人事件",
+      "author": "江户川乱步",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "很喜欢该册选篇，在六册中更偏爱这一本。",
+      "quote": "这一本里面的选片我更喜欢一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 314.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 314.054
+      }
+    },
+    {
+      "title": "心理测试",
+      "author": "江户川乱步",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列入自己很喜欢的乱步短篇。",
+      "quote": "这几篇我都很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 314.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 323.846
+      }
+    },
+    {
+      "title": "黑手帮",
+      "author": "江户川乱步",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列入自己很喜欢的乱步短篇。",
+      "quote": "这几篇我都很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 314.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 323.846
+      }
+    },
+    {
+      "title": "红房间",
+      "author": "江户川乱步",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列入自己很喜欢的乱步短篇。",
+      "quote": "这几篇我都很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 314.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 323.846
+      }
+    },
+    {
+      "title": "何人所为",
+      "author": "江户川乱步",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "确认是《罪犯是谁》的异译，明确表示喜欢。",
+      "quote": "还有何人所为，应该是罪犯是谁？这几篇我都很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 323.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 323.846
+      }
+    },
+    {
+      "title": "人间椅子",
+      "author": "江户川乱步",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍乱步文库本，称该作比较出圈。",
+      "quote": "人间椅子，这也是比较出圈的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 336.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 336.966
+      }
+    },
+    {
+      "title": "天花板上的散步者",
+      "author": "江户川乱步",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍乱步文库本中的短篇作品。",
+      "quote": "天花板上的散步者，这也是个短篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 336.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 336.966
+      }
+    },
+    {
+      "title": "孤岛之鬼",
+      "author": "江户川乱步",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍乱步文库本中的两部长篇之一。",
+      "quote": "长篇孤岛之鬼和黑蜥蜴",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 336.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 336.966
+      }
+    },
+    {
+      "title": "黑蜥蜴",
+      "author": "江户川乱步",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍乱步文库本中的两部长篇之一。",
+      "quote": "长篇孤岛之鬼和黑蜥蜴",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 336.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 336.966
+      }
+    },
+    {
+      "title": "窄门",
+      "author": "安德烈·纪德",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "是纪德套装中唯一读过的书，简述爱情故事。",
+      "quote": "他的作品我只读过窄门",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 370.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 370.822
+      }
+    },
+    {
+      "title": "违背道德的人",
+      "author": "安德烈·纪德",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示纪德作品套装，尚未阅读。",
+      "quote": "这本叫违背道德的人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 404.742
+      },
+      "evidence": {
+        "page": 1,
+        "start": 404.742
+      }
+    },
+    {
+      "title": "田园交响曲",
+      "author": "安德烈·纪德",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示纪德作品套装，尚未阅读。",
+      "quote": "田园交响曲",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 407.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 407.27
+      }
+    },
+    {
+      "title": "人间食粮",
+      "author": "安德烈·纪德",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示纪德作品套装，尚未阅读。",
+      "quote": "人间食粮，还有记得日记",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 408.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 408.998
+      }
+    },
+    {
+      "title": "纪德日记",
+      "author": "安德烈·纪德",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示纪德作品套装，称赞装帧配色。",
+      "quote": "还有记得日记整一套书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 408.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 408.998
+      }
+    },
+    {
+      "title": "旧谈鬼谈",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍三津田信三首次出版简体版的怪谈新书。",
+      "quote": "旧坛鬼谈，这是三年现三一个怪谈类的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 435.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 435.942
+      }
+    },
+    {
+      "title": "被偷走的秘密",
+      "author": "鬼马星",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍鬼马星民国密室系列作品。",
+      "quote": "叫做被偷走的秘密",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 465.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 465.35
+      }
+    },
+    {
+      "title": "风的预谋",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已读莫兰系列第二作，感觉与第一作差异很大。",
+      "quote": "这本八仙汤的感觉跟风的预谋差很多",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 500.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 642.854
+      }
+    },
+    {
+      "title": "葬礼之后的葬礼",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍莫兰系列第三作及所购版本。",
+      "quote": "叫葬礼之后的葬礼",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 500.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 500.422
+      }
+    },
+    {
+      "title": "八仙汤",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "首次阅读的鬼马星作品，与第二作风格不同。",
+      "quote": "八仙汤，这个是我读的第一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 500.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 642.854
+      }
+    },
+    {
+      "title": "演出",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示少女莫兰系列作品，感叹开本很大。",
+      "quote": "演出，这本书是少女墨兰系列的一部作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 523.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 523.974
+      }
+    },
+    {
+      "title": "夏天、烟火和我的尸体",
+      "author": "乙一",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "不满意所购版本的装帧，未评价作品内容。",
+      "quote": "夏日烟火它的幽令，说实话收到之后发现这个不是刷边",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 554.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 554.438
+      }
+    },
+    {
+      "title": "迷宫蛛",
+      "author": "鬼马星",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购买合集版，转述其在读者中的较高口碑。",
+      "quote": "我买的是合集版本的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 585.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 599.654
+      }
+    },
+    {
+      "title": "纽扣杀人案",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "简东平系列第一作，转述该书口碑较好。",
+      "quote": "这本纽扣杀人案简东平系列的第一座",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 599.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1022.95
+      }
+    },
+    {
+      "title": "蓝戒之谜",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示少女莫兰系列作品。",
+      "quote": "这本蓝界之谜少女莫兰的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 626.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 626.278
+      }
+    },
+    {
+      "title": "隔墙玫瑰",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍莫兰系列第五作，收到全新品。",
+      "quote": "隔墙玫瑰墨兰系列的第五座",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 632.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 632.39
+      }
+    },
+    {
+      "title": "猫的复生",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示莫兰系列第六作，称赞系列封面。",
+      "quote": "猫的复生墨兰系列的第六作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 669.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 669.926
+      }
+    },
+    {
+      "title": "宴无好宴",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍莫兰系列第四作，收到库存书。",
+      "quote": "墨兰系列的第四座厌无好厌",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 687.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 687.014
+      }
+    },
+    {
+      "title": "大英图书馆日历2026",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "插图精美，适合学生自用，但书写空间有限。",
+      "quote": "大英图书馆的那个就很适合我们学生党",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 730.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1603.238
+      }
+    },
+    {
+      "title": "亚瑟王和他的骑士们",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍大英图书馆日历的插图出处。",
+      "quote": "这幅插图来自于亚瑟王和他的骑士们",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 780.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 780.646
+      }
+    },
+    {
+      "title": "新天文学仪器",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍大英图书馆日历的插图出处。",
+      "quote": "来自于新天文学仪器",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 791.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 791.11
+      }
+    },
+    {
+      "title": "伦敦缩影",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "翻阅日历时介绍插图出处。",
+      "quote": "是伦敦缩影",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 807.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 807.398
+      }
+    },
+    {
+      "title": "19世纪的工业艺术",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "翻阅日历时介绍插图出处。",
+      "quote": "这幅画是19世纪的工业艺术",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 814.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 814.022
+      }
+    },
+    {
+      "title": "黑公主及其他巴西童话",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍日历插画出处，称赞插画色彩鲜亮。",
+      "quote": "这个叫黑公主及其他",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 817.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 817.382
+      }
+    },
+    {
+      "title": "林终母录",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "翻阅日历插图时提及，书名转写不清。",
+      "quote": "林终母录这些插图",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 819.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 819.942
+      }
+    },
+    {
+      "title": "复仇在我",
+      "author": "佐木隆三",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍取材于日本真实案件的犯罪作品。",
+      "quote": "佐木龙三的复仇在我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 914.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 914.214
+      }
+    },
+    {
+      "title": "龙鸟",
+      "author": "鬼马星",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍迷宫蛛系列的另一部作品。",
+      "quote": "迷宫珠这个再加上龙鸟之外",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 934.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 943.014
+      }
+    },
+    {
+      "title": "朱雀堂",
+      "author": "鬼马星",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍民国系列作品，二手溢价高但品相很好。",
+      "quote": "朱雀堂，但它的溢价已经很高了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 963.43
+      },
+      "evidence": {
+        "page": 1,
+        "start": 963.43
+      }
+    },
+    {
+      "title": "雾锁天途",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示少女莫兰系列作品。",
+      "quote": "少女墨兰系列雾锁天图",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 995.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 995.398
+      }
+    },
+    {
+      "title": "少年理发师",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "阅读兴趣不高，主要为补齐收藏而购买。",
+      "quote": "这个也不是特别想读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1039.59
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1047.206
+      }
+    },
+    {
+      "title": "被杀死的真离子",
+      "author": "今村昌弘",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "非常期待民俗禁忌与本格推理结合的新作。",
+      "quote": "这个是我非常非常期待的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1066.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1076.838
+      }
+    },
+    {
+      "title": "巴斯克维尔学院2：五签名",
+      "author": "阿里·斯坦迪什",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "青少年侦探读物，形容为侦探世界的哈利波特。",
+      "quote": "它是发生在侦探世界里的哈利波特啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1090.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1090.886
+      }
+    },
+    {
+      "title": "歪斜的复印",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍低价购入的三本书之一。",
+      "quote": "一个叫歪斜的复印是松本清章的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1118.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1118.95
+      }
+    },
+    {
+      "title": "黑背鱼之谜",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍低价购入的三本书之一。",
+      "quote": "然后黑贝鱼之谜和纯屋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1118.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1118.95
+      }
+    },
+    {
+      "title": "纯屋",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍低价购入的三本书之一，书名转写不清。",
+      "quote": "黑贝鱼之谜和纯屋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1118.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1118.95
+      }
+    },
+    {
+      "title": "犀牛旅社",
+      "author": "鬼马星",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示购入的二手书，提到书上灰尘很多。",
+      "quote": "我有印象这个犀牛旅社",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1139.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1139.334
+      }
+    },
+    {
+      "title": "萧声咽",
+      "author": "鬼马星",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "武侠悬疑作品，为补齐作者收藏而购入。",
+      "quote": "这一本书是他的一本武侠悬疑推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1193.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1196.198
+      }
+    },
+    {
+      "title": "ABC谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示以小说封面设计的阿加莎文创笔记本。",
+      "quote": "ABC萌杀案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1246.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1246.31
+      }
+    },
+    {
+      "title": "无人生还",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示阿加莎文创笔记本的封面书名。",
+      "quote": "然后这个是无人生还",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1251.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1251.718
+      }
+    },
+    {
+      "title": "东方快车谋杀案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示阿加莎文创笔记本的封面书名。",
+      "quote": "然后这个是东方快车",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1254.406
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1254.406
+      }
+    },
+    {
+      "title": "罗杰疑案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示阿加莎文创笔记本的封面书名。",
+      "quote": "罗杰一案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1260.87
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1260.87
+      }
+    },
+    {
+      "title": "尼罗河上的惨案",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示阿加莎文创笔记本的封面书名。",
+      "quote": "尼罗河上的惨",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1267.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1267.238
+      }
+    },
+    {
+      "title": "藏书室女尸之谜",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "辨认阿加莎文创笔记本上的小说封面。",
+      "quote": "这是藏书是女尸吗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1271.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1271.526
+      }
+    },
+    {
+      "title": "暮眼蝶",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示简东平系列作品，惊讶于开本尺寸。",
+      "quote": "简东平系列的木眼碟",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1315.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1315.11
+      }
+    },
+    {
+      "title": "百合花房的秘密",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示少女莫兰系列作品。",
+      "quote": "百合花房的密语少女墨兰系列",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1338.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1338.534
+      }
+    },
+    {
+      "title": "喜悦岛",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍莫兰系列第七作，也是最后一部。",
+      "quote": "喜悦岛，这个是鬼马星墨兰系列的最后一部",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1356.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1356.646
+      }
+    },
+    {
+      "title": "蔷薇的颜色",
+      "author": "鬼马星",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍鬼马星的一部非系列作品。",
+      "quote": "蔷薇的颜色，这个是它的非系列作之一",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1372.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1372.966
+      }
+    },
+    {
+      "title": "罗网",
+      "author": "刘星辰",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍网络刑警刘星辰的非虚构追凶手记。",
+      "quote": "叫罗网，一个叫做测谎师",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1388.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1388.038
+      }
+    },
+    {
+      "title": "测谎师",
+      "author": "刘星辰",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示此前开箱的非虚构系列另外一册。",
+      "quote": "一个叫做测谎师",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1388.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1388.038
+      }
+    },
+    {
+      "title": "木锡镇幽灵传",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐鬼马星作品收藏时展示。",
+      "quote": "他的这个所有的书木溪镇幽灵传",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1413.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1413.062
+      }
+    },
+    {
+      "title": "魔幻图书馆",
+      "author": "鬼马星",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示少年侦探系列作品。",
+      "quote": "这个叫做魔幻图书馆",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1429.542
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1429.542
+      }
+    },
+    {
+      "title": "苦寂回忆录",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "疑为卖家错发的书，此前未听说过。",
+      "quote": "我也没听过，就叫做苦寂回忆录",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1433.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1439.302
+      }
+    },
+    {
+      "title": "淑女之家",
+      "author": "鬼马星",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "本来订购的鬼马星作品，疑被卖家错发。",
+      "quote": "我买的是淑女之家，他可能发错了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1439.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1439.302
+      }
+    },
+    {
+      "title": "故宫日历2026年·书画版",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "装帧精致，印章设计用心，适合送父母长辈。",
+      "quote": "这个呢非常适合给家里的爸爸妈妈呀或者是长辈呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1460.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1519.398
+      }
+    },
+    {
+      "title": "故宫日历2026年·生肖版",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "马年主题富有个性，设计年轻精致，适合送朋友。",
+      "quote": "生肖款呢它更个性化一点，然后更年轻化一点",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1460.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1533.542
+      }
+    }
+  ]
+}

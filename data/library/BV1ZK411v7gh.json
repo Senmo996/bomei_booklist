@@ -1,0 +1,169 @@
+{
+  "bvid": "BV1ZK411v7gh",
+  "title": "🔍推理开箱，惊喜不断！🎁🎉🎊",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-12",
+  "pubdate": 1705069189,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 253,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "必须找到阿历克斯",
+      "author": "皮耶尔·勒迈特",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "一直很想读，期待其紧凑的叙事节奏。",
+      "quote": "是我一直一直非常想读的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 32.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 57.99
+      }
+    },
+    {
+      "title": "必须牺牲你，卡米尔",
+      "author": "皮耶尔·勒迈特",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱购入系列最终作，准备补齐前作后再读。",
+      "quote": "等到收了二之后再继续读三了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 32.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 49.99
+      }
+    },
+    {
+      "title": "必须救出罗茜",
+      "author": "皮耶尔·勒迈特",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "系列中间一册，等待优惠活动再购买。",
+      "quote": "之前便宜，现在贵了就不想买",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 36.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 36.102
+      }
+    },
+    {
+      "title": "侦探AI的现实深度学习",
+      "author": "早坂吝",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "人工智能姐妹对战的设定吸引了UP主。",
+      "quote": "这个设定还挺吸引我的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 112.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 131.11
+      }
+    },
+    {
+      "title": "犯人IA的虚妄推理",
+      "author": "早坂吝",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍系列第二作，本月未参加优惠活动。",
+      "quote": "犯人IA也是12月参加活动",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 131.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 146.342
+      }
+    },
+    {
+      "title": "死人馆事件",
+      "author": "早坂吝",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "2023年读的第一本书，觉得尚可但不突出。",
+      "quote": "我觉得还可以，不算特别好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 131.11
+      },
+      "evidence": {
+        "page": 1,
+        "start": 131.11
+      }
+    },
+    {
+      "title": "雕塑的场景",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "粉丝安利购入，抄袭故事与真实案件重合的情节很吸引人。",
+      "quote": "这个情节我看了一下是很吸我的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 165.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 165.03
+      }
+    },
+    {
+      "title": "黑夜的空白",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "简介吸引力有限，因粉丝强烈安利而购入。",
+      "quote": "不是很有想看的冲动",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 174.694
+      },
+      "evidence": {
+        "page": 1,
+        "start": 185.51
+      }
+    }
+  ]
+}

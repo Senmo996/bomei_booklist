@@ -1,0 +1,815 @@
+{
+  "bvid": "BV17ENGz4EA4",
+  "title": "国推50本佳作推荐（下）",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-03-09",
+  "pubdate": 1772985855,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 801,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "谜案演奏家",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "逻辑推理密度高，链条完整自洽，但人物呆板，缺乏公平挑战。",
+      "quote": "推理链条是比较完整的，逻辑也是比较自洽的，完成度非常之高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 6.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 24.262
+      }
+    },
+    {
+      "title": "乱神馆记·蝶梦",
+      "author": "水天一色",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "古风本土化出色，伏线严密，是个人最喜欢的作者作品。",
+      "quote": "这本书也是我个人最喜欢的水天一色的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 71.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 86.534
+      }
+    },
+    {
+      "title": "空城计",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选国推佳作第18名，具体评价见上集。",
+      "quote": "第18名空城计在上集中已经说过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 90.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 90.79
+      }
+    },
+    {
+      "title": "杀人游戏",
+      "author": "雷钧",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "五篇质量都不错，尤其喜欢密室逃脱篇的逻辑分析。",
+      "quote": "全书的5篇质量都还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 90.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 121.542
+      }
+    },
+    {
+      "title": "死刑今夜执行",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为评价国推短篇合集的标杆，排名高于《杀人游戏》。",
+      "quote": "仅次于死刑今夜执行的国推短篇合集",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 90.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 90.79
+      }
+    },
+    {
+      "title": "恐怖的火炬",
+      "author": "程小青",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为霍桑探案代表展示，系列可读性强，富有中国韵味。",
+      "quote": "有着独特的中国韵味，剧情也是比较曲折离奇的，比较推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 132.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 140.934
+      }
+    },
+    {
+      "title": "貔貅行",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "格局宏大，虽然阅读不算轻松，人物情谊和立意非常动人。",
+      "quote": "它不是酣畅淋漓的好读，但却是货真价实的值得",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 150.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 152.486
+      }
+    },
+    {
+      "title": "死亡通知单2：宿命",
+      "author": "周浩晖",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选国推佳作第22名，具体评价见上集。",
+      "quote": "第22名死亡通知单宿命在上集中说过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 174.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 174.47
+      }
+    },
+    {
+      "title": "咒语",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "持续推荐一年，时空闭环设计和情感表达都非常打动人。",
+      "quote": "这也是我推荐了一年之久的一部作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 177.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 177.958
+      }
+    },
+    {
+      "title": "三郎死亡救赎",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "结构出色，悬念与节奏俱佳，庞大布局能够自圆其说。",
+      "quote": "阅读的体验、悬念、节奏、故事都完成的不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 214.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 245.35
+      }
+    },
+    {
+      "title": "侠盗的遗产",
+      "author": "时晨",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "民国推理入门佳作，双线叙事轻松好读，误导反转出色。",
+      "quote": "轻松好读，文笔极佳，误导跟反转我都非常喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 262.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 271.846
+      }
+    },
+    {
+      "title": "鬼笑石",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选国推佳作第26名，具体评价见上集。",
+      "quote": "第26名鬼消石在上集中说过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 281.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 281.99
+      }
+    },
+    {
+      "title": "河流之齿",
+      "author": "史迈",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "吸引力不及《鱼猎》，但女性遭遇令人动容，具有警示意义。",
+      "quote": "这令人动容，也令人扼腕，值得所有女生看后警惕",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 286.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 306.438
+      }
+    },
+    {
+      "title": "鱼猎",
+      "author": "史迈",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为同系列前作提及，认为比第二部更有吸引力。",
+      "quote": "这个故事我觉得远不如鱼烈吸引我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 286.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 293.99
+      }
+    },
+    {
+      "title": "19年间谋杀小叙",
+      "author": "那多",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "恐怖氛围出色，情节紧凑，装帧加分，但解答偏弱。",
+      "quote": "恐怖氛围营造的极好，能看出作者写故事的水平是很不错的",
+      "method": "已核对",
+      "mention": {
+        "page": 1,
+        "start": 313.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 315.942
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "古风法医故事有趣，人物鲜明，法医知识丰富，建议顺读。",
+      "quote": "那1到3都非常有趣，一本一个独立的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 354.662
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记2",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "案情融入家国情怀，人物鲜明，法医知识丰富有趣。",
+      "quote": "那1到3都非常有趣，一本一个独立的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 354.662
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记3",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "故事独立又有关联，古风法医题材难得，建议按顺序读。",
+      "quote": "那1到3都非常有趣，一本一个独立的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 354.662
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记4",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "明确认为第四部表现拉胯，未纳入前三部的推荐。",
+      "quote": "第四本实在是比较拉胯，所以不放在这里一起推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 341.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 341.414
+      }
+    },
+    {
+      "title": "智齿",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选国推佳作第33名，具体评价见上集。",
+      "quote": "第33名的智齿在上集中有说道",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 372.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 372.966
+      }
+    },
+    {
+      "title": "谋杀前夜",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "多次推荐的惊喜短篇集，开局悬念强，结尾反转精彩。",
+      "quote": "我光是2025年推荐这本书，已经推荐了5六七八次了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 376.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 376.134
+      }
+    },
+    {
+      "title": "扫鼠岭",
+      "author": "呼延云",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选国推佳作第35名，具体评价见上集。",
+      "quote": "第35名扫鼠岭上集有说过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 399.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 399.686
+      }
+    },
+    {
+      "title": "幸存者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "法医秦明系列中明确建议阅读的作品，真实感强。",
+      "quote": "建议大家可以去看幸存者呀、偷窥者这几本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 429.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 429.414
+      }
+    },
+    {
+      "title": "偷窥者",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "法医秦明系列中明确建议阅读的作品，故事张力独特。",
+      "quote": "建议大家可以去看幸存者呀、偷窥者这几本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 429.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 429.414
+      }
+    },
+    {
+      "title": "气球人",
+      "author": "陈浩基",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "异能设定有趣，多视角兼具谋略与推理，喜欢后期篇目和结局。",
+      "quote": "非常有趣的设定系",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 441.414
+      },
+      "evidence": {
+        "page": 1,
+        "start": 465.99
+      }
+    },
+    {
+      "title": "凶手何时来访",
+      "author": "张小猫",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "迷时侦查组系列中偏爱的第一部，采用时空循环设定。",
+      "quote": "我比较喜欢一和四",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 490.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 498.31
+      }
+    },
+    {
+      "title": "命运突然交换",
+      "author": "张小猫",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "平行世界设定有趣，形成巧妙闭环，是系列偏爱之作。",
+      "quote": "最后一本平行世界的设定也比较有趣，形成了非常巧妙的闭环",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 490.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 510.438
+      }
+    },
+    {
+      "title": "春日之书",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "两种阅读方式趣味十足，短篇可串成长篇，但结局有些雷人。",
+      "quote": "非常有趣味性",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 521.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 528.294
+      }
+    },
+    {
+      "title": "真相推理师：复仇",
+      "author": "呼延云",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选国推佳作第40名，具体评价见上集。",
+      "quote": "40名真相推理是复仇，想见上级",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 541.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 541.19
+      }
+    },
+    {
+      "title": "御手洗浊的流浪",
+      "author": "御手洗熊猫",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "从杂志连载时期就开始阅读，非常喜欢这部短篇合集。",
+      "quote": "但是我个人是非常喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 544.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 560.934
+      }
+    },
+    {
+      "title": "坏小孩",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选国推佳作第42名，具体评价见上集。",
+      "quote": "第4243名坏小孩和化工女王的逆袭上集我说过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 578.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 578.47
+      }
+    },
+    {
+      "title": "化工女王的逆袭",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选国推佳作第43名，具体评价见上集。",
+      "quote": "第4243名坏小孩和化工女王的逆袭上集我说过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 578.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 578.47
+      }
+    },
+    {
+      "title": "写字楼的奇想日志",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "日常推理短篇集，尤其盛赞撑伞篇，其余篇目表现一般。",
+      "quote": "其余的片目差强人意，但是这一篇是真的很好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 583.398
+      },
+      "evidence": {
+        "page": 1,
+        "start": 592.39
+      }
+    },
+    {
+      "title": "无证之罪",
+      "author": "紫金陈",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "入选国推佳作第45名，具体评价见上集。",
+      "quote": "45名无证之罪上集我说过了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 598.822
+      },
+      "evidence": {
+        "page": 1,
+        "start": 598.822
+      }
+    },
+    {
+      "title": "王思成事件",
+      "author": "时晨",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列个人最爱，诡计自洽，古代元素与暴风雪山庄融合出色。",
+      "quote": "中国特色的暴风雪山庄非常推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 601.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 622.95
+      }
+    },
+    {
+      "title": "时空旅行者的沙漏",
+      "author": "方丈贵惠",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍时晨作品时，因主诡计的设定特点而联想到本书。",
+      "quote": "主轨迹让我联想到了时空旅行者的沙漏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 609.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 609.574
+      }
+    },
+    {
+      "title": "婚检一年",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "叙述性诡计评价两极，个人比较喜欢，但逊于同类前作。",
+      "quote": "我是属于比较喜欢的那一卦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 634.15
+      },
+      "evidence": {
+        "page": 1,
+        "start": 636.774
+      }
+    },
+    {
+      "title": "寒夜无声",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "特别喜欢环境和心理描写，文字有宿命感，结局略显巧合。",
+      "quote": "我个人特别喜欢这本书的环境描写和心理描写",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 650.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 650.79
+      }
+    },
+    {
+      "title": "黄",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "文笔与章节衔接极具美感，文学性突出，但诡计揭晓偏平淡。",
+      "quote": "这本书在文学性上值得中国所有退语最家学习",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 678.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 716.582
+      }
+    },
+    {
+      "title": "埋骨场",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "比较叙述性诡计时提及，认为其中第三篇的处理稍逊。",
+      "quote": "跟买股场的第三短片撞梗了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 680.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 680.71
+      }
+    },
+    {
+      "title": "放学后的小巷",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "欣赏结尾双重解答的寓意与回忆录性质，但文笔仍需提高。",
+      "quote": "结尾的几个点让我非常欣赏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 730.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 768.55
+      }
+    },
+    {
+      "title": "所有顽固的人",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "视频结尾引用其中对中国推理的期待。",
+      "quote": "最后引用所有顽固的人中对国推的最大期待",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 782.534
+      },
+      "evidence": {
+        "page": 1,
+        "start": 782.534
+      }
+    }
+  ]
+}

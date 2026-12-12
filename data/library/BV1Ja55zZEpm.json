@@ -1,0 +1,378 @@
+{
+  "bvid": "BV1Ja55zZEpm",
+  "title": "4月推理小说复盘｜月度高分推理书推荐，本月15本",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-05-09",
+  "pubdate": 1746793261,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 433,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "虚拟战争",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第一，博弈有趣，世界观和诡计设计出色。",
+      "quote": "就是斗志类型的，非常非常有趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 23.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 23.462
+      }
+    },
+    {
+      "title": "全职高手",
+      "author": "蝴蝶蓝",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读完《虚拟战争》后特别想重温。",
+      "quote": "我会特别特别的想去重温那个全职高手",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 23.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 62.406
+      }
+    },
+    {
+      "title": "血月",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第二，连续反转精彩，建议先读前作。",
+      "quote": "但紧接着再次反转，我又被骗了，干的漂亮啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 68.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 102.278
+      }
+    },
+    {
+      "title": "雪人",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《血月》的反转套路。",
+      "quote": "这不跟选人是一个套路吗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 97.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 97.286
+      }
+    },
+    {
+      "title": "刀锋",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提醒《血月》涉及本书谜底，需按顺序阅读。",
+      "quote": "这一部完全是谢底刀锋的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 102.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 102.278
+      }
+    },
+    {
+      "title": "夜旅人",
+      "author": "赵熙之",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "月度第三，穿越题材令人惊喜，偏悬疑。",
+      "quote": "非常惊喜的国推穿越类型的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 116.454
+      },
+      "evidence": {
+        "page": 1,
+        "start": 118.374
+      }
+    },
+    {
+      "title": "海报组遭遇自宣",
+      "author": "",
+      "category": "科幻与奇幻",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最惊喜，融合多种题材，兼具社会反思。",
+      "quote": "非常非常超出预期的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 144.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 161.254
+      }
+    },
+    {
+      "title": "空中飞马",
+      "author": "北村薰",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "本月最失望，认可历史地位，但个人觉得平淡。",
+      "quote": "但是对我来说真的是呃远低于预期的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 184.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 240.71
+      }
+    },
+    {
+      "title": "饿兔子跳",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "简述姑姑盗用外甥女照片网恋的故事。",
+      "quote": "姑姑盗用貌美如花外甥女照片网恋的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 252.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 254.534
+      }
+    },
+    {
+      "title": "法庭游戏",
+      "author": "五十岚律人",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "社会派结合法庭辩论，整体无功无过。",
+      "quote": "正能量版的白夜星，无功无过",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 263.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 263.046
+      }
+    },
+    {
+      "title": "白夜行",
+      "author": "东野圭吾",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《法庭游戏》的故事风格。",
+      "quote": "正能量版的白夜星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 263.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 263.046
+      }
+    },
+    {
+      "title": "夜蝉",
+      "author": "北村薰",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "尤其喜欢同名末篇，读后非常感动。",
+      "quote": "这本我还是挺喜欢的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 276.23
+      },
+      "evidence": {
+        "page": 1,
+        "start": 285.318
+      }
+    },
+    {
+      "title": "秋花",
+      "author": "北村薰",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "远超《空中飞马》，完成度不错，结局令人唏嘘。",
+      "quote": "这两本书远超空中飞卖",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 278.374
+      },
+      "evidence": {
+        "page": 1,
+        "start": 278.374
+      }
+    },
+    {
+      "title": "虫神山事件",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "民俗设定吸引人，密室简洁有效，系列佳作。",
+      "quote": "他是整个系列里数一数二的佳作，值得一看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 315.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 339.43
+      }
+    },
+    {
+      "title": "仙密本小蜜桔谜案",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "故事短小轻快，男主可爱，其他方面亮点有限。",
+      "quote": "男主的性格也很可爱，但是仅此而已",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 346.054
+      },
+      "evidence": {
+        "page": 1,
+        "start": 346.054
+      }
+    },
+    {
+      "title": "六之宫公主",
+      "author": "北村薰",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "认可作者文学功底，个人不喜欢书志学推理。",
+      "quote": "很可惜我完全不吃这一套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 357.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 384.134
+      }
+    },
+    {
+      "title": "太宰治的辞典",
+      "author": "北村薰",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "认可作者文学功底，个人不喜欢书志学推理。",
+      "quote": "很可惜我完全不吃这一套",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 357.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 384.134
+      }
+    },
+    {
+      "title": "觉醒者们",
+      "author": "东野圭吾",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "三星半（7分）",
+      "reason": "东野正常水准，部分篇目喜欢，不如去年两本。",
+      "quote": "三星半的一个作品吧，七分水准",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 388.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 388.262
+      }
+    },
+    {
+      "title": "杀戮之语",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "朋友所赠，短小精悍，叙述性诡计难得巧妙。",
+      "quote": "难得有这样巧妙的设计",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 402.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 402.982
+      }
+    }
+  ]
+}

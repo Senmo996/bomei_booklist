@@ -1,0 +1,112 @@
+{
+  "bvid": "BV13g61ByEuF",
+  "title": "深夜宝藏书单｜社会派推理教科书",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-01-31",
+  "pubdate": 1769863784,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 1294,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "昭和64年绑架案",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "五星",
+      "reason": "警媒冲突与人物心理刻画极为出色，但翻译存在问题。",
+      "quote": "我也会比较推荐给喜欢社会派，喜欢恒山秀肤的小伙伴来看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 0.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1251.782
+      }
+    },
+    {
+      "title": "存在的一切",
+      "author": "盐田武士",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "去年读过的绑架案题材长篇，引发两书比较的兴趣。",
+      "quote": "盐田武士存在的一切这本书，它也是一个绑架案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 58.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 58.182
+      }
+    },
+    {
+      "title": "追诉时效倒计时",
+      "author": "横山秀夫",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为横山秀夫描写警察的小说举例。",
+      "quote": "有单独写警察的小说，像这个追溯时效倒计时",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1184.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1184.166
+      }
+    },
+    {
+      "title": "震度零",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为横山秀夫描写警察的小说举例。",
+      "quote": "像这个震渡灵",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1184.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1184.166
+      }
+    },
+    {
+      "title": "超越极限",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为横山秀夫采用记者视角的小说举例。",
+      "quote": "他也有写到记者视角的小说，比如说超越极限等等",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1184.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1184.166
+      }
+    }
+  ]
+}

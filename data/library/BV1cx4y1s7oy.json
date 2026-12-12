@@ -1,0 +1,663 @@
+{
+  "bvid": "BV1cx4y1s7oy",
+  "title": "超好看｜推理新书大开箱，夏日空调书！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-07-26",
+  "pubdate": 1722003109,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 785,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "怪画谜案",
+      "author": "雨穴",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8到8.5分",
+      "reason": "真相揭晓时震撼又令人脊背发凉，强烈推荐。",
+      "quote": "这本书还是强烈推荐的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 8.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.59
+      }
+    },
+    {
+      "title": "怪屋谜案",
+      "author": "雨穴",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "6分",
+      "reason": "与《怪画谜案》比较时给出6分。",
+      "quote": "如果说怪物谜案，我只能给到一个6分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 8.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 8.326
+      }
+    },
+    {
+      "title": "恶意的构图",
+      "author": "深木章子",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "在读，人物关系复杂，整体比较轻松易读。",
+      "quote": "还是比较轻松易读的一个书吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 76.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 91.334
+      }
+    },
+    {
+      "title": "巨浪下的小学",
+      "author": "理查德·劳埃德·帕里",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍地震海啸中的校园悲剧，光看简介就很心痛。",
+      "quote": "光看介绍就觉得心痛不已的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 103.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 159.75
+      }
+    },
+    {
+      "title": "唐案无名：鬼门聊",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，称赞封面非常漂亮。",
+      "quote": "就封面很美很美",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 179.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 179.078
+      }
+    },
+    {
+      "title": "乱神馆记之蝶梦",
+      "author": "水天一色",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为封面设计风格相似的作品提及。",
+      "quote": "水天一色的呃乱神管击蝶梦",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 179.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 179.078
+      }
+    },
+    {
+      "title": "桐花中路私立协济医院怪谈",
+      "author": "南琅",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "一直对灵异题材感兴趣，因周边精美而购入。",
+      "quote": "但是它的周边做的超级貌美",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 210.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 237.542
+      }
+    },
+    {
+      "title": "猎证法医",
+      "author": "云起南山",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示书籍及配套手铐周边。",
+      "quote": "这应该是列动法一的一个周边",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 210.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 340.646
+      }
+    },
+    {
+      "title": "我有一座恐怖屋",
+      "author": "我会修空调",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回忆此前阅读时觉得医院相关情节很吓人。",
+      "quote": "我之前看那个我有一座恐怖屋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 265.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 265.19
+      }
+    },
+    {
+      "title": "尸魂",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到此前也有类似的剧本杀周边。",
+      "quote": "之前的尸魂也是有这样的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 308.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 308.838
+      }
+    },
+    {
+      "title": "金验无神",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对题材和装帧感兴趣，未评价内容。",
+      "quote": "那个金验无神也非常感兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 345.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 345.446
+      }
+    },
+    {
+      "title": "狩猎愉快",
+      "author": "褚盟",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "推理知识普及较全面，附赠打卡表实用，值得入手。",
+      "quote": "所以这本书呢还是比较有入手价值的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 364.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 464.838
+      }
+    },
+    {
+      "title": "谋杀的魅影",
+      "author": "褚盟",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾自己初读推理小说时的入门读物。",
+      "quote": "也是看谋杀的魅影，开始了解一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 384.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 384.806
+      }
+    },
+    {
+      "title": "一朵桔梗花",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.5分",
+      "reason": "短篇杰作，文笔出色，精装版性价比很高。",
+      "quote": "他也可以达到1个8点5分的水水平",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 484.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 501.158
+      }
+    },
+    {
+      "title": "宵待草夜情",
+      "author": "连城三纪彦",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是连城三纪彦写得最好的短篇作品。",
+      "quote": "他写的最好的短片是肖代草叶情",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 484.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 484.294
+      }
+    },
+    {
+      "title": "替身",
+      "author": "绫辻行人",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为水准略高于第三部，建议感兴趣的读者重读。",
+      "quote": "如果还有想怀念这个替身这一套书的小伙伴可以重读哟",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 538.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 612.678
+      }
+    },
+    {
+      "title": "替身S",
+      "author": "绫辻行人",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "连接第一部与第三部的重要过渡作品，建议重读。",
+      "quote": "如果还有想怀念这个替身这一套书的小伙伴可以重读哟",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 558.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 612.678
+      }
+    },
+    {
+      "title": "替身2001",
+      "author": "绫辻行人",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "水准略逊于第一部但差距不大，建议重读。",
+      "quote": "替身2001的水准不如替身，但是水准差的不多",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 558.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 600.454
+      }
+    },
+    {
+      "title": "紫云寺",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为大唐狄公案第三辑福利书展示，称赞装帧。",
+      "quote": "大唐狄宫案的5本紫云寺",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 628.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 628.102
+      }
+    },
+    {
+      "title": "项链案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为大唐狄公案第三辑福利书展示，称赞装帧。",
+      "quote": "紫云寺项链案广州案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 628.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 628.102
+      }
+    },
+    {
+      "title": "广州案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为大唐狄公案第三辑福利书展示，称赞装帧。",
+      "quote": "项链案广州案柳原图",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 628.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 628.102
+      }
+    },
+    {
+      "title": "柳园图",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为大唐狄公案第三辑福利书展示，称赞装帧。",
+      "quote": "广州案柳原图和中秋案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 628.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 628.102
+      }
+    },
+    {
+      "title": "中秋案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为大唐狄公案第三辑福利书展示，称赞装帧。",
+      "quote": "柳原图和中秋案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 628.102
+      },
+      "evidence": {
+        "page": 1,
+        "start": 628.102
+      }
+    },
+    {
+      "title": "名侦探原田亘",
+      "author": "白井智之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为在白井的作品中水准不算好，但属于难得的引进作品。",
+      "quote": "这本书呢是我觉得白景水准理不算很好的一篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 652.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 652.71
+      }
+    },
+    {
+      "title": "七个证人",
+      "author": "西村京太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "称其为神作，购入用于粉丝抽奖。",
+      "quote": "7个证人是买来啾啾啾的神作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 677.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 677.446
+      }
+    },
+    {
+      "title": "熊猫花花",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "本次购入，非常喜欢熊猫花花。",
+      "quote": "然后这次买了熊猫花花",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 683.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 683.142
+      }
+    },
+    {
+      "title": "熊猫萌兰",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾上次购买的熊猫主题书籍。",
+      "quote": "我上次买了那个熊猫萌来",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 683.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 683.142
+      }
+    },
+    {
+      "title": "花非花雾非雾",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示友情版，与此前版本封面不同，内容相同。",
+      "quote": "非花雾非雾的一个友情版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 698.47
+      },
+      "evidence": {
+        "page": 1,
+        "start": 698.47
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记1",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为这套古风推理写得不错，前三本水准很高。",
+      "quote": "尤其是123，这三本的水准很高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 716.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 722.79
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记2",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为这套古风推理写得不错，前三本水准很高。",
+      "quote": "尤其是123，这三本的水准很高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 716.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 722.79
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记3",
+      "author": "巫童",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "点评系列时明确称赞前三本水准很高。",
+      "quote": "尤其是123，这三本的水准很高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 722.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 722.79
+      }
+    },
+    {
+      "title": "检察方的罪人",
+      "author": "雫井脩介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝提供的台版福利书，提到已有简体版。",
+      "quote": "检查方的罪人，这个是拿锦修戒的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 750.438
+      },
+      "evidence": {
+        "page": 1,
+        "start": 750.438
+      }
+    },
+    {
+      "title": "怒",
+      "author": "吉田修一",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示粉丝提供的台版福利书，提到已有简体版。",
+      "quote": "几天修一的怒。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 756.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 756.166
+      }
+    },
+    {
+      "title": "阴雷",
+      "author": "李大发",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "刚自行购入又收到赠书，提及作品口碑较好。",
+      "quote": "我刚刚买了一本阴雷",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 759.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 759.494
+      }
+    }
+  ]
+}

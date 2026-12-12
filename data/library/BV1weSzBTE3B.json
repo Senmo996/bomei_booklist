@@ -1,0 +1,948 @@
+{
+  "bvid": "BV1weSzBTE3B",
+  "title": "收官之战！双十一推理书籍大开箱～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2025-12-01",
+  "pubdate": 1764524880,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 1562,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "浓雾号角",
+      "author": "雷·布拉德伯里",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示短篇集，称赞套装设计。",
+      "quote": "纸质大小开本的纸质都很好，浓雾号角",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 72.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 113.03
+      }
+    },
+    {
+      "title": "猫的睡衣",
+      "author": "雷·布拉德伯里",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示短篇集，喜欢封面颜色。",
+      "quote": "下面一本猫的睡衣，这颜色蛮好看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 72.55
+      },
+      "evidence": {
+        "page": 1,
+        "start": 141.542
+      }
+    },
+    {
+      "title": "无尽的雨",
+      "author": "雷·布拉德伯里",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示，喜欢绿色封面。",
+      "quote": "无尽的雨，这颜色我喜欢这个绿色",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 146.566
+      },
+      "evidence": {
+        "page": 1,
+        "start": 146.566
+      }
+    },
+    {
+      "title": "报丧女妖",
+      "author": "雷·布拉德伯里",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示八册套装中的单本。",
+      "quote": "依旧是三天暴丧女妖",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 153.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 153.894
+      }
+    },
+    {
+      "title": "天鹅",
+      "author": "雷·布拉德伯里",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示八册套装中的单本。",
+      "quote": "这个里面是两呃三篇天鹅",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 158.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 158.95
+      }
+    },
+    {
+      "title": "死神与少女",
+      "author": "雷·布拉德伯里",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示八册套装中的单本。",
+      "quote": "死神与少女。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 165.35
+      },
+      "evidence": {
+        "page": 1,
+        "start": 165.35
+      }
+    },
+    {
+      "title": "六月夜半",
+      "author": "雷·布拉德伯里",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示八册套装中的单本。",
+      "quote": "6月夜半。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 169.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 169.254
+      }
+    },
+    {
+      "title": "笑面人",
+      "author": "雷·布拉德伯里",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示套装最后一本，称赞整体颜值。",
+      "quote": "最后一篇笑面人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 172.422
+      },
+      "evidence": {
+        "page": 1,
+        "start": 172.422
+      }
+    },
+    {
+      "title": "保罗·霍尔特出道40周年纪念",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "限量签名纪念册，认为很有收藏意义。",
+      "quote": "这一本书还是挺有纪念意义的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 213.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 256.678
+      }
+    },
+    {
+      "title": "第七重解答",
+      "author": "保罗·霍尔特",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "已收藏另一签名版本，提及未收此书签名版。",
+      "quote": "所以没有说那个第七重解答的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 228.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 228.006
+      }
+    },
+    {
+      "title": "预测死亡的兔子",
+      "author": "红太行星",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍围绕死亡预言展开的长篇悬疑故事。",
+      "quote": "这一套预测死亡的兔子来自红太行星的一个长篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 312.966
+      },
+      "evidence": {
+        "page": 1,
+        "start": 312.966
+      }
+    },
+    {
+      "title": "C弦上的咏叹调",
+      "author": "凑佳苗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢装帧，提到作品推理成分较少。",
+      "quote": "然后这一本呢，其实推理成分是比较少的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 411.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 411.238
+      }
+    },
+    {
+      "title": "永劫馆超连续杀人事件",
+      "author": "南海游",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "尚未阅读，介绍死亡回溯设定及密室元素。",
+      "quote": "这个书因为我也没有看过，来跟大家一起拆开",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 463.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 467.334
+      }
+    },
+    {
+      "title": "虚拟的真凶",
+      "author": "理查德·奥斯曼",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍新作，听说反转多、推理性强。",
+      "quote": "听说这本书里有超多的反转",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 565.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 565.382
+      }
+    },
+    {
+      "title": "饭桌追凶",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比另一部舒适推理作品。",
+      "quote": "有一点点像饭桌追凶的感觉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 602.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 602.982
+      }
+    },
+    {
+      "title": "唐人街黄阿姨探案：嫌疑人来喝下午茶",
+      "author": "杰西·苏坦托",
+      "category": "日常与治愈",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对舒适推理题材感兴趣，尚未评价阅读体验。",
+      "quote": "这本书我也是兴趣比较大的，比较感兴趣",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 602.982
+      },
+      "evidence": {
+        "page": 1,
+        "start": 602.982
+      }
+    },
+    {
+      "title": "绑架游戏",
+      "author": "东野圭吾",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱提及新出的刷边版本。",
+      "quote": "东野的一本绑架游戏非常快就出来了一个刷编",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 846.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 846.278
+      }
+    },
+    {
+      "title": "雾越邸暴雪谜局",
+      "author": "绫辻行人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "暴风雪山庄结合童谣杀人，认为水准超过多部馆系列作品。",
+      "quote": "我觉得它水准很高，暴风雪山庄",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 864.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 881.798
+      }
+    },
+    {
+      "title": "钟表馆事件",
+      "author": "绫辻行人",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为馆系列高水准作品，排名高于雾越邸。",
+      "quote": "它绝对是超过很多很多馆的，仅次于钟表馆和",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 864.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 864.038
+      }
+    },
+    {
+      "title": "黑暗馆事件",
+      "author": "绫辻行人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "与钟表馆并列作为高水准作品的比较标杆。",
+      "quote": "黑暗管吧，我觉得它水准很高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 881.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 881.798
+      }
+    },
+    {
+      "title": "校园踩水天",
+      "author": "杜公子",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为补齐收藏而购买，此前一直未找到。",
+      "quote": "然后一直在多抓鱼抓，然后也没抓着",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 913.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 924.006
+      }
+    },
+    {
+      "title": "幽世的药剂师1",
+      "author": "绀野天龙",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因作者前作及医疗推理题材而感兴趣。",
+      "quote": "所以我对这个医疗推理也挺感兴趣的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 943.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 943.91
+      }
+    },
+    {
+      "title": "幽世的药剂师2",
+      "author": "绀野天龙",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与第一册一起购入，对医疗推理题材感兴趣。",
+      "quote": "优势的药剂师，呃，他出了一和2",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 943.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 943.91
+      }
+    },
+    {
+      "title": "炼金术士的消失",
+      "author": "绀野天龙",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾作者前作，认为两本推理水准都较高。",
+      "quote": "那两本是建筑推理水准是比较高的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 943.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 943.91
+      }
+    },
+    {
+      "title": "炼金术士的密室",
+      "author": "绀野天龙",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "回顾作者前作，认为两本推理水准都较高。",
+      "quote": "那两本是建筑推理水准是比较高的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 943.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 943.91
+      }
+    },
+    {
+      "title": "有顶天家族",
+      "author": "森见登美彦",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因口碑和奇幻题材抱有期待，准备阅读。",
+      "quote": "所以还是对他还是抱有期待吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 992.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1006.566
+      }
+    },
+    {
+      "title": "有顶天家族：二代目归来",
+      "author": "森见登美彦",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与前作一起购入，提及豆瓣评价较高。",
+      "quote": "这两本书在豆瓣评分上分数都很高啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 992.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 992.262
+      }
+    },
+    {
+      "title": "企鹅公路",
+      "author": "森见登美彦",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "读过的森见登美彦作品，个人不太喜欢。",
+      "quote": "企鹅公路，然后个人不是特别喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 992.262
+      },
+      "evidence": {
+        "page": 1,
+        "start": 992.262
+      }
+    },
+    {
+      "title": "九命灵猫",
+      "author": "",
+      "category": "少儿推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "猫特工套装赠书，介绍新手特工主题，尚未阅读。",
+      "quote": "九命灵猫是一个新手特工",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1044.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1111.462
+      }
+    },
+    {
+      "title": "鼠爪下的猫",
+      "author": "",
+      "category": "少儿推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "猫特工套装赠书，介绍守护家园主题。",
+      "quote": "鼠爪下的猫是一个家园守护类型的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1044.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1111.462
+      }
+    },
+    {
+      "title": "玫瑰镇谍影",
+      "author": "",
+      "category": "少儿推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "猫特工套装赠书，介绍双面间谍主题。",
+      "quote": "玫瑰阵谍影是一个双面间谍",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1044.39
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1111.462
+      }
+    },
+    {
+      "title": "巧克力陷阱",
+      "author": "",
+      "category": "少儿推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "猫特工套装赠书，介绍保护线人的任务。",
+      "quote": "巧克力陷阱，它是",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1051.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1111.462
+      }
+    },
+    {
+      "title": "哈瓦纳特派员",
+      "author": "",
+      "category": "少儿推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "拆开介绍故事和插图，认为适合亲子共读。",
+      "quote": "大概我觉得就是亲子共读30分钟，应该是差不多",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1051.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1165.734
+      }
+    },
+    {
+      "title": "九龙",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因书上有图书馆编号决定退货，未评价内容。",
+      "quote": "我不收所有带图书馆编号的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1250.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1250.022
+      }
+    },
+    {
+      "title": "伊凡·伊里奇之死",
+      "author": "列夫·托尔斯泰",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍描写死亡的中篇小说集，提及豆瓣高分。",
+      "quote": "这本书豆瓣评分是9点1分，非常高",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1271.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1283.654
+      }
+    },
+    {
+      "title": "淑女之家",
+      "author": "鬼马星",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "收到补寄的小说，明确推荐的是改编电视剧。",
+      "quote": "推荐大家去看那个电视剧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1310.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1348.358
+      }
+    },
+    {
+      "title": "普记回忆录",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前商家寄错的书。",
+      "quote": "记成了什么普记回忆录",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1314.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1314.886
+      }
+    },
+    {
+      "title": "荒唐判决",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因他人年度复盘中的好评购入法庭推理。",
+      "quote": "我看到有人的那个年度复盘里面说这本比第13个陪审员要好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1363.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1363.878
+      }
+    },
+    {
+      "title": "第十三个陪审员",
+      "author": "史蒂夫·卡瓦纳",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "转述他人比较两部法庭推理时提及。",
+      "quote": "这本比第13个陪审员要好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1363.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1363.878
+      }
+    },
+    {
+      "title": "林肯律师",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "想读很久，一直拖延未读。",
+      "quote": "其实我是很想看林肯律师的，想看非常非常久了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1363.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1363.878
+      }
+    },
+    {
+      "title": "我生命中的那些恶女人",
+      "author": "鬼马星",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示刚收到的鬼马星作品。",
+      "quote": "也是呃鬼马星作品，我生命中的那些恶女人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1387.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1387.654
+      }
+    },
+    {
+      "title": "消失的船员",
+      "author": "西村京太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因套装便宜购入，表示不打算阅读。",
+      "quote": "呃，我是不打算看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1416.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1431.654
+      }
+    },
+    {
+      "title": "红帆船",
+      "author": "西村京太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与新书一起凑单购入，表示不打算阅读。",
+      "quote": "呃，我是不打算看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1416.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1431.654
+      }
+    },
+    {
+      "title": "天使的伤痕",
+      "author": "西村京太郎",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "称为必读作品，认为特别好看。",
+      "quote": "天使的伤痕是必看的，特别好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1431.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1431.654
+      }
+    },
+    {
+      "title": "终点站杀人事件",
+      "author": "西村京太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是被低估的时刻表诡计佳作，可列作者四大神作。",
+      "quote": "终点站杀人贼好看，这个是被埋没了的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1431.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1431.654
+      }
+    },
+    {
+      "title": "七个证人",
+      "author": "西村京太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列入西村京太郎的四大神作。",
+      "quote": "天使的伤痕7个证人和双曲线这四本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1445.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1445.126
+      }
+    },
+    {
+      "title": "双曲线杀人案",
+      "author": "西村京太郎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "列入西村京太郎的四大神作。",
+      "quote": "天使的伤痕7个证人和双曲线这四本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1445.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1445.126
+      }
+    },
+    {
+      "title": "复仇在我",
+      "author": "佐木隆三",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "对犯罪纪实题材特别感兴趣，出版后已自行购买。",
+      "quote": "这个书我特别感兴趣，所以一出我就买了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1482.118
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1497.99
+      }
+    },
+    {
+      "title": "律师与权力",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "阅读简介后被真实辩护案件吸引，期待阅读。",
+      "quote": "我读了他的这个介绍，他现在严重的吸引了我的注意",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 1497.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 1546.854
+      }
+    }
+  ]
+}

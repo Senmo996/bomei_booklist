@@ -1,0 +1,435 @@
+{
+  "bvid": "BV1et4y1o7Li",
+  "title": "12月推理月度复盘～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-12",
+  "pubdate": 1704989488,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 441,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "恶之教典",
+      "author": "贵志祐介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第一，恐怖氛围深入骨髓，入选年度榜单。",
+      "quote": "毫无疑问，这本书绝对可以入选",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 10.95
+      },
+      "evidence": {
+        "page": 1,
+        "start": 10.95
+      }
+    },
+    {
+      "title": "黑暗之家",
+      "author": "贵志祐介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为恐怖程度标杆，认为远胜《玻璃之锤》。",
+      "quote": "远远不如临时的课堂和黑暗之家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 21.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 66.598
+      }
+    },
+    {
+      "title": "大逃杀",
+      "author": "高见广春",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《恶之教典》的高潮情节。",
+      "quote": "最后的高潮情节很像大逃杀和素青之门",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 21.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 21.254
+      }
+    },
+    {
+      "title": "肃清之门",
+      "author": "黑武洋",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比《恶之教典》的高潮情节。",
+      "quote": "最后的高潮情节很像大逃杀和素青之门",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 21.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 21.254
+      }
+    },
+    {
+      "title": "恶魔少年",
+      "author": "",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第二，社会派最佳，兼具社会性与诡计。",
+      "quote": "不仅有社会，还有轨迹相当不错的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 41.926
+      },
+      "evidence": {
+        "page": 1,
+        "start": 52.678
+      }
+    },
+    {
+      "title": "玻璃之锤",
+      "author": "贵志祐介",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月第三，多重解答有亮点，但真相朴素。",
+      "quote": "第三名，玻璃之锤。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 58.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 58.182
+      }
+    },
+    {
+      "title": "饿狼之夜",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最大惊喜，低开高走，十一篇都不错。",
+      "quote": "11个短片竟然每一篇都不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 77.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 79.302
+      }
+    },
+    {
+      "title": "替身S",
+      "author": "绫辻行人",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，内容注水严重，仅有承接作用。",
+      "quote": "这本书水太大了，200多页，至少灌了200页的水",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 108.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 114.63
+      }
+    },
+    {
+      "title": "替身2001",
+      "author": "绫辻行人",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽有注水，但故事有趣，人物刻画出色。",
+      "quote": "但是比较有趣。人物的刻画非常好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 114.63
+      },
+      "evidence": {
+        "page": 1,
+        "start": 335.686
+      }
+    },
+    {
+      "title": "周四推理俱乐部",
+      "author": "理查德·奥斯曼",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "第一部最无聊，仅个别情节喜欢。",
+      "quote": "但是他的故事太无聊了，故事真的太无聊了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 129.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 157.606
+      }
+    },
+    {
+      "title": "活了两次的男人",
+      "author": "理查德·奥斯曼",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "节奏略有改善，但废话多，谜面弱，仅适合消遣。",
+      "quote": "其实其中一大半都是没啥用的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 166.598
+      },
+      "evidence": {
+        "page": 1,
+        "start": 171.846
+      }
+    },
+    {
+      "title": "消失的子弹",
+      "author": "理查德·奥斯曼",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "三部中节奏最好，结尾有触动，不建议本格迷入手。",
+      "quote": "那最后的那颗消失的子弹的意义让我是比较有触动",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 191.014
+      },
+      "evidence": {
+        "page": 1,
+        "start": 192.326
+      }
+    },
+    {
+      "title": "希望庄",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "日常谜题乏味，社会性不足，缺乏厚度与深度。",
+      "quote": "没有厚度，也没有深度，不是很推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 219.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 234.694
+      }
+    },
+    {
+      "title": "有人自林中坠落",
+      "author": "蒲熠星",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "正文6分，正文加解说8分",
+      "reason": "叙述故作玄虚，诡计单薄，过度依赖外部解读。",
+      "quote": "如果是只有正文的话，我只能给到6分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 243.174
+      },
+      "evidence": {
+        "page": 1,
+        "start": 272.454
+      }
+    },
+    {
+      "title": "跷跷板妖怪",
+      "author": "伊坂幸太郎",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "婆媳问题的另类解读，但推理弱，读来困倦。",
+      "quote": "推理很弱，读的昏昏欲睡",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 292.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 297.03
+      }
+    },
+    {
+      "title": "ZOO",
+      "author": "乙一",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "暗黑短篇集元素丰富，对人性思考深刻，常读常新。",
+      "quote": "而且这是一本常读常新的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 297.03
+      },
+      "evidence": {
+        "page": 1,
+        "start": 310.278
+      }
+    },
+    {
+      "title": "鼠男",
+      "author": "道尾秀介",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "虽有多重反转，但个人不喜欢，认为未达到及格水平。",
+      "quote": "我不太喜欢这篇，我认为他没有达到一个及格的水准",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 351.046
+      },
+      "evidence": {
+        "page": 1,
+        "start": 351.046
+      }
+    },
+    {
+      "title": "杀意的临界点",
+      "author": "道尾秀介",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "略好于《鼠男》，反转有意外性，但设计略刻意。",
+      "quote": "有点刻意，但是意外性是有的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 359.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 372.87
+      }
+    },
+    {
+      "title": "恶魔之家",
+      "author": "",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "纪实虐童事件残忍压抑，尤其劝退有孩子的读者。",
+      "quote": "建议有娃的不要看这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 406.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 409.798
+      }
+    },
+    {
+      "title": "迷路庄的惨剧",
+      "author": "横沟正史",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "月末互动环节分享的三本书之一。",
+      "quote": "麋鹿庄的惨剧，监视和很久很久以前2",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 418.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 418.886
+      }
+    },
+    {
+      "title": "监视",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "月末互动环节分享的三本书之一。",
+      "quote": "麋鹿庄的惨剧，监视和很久很久以前2",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 418.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 418.886
+      }
+    },
+    {
+      "title": "很久很久以前2",
+      "author": "青柳碧人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "月末互动环节分享的三本书之一。",
+      "quote": "监视和很久很久以前2",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 418.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 418.886
+      }
+    }
+  ]
+}

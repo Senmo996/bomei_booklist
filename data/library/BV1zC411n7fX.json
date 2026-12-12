@@ -1,0 +1,321 @@
+{
+  "bvid": "BV1zC411n7fX",
+  "title": "必收！井上真伪亲签，开箱大满足～书与文具缺一不可！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-04-24",
+  "pubdate": 1713890883,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 580,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "黑书",
+      "author": "奥尔罕·帕慕克",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "兼具文学与推理元素，装帧不错，建议感兴趣的读者入手。",
+      "quote": "这本书如果大家有感兴趣的话，可以冲一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 78.278
+      },
+      "evidence": {
+        "page": 1,
+        "start": 151.366
+      }
+    },
+    {
+      "title": "维谷课",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《黑书》时联想到的相似情节。",
+      "quote": "不由自主的想到了维谷课的情节",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 151.366
+      },
+      "evidence": {
+        "page": 1,
+        "start": 151.366
+      }
+    },
+    {
+      "title": "越界",
+      "author": "桐野夏生",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示书友赠书，提到目前已经很难买到。",
+      "quote": "越界这一本呢其实现在也已经很不好买了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 160.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 182.31
+      }
+    },
+    {
+      "title": "异常",
+      "author": "桐野夏生",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "最喜欢的桐野夏生作品，可与个人推理十佳并驾齐驱。",
+      "quote": "异常可以完全与我推理生涯的所有top ten的作品定驾齐驱",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 160.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 174.31
+      }
+    },
+    {
+      "title": "葡萄球菌",
+      "author": "道尾秀介",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱展示新书，介绍宣传语及马卡龙色系封面。",
+      "quote": "到尾秀界的葡萄球菌",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 191.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 191.846
+      }
+    },
+    {
+      "title": "骗子家族",
+      "author": "道尾秀介",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举道尾秀介近期再版的作品。",
+      "quote": "包括像在版的骗子家族、鼠男",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 193.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 193.67
+      }
+    },
+    {
+      "title": "鼠男",
+      "author": "道尾秀介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举道尾秀介近期再版的作品。",
+      "quote": "包括像在版的骗子家族、鼠男",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 193.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 193.67
+      }
+    },
+    {
+      "title": "所罗门之犬",
+      "author": "道尾秀介",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "列举道尾秀介近期出版的作品。",
+      "quote": "鼠男呃，所罗门之犬",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 193.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 193.67
+      }
+    },
+    {
+      "title": "雷神",
+      "author": "道尾秀介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提及新出的简体中文版。",
+      "quote": "新出的简体中文的雷神等等",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 193.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 193.67
+      }
+    },
+    {
+      "title": "第一次",
+      "author": "岛本理生、辻村深月、宫部美雪、森绘都",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因书友推荐最后一篇而入手，计划本月优先阅读。",
+      "quote": "非常期待我这个月就要优先把它先读掉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 220.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 253.382
+      }
+    },
+    {
+      "title": "追诉时效倒计时",
+      "author": "横山秀夫",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是横山秀夫最优秀的短篇作品，极力推荐。",
+      "quote": "这本书是我认为衡山秀夫最优秀的短篇作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 257.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 277.254
+      }
+    },
+    {
+      "title": "剪刀男",
+      "author": "殊能将之",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢该书，已有旧版，此次收到新版赠书。",
+      "quote": "这两本都是我非常非常喜欢的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 328.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 328.71
+      }
+    },
+    {
+      "title": "理由",
+      "author": "宫部美雪",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "非常喜欢该书，已有旧版，此次收到新版赠书。",
+      "quote": "这两本都是我非常非常喜欢的书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 328.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 328.71
+      }
+    },
+    {
+      "title": "圣女的毒杯",
+      "author": "井上真伪",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "展示亲签版，因可能绝版建议感兴趣的读者尽快购买。",
+      "quote": "所以感兴趣的话，大家可以呃尽快买一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 361.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 389.702
+      }
+    },
+    {
+      "title": "那种可能性早已料及",
+      "author": "井上真伪",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "因亲签版售罄后可能绝版，建议感兴趣的读者尽快购买。",
+      "quote": "所以感兴趣的话，大家可以呃尽快买一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 389.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 389.702
+      }
+    },
+    {
+      "title": "恋与禁忌的述语论理",
+      "author": "井上真伪",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "因亲签版售罄后可能绝版，建议感兴趣的读者尽快购买。",
+      "quote": "所以感兴趣的话，大家可以呃尽快买一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 389.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 389.702
+      }
+    }
+  ]
+}

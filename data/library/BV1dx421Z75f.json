@@ -1,0 +1,568 @@
+{
+  "bvid": "BV1dx421Z75f",
+  "title": "推理小说超长开箱！堆积如山的快递～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-02-24",
+  "pubdate": 1708712414,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 647,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "蝙蝠",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "活动购入的哈利警探系列处女作，尚未开读。",
+      "quote": "但是我还没有开始读它",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 71.142
+      }
+    },
+    {
+      "title": "蟑螂",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "活动购入的哈利警探系列作品，尚未开读。",
+      "quote": "然后还有这个蟑螂",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 48.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 48.198
+      }
+    },
+    {
+      "title": "焦渴",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "活动购入的哈利警探系列作品，尚未开读。",
+      "quote": "加上这个娇可和猎豹这四本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 50.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 50.886
+      }
+    },
+    {
+      "title": "猎豹",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "活动购入的哈利警探系列作品，尚未开读。",
+      "quote": "加上这个娇可和猎豹这四本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 50.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 50.886
+      }
+    },
+    {
+      "title": "警察",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍家中已有的哈利警探系列藏书。",
+      "quote": "我家里还有像警察雪人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 57.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 57.574
+      }
+    },
+    {
+      "title": "雪人",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍家中已有的哈利警探系列藏书。",
+      "quote": "我家里还有像警察雪人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 57.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 57.574
+      }
+    },
+    {
+      "title": "知更鸟",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍家中已有的哈利警探系列藏书。",
+      "quote": "还有知棚鸟那几本我都有",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 57.574
+      },
+      "evidence": {
+        "page": 1,
+        "start": 57.574
+      }
+    },
+    {
+      "title": "猎头游戏",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱介绍作者的非系列作品。",
+      "quote": "然后这一本猎头游戏",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 75.526
+      },
+      "evidence": {
+        "page": 1,
+        "start": 75.526
+      }
+    },
+    {
+      "title": "夜星之子",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱提及近期新出的作品。",
+      "quote": "这本夜星之子也是最近比较新出的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 79.878
+      },
+      "evidence": {
+        "page": 1,
+        "start": 79.878
+      }
+    },
+    {
+      "title": "雪地之血",
+      "author": "尤·奈斯博",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "虽提到口碑相对较弱，仍推荐趁活动入手。",
+      "quote": "还是比较推荐大家入的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 84.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 84.038
+      }
+    },
+    {
+      "title": "大唐狄公案·广州案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "趁活动购入第三辑单本，计划收齐系列。",
+      "quote": "大唐狄公案第三集的广州案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 101.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 101.062
+      }
+    },
+    {
+      "title": "大唐狄公案·中秋案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前推荐过，读后觉得不错。",
+      "quote": "中秋案和柳原图嗯，那个是我随便买的两本，我觉得还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 101.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 101.062
+      }
+    },
+    {
+      "title": "大唐狄公案·柳园图",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "此前推荐过，读后觉得不错。",
+      "quote": "中秋案和柳原图嗯，那个是我随便买的两本，我觉得还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 101.062
+      },
+      "evidence": {
+        "page": 1,
+        "start": 101.062
+      }
+    },
+    {
+      "title": "新干线劫持案",
+      "author": "山村美纱",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入老版短篇集，听说口碑不错，尚待读。",
+      "quote": "山村美沙的新干性结石案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 160.998
+      },
+      "evidence": {
+        "page": 1,
+        "start": 160.998
+      }
+    },
+    {
+      "title": "诗语",
+      "author": "山村美纱",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回忆以前读过的作品，UP主记不清书名。",
+      "quote": "看过一个他的什么诗语还是什么",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 177.734
+      },
+      "evidence": {
+        "page": 1,
+        "start": 177.734
+      }
+    },
+    {
+      "title": "裁判有误",
+      "author": "安东尼·伯克莱",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "看好轻松讽刺的法庭推理，推荐趁绝版涨价前入手。",
+      "quote": "我还是推荐大家入这一本啊",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 213.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 270.47
+      }
+    },
+    {
+      "title": "毒巧克力命案",
+      "author": "安东尼·伯克莱",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "明确表示非常好看，自己非常喜欢。",
+      "quote": "毒巧克力命案非常好看，我非常喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 213.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 213.094
+      }
+    },
+    {
+      "title": "大唐狄公案·项链案",
+      "author": "高罗佩",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入第三辑单本，称赞装帧和内页。",
+      "quote": "这个也是第三集的项链案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 284.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 284.838
+      }
+    },
+    {
+      "title": "执念",
+      "author": "雷米",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入待读，提醒旧版《殉罪者》读者避免重复购买。",
+      "quote": "原来的老书应该是叫殉罪者",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 307.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 307.718
+      }
+    },
+    {
+      "title": "来了",
+      "author": "泽村伊智",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "首次购入作者的代表性恐怖作品，尚未读过。",
+      "quote": "一个叫来了，一个叫丧偶人丧演人偶",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 333.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 333.158
+      }
+    },
+    {
+      "title": "丧眼人偶",
+      "author": "泽村伊智",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "与《来了》一起购入的恐怖作品，尚未阅读。",
+      "quote": "一个叫丧偶人丧演人偶",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 333.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 333.158
+      }
+    },
+    {
+      "title": "寒夜无声",
+      "author": "",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "读到六十页，觉得行文流畅，等读完再评价。",
+      "quote": "阅读起来很丝滑的一本书，等看完了给大家一个反馈",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 359.27
+      },
+      "evidence": {
+        "page": 1,
+        "start": 404.902
+      }
+    },
+    {
+      "title": "天使降临之塔",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "被两极分化的评价吸引，经书友安利购入。",
+      "quote": "就这种评价眼就分化的很吸引我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 410.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 425.19
+      }
+    },
+    {
+      "title": "紫阳花日记",
+      "author": "渡边淳一",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "想读三四年的夫妻心理博弈小说，趁活动购入。",
+      "quote": "应该想读了三4年了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 450.182
+      },
+      "evidence": {
+        "page": 1,
+        "start": 490.534
+      }
+    },
+    {
+      "title": "失乐园",
+      "author": "渡边淳一",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "转述《紫阳花日记》封面评价时作对比。",
+      "quote": "如果说诗乐园演绎的是爱情的理想版",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 482.726
+      },
+      "evidence": {
+        "page": 1,
+        "start": 482.726
+      }
+    },
+    {
+      "title": "足利女童连续失踪事件",
+      "author": "清水洁",
+      "category": "文学与非虚构",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "钦佩作者追踪真相的精神，建议感兴趣的读者阅读。",
+      "quote": "感兴趣的可以去看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 508.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 543.846
+      }
+    },
+    {
+      "title": "桶川跟踪狂杀人事件",
+      "author": "清水洁",
+      "category": "文学与非虚构",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "提及涉及舆论的纪实作品，建议感兴趣的读者阅读。",
+      "quote": "感兴趣的可以去看一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 508.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 543.846
+      }
+    },
+    {
+      "title": "恶魔的彩球歌",
+      "author": "横沟正史",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入品相更好的版本替换旧藏，计划阅读。",
+      "quote": "而且还带妖封，非常好",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 562.214
+      },
+      "evidence": {
+        "page": 1,
+        "start": 567.27
+      }
+    },
+    {
+      "title": "马比斯",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后一件开箱物品，仅口头报出疑似书名。",
+      "quote": "马比斯呃最后是个全家福",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 621.638
+      },
+      "evidence": {
+        "page": 1,
+        "start": 621.638
+      }
+    }
+  ]
+}

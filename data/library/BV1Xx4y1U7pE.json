@@ -1,0 +1,701 @@
+{
+  "bvid": "BV1Xx4y1U7pE",
+  "title": "巨巨巨型推理书籍开箱～",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-03-21",
+  "pubdate": 1710950469,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 759,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "扮演者游戏",
+      "author": "赵婧怡",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "短篇合集，设定较常见，期待作者玩出新花样。",
+      "quote": "看看他能用这些老的设定玩出什么新的花样吧",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 36.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 102.31
+      }
+    },
+    {
+      "title": "深藏于骨",
+      "author": "赵婧怡",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前读过，认为写得还不错。",
+      "quote": "嗯，写的还不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 43.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 49.478
+      }
+    },
+    {
+      "title": "魔眼之匣谜案",
+      "author": "今村昌弘",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用来类比预告死亡的故事设定。",
+      "quote": "这个就跟那个魔眼之侠是一样的设定",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 76.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 76.934
+      }
+    },
+    {
+      "title": "秘密",
+      "author": "东野圭吾",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "作为灵魂交换设定的经典作品举例。",
+      "quote": "包括最经典的就是秘密",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 87.974
+      },
+      "evidence": {
+        "page": 1,
+        "start": 87.974
+      }
+    },
+    {
+      "title": "七次死的男人",
+      "author": "西泽保彦",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "两次用于类比时间循环类推理作品。",
+      "quote": "重复的重复死去的一天，这个就是妻死男",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 91.494
+      },
+      "evidence": {
+        "page": 1,
+        "start": 91.494
+      }
+    },
+    {
+      "title": "阳光劫匪日常与袭击",
+      "author": "伊坂幸太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "补齐系列收藏，介绍了幽默风格和人物设定。",
+      "quote": "年轻人去抢劫银行的事儿是比较幽默的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 106.31
+      },
+      "evidence": {
+        "page": 1,
+        "start": 122.598
+      }
+    },
+    {
+      "title": "摩登时代",
+      "author": "伊坂幸太郎",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱购入，介绍豆瓣评分及关联作品。",
+      "quote": "另外一本一版星太郎的摩登时代",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 163.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.462
+      }
+    },
+    {
+      "title": "金色梦乡",
+      "author": "伊坂幸太郎",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《摩登时代》时提到的兄弟篇。",
+      "quote": "也是金色梦乡的兄弟篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 178.022
+      },
+      "evidence": {
+        "page": 1,
+        "start": 178.022
+      }
+    },
+    {
+      "title": "守夜者2：黑暗潜能",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱购入系列第二册，正在逐册收集。",
+      "quote": "秦明守夜者这第二本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 210.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 210.854
+      }
+    },
+    {
+      "title": "守夜者：罪案终结者的觉醒",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前已经收到系列第一册。",
+      "quote": "上次给大家看到，我已经收一了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 210.854
+      },
+      "evidence": {
+        "page": 1,
+        "start": 210.854
+      }
+    },
+    {
+      "title": "2021年中国悬疑小说精选",
+      "author": "华斯比",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "逐年收集短篇选集，认为系列水准参差不齐。",
+      "quote": "其实它的水准水平参差不齐，但都是短篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 303.75
+      },
+      "evidence": {
+        "page": 1,
+        "start": 313.702
+      }
+    },
+    {
+      "title": "本店招牌菜",
+      "author": "斯坦利·艾林",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "因同类作品比较而购入，建议感兴趣者趁早购买。",
+      "quote": "感兴趣的宝就就是赶紧买一下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 335.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 364.582
+      }
+    },
+    {
+      "title": "拿破仑狂",
+      "author": "阿刀田高",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "读过后明确表示非常好看。",
+      "quote": "因为拿破仑狂真的非常好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 338.246
+      },
+      "evidence": {
+        "page": 1,
+        "start": 346.822
+      }
+    },
+    {
+      "title": "助手的自我修养",
+      "author": "陆烨华",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "书友推荐，准备再给作者一次机会。",
+      "quote": "再看看这个助手的自我修养",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 371.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 391.718
+      }
+    },
+    {
+      "title": "今夜宜有彩虹",
+      "author": "陆烨华",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "书友推荐后购入，尚待读完评价。",
+      "quote": "还有今夜优彩虹怎么样",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 373.446
+      },
+      "evidence": {
+        "page": 1,
+        "start": 391.718
+      }
+    },
+    {
+      "title": "逐心记",
+      "author": "陆烨华",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "读后挺失望，暂时降低了对作者的阅读兴趣。",
+      "quote": "挺失望的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 382.086
+      },
+      "evidence": {
+        "page": 1,
+        "start": 383.174
+      }
+    },
+    {
+      "title": "背之眼",
+      "author": "道尾秀介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "从贴吧书友处购入，对价格和品相满意。",
+      "quote": "我从贴吧书友那边收到的贝之眼",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 403.462
+      },
+      "evidence": {
+        "page": 1,
+        "start": 403.462
+      }
+    },
+    {
+      "title": "骸之爪",
+      "author": "道尾秀介",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "正在向书友求购。",
+      "quote": "如果有要出亥之爪的也可以联系我",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 413.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 413.702
+      }
+    },
+    {
+      "title": "2023年中国悬疑推理小说精选",
+      "author": "华斯比",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因书友推荐其中一篇短篇而开始收集。",
+      "quote": "有一个小伙伴推荐说这里面有一本有一篇短片还挺不错的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 424.486
+      },
+      "evidence": {
+        "page": 1,
+        "start": 427.334
+      }
+    },
+    {
+      "title": "2022年中国悬疑推理小说精选",
+      "author": "华斯比",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示收集到的年度选集，尚有现货。",
+      "quote": "这个也是20232022",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 439.302
+      },
+      "evidence": {
+        "page": 1,
+        "start": 439.302
+      }
+    },
+    {
+      "title": "拨开迷雾",
+      "author": "雫井脩介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱新书，提到封面与卡尔作品相似。",
+      "quote": "啊，拨开明雾。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 459.206
+      },
+      "evidence": {
+        "page": 1,
+        "start": 459.206
+      }
+    },
+    {
+      "title": "邻居",
+      "author": "雫井脩介",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前读过，提及其口碑和知名度。",
+      "quote": "其实邻居是口碑最好，大家最广为人知的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 460.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 468.71
+      }
+    },
+    {
+      "title": "燃烧的法庭",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于比较《拨开迷雾》的封面设计。",
+      "quote": "这个封面做的有点像卡尔的那个燃烧燃烧的法庭",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 463.814
+      },
+      "evidence": {
+        "page": 1,
+        "start": 463.814
+      }
+    },
+    {
+      "title": "检察方的罪人",
+      "author": "雫井脩介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾此前读过的三部同作者作品。",
+      "quote": "他之前我读过他三本书，检查检察方的罪人",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 468.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 468.71
+      }
+    },
+    {
+      "title": "希望之罪",
+      "author": "雫井脩介",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "家庭伦理困境引发强烈共鸣，明确推荐阅读。",
+      "quote": "探讨是很能引起我共鸣的一本书吧。我很推荐大家去读",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 468.71
+      },
+      "evidence": {
+        "page": 1,
+        "start": 517.126
+      }
+    },
+    {
+      "title": "2016年中国悬疑小说精选",
+      "author": "华斯比",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开箱年度选集，因品相太差考虑退货。",
+      "quote": "我就可能考虑退货，因为它的品相太差",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 529.158
+      },
+      "evidence": {
+        "page": 1,
+        "start": 559.59
+      }
+    },
+    {
+      "title": "替身计划",
+      "author": "山泽晴雄",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "展示新星出版社新出的作品。",
+      "quote": "新星最新的一本山泽情雄的替身计划",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 568.806
+      },
+      "evidence": {
+        "page": 1,
+        "start": 568.806
+      }
+    },
+    {
+      "title": "华丽的绑架",
+      "author": "西村京太郎",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "购入新书，因作者其他作品口碑普通而预期较低。",
+      "quote": "这本书我没有抱太大的期望",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 588.134
+      },
+      "evidence": {
+        "page": 1,
+        "start": 599.686
+      }
+    },
+    {
+      "title": "守夜者3：生死盲点",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "结合前文已收前两册及仅缺第四册，可知为第三册。",
+      "quote": "这边我还挺满意的，现在就差个4了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 609.19
+      },
+      "evidence": {
+        "page": 1,
+        "start": 636.166
+      }
+    },
+    {
+      "title": "守夜者4：天演",
+      "author": "秦明",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "提到系列收藏目前只缺第四册。",
+      "quote": "现在就差个4了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 636.166
+      },
+      "evidence": {
+        "page": 1,
+        "start": 636.166
+      }
+    },
+    {
+      "title": "母性",
+      "author": "凑佳苗",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "二手购入，认为凑佳苗的作品应该收齐了。",
+      "quote": "作家苗母性。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 653.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 653.766
+      }
+    },
+    {
+      "title": "I的悲剧",
+      "author": "米泽穗信",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "因新书价格较高购入二手书，关注腰封是否齐全。",
+      "quote": "然后我就想到我不如买个二手的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 657.99
+      },
+      "evidence": {
+        "page": 1,
+        "start": 661.766
+      }
+    },
+    {
+      "title": "密使来自斯德哥尔摩（上、下）",
+      "author": "佐佐木让",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "为凑运费购入上下册，尚未阅读。",
+      "quote": "凑够运费密史来自斯德哥尔摩上和下",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 677.702
+      },
+      "evidence": {
+        "page": 1,
+        "start": 677.702
+      }
+    },
+    {
+      "title": "集电那",
+      "author": "佐佐木让",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谈到佐佐木让时表示想读，书名转写不清。",
+      "quote": "我想看那个集电那",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 682.758
+      },
+      "evidence": {
+        "page": 1,
+        "start": 682.758
+      }
+    },
+    {
+      "title": "伊芙琳的七次死亡",
+      "author": "斯图尔特·特顿",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "此前盘点过的未读作品，介绍时间循环设定。",
+      "quote": "有5本设定系的书，我没有读过，但是口碑不错",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 689.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 693.19
+      }
+    },
+    {
+      "title": "死亡螺旋",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "最后展示的二手书，对购买价格和品相满意。",
+      "quote": "最后一本送的金章的死亡螺旋",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 709.798
+      },
+      "evidence": {
+        "page": 1,
+        "start": 709.798
+      }
+    }
+  ]
+}

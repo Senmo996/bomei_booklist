@@ -1,0 +1,169 @@
+{
+  "bvid": "BV1ec41147DC",
+  "title": "知念实希人13本推理作品全解析！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-01-16",
+  "pubdate": 1705408163,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 306,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "限时医院",
+      "author": "知念实希人",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "黑榜",
+      "reason": "设定吸引人，但解答令人失望，密室逃脱情节无聊。",
+      "quote": "既快餐又无聊，两本都完全不推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 21.862
+      },
+      "evidence": {
+        "page": 1,
+        "start": 239.75
+      }
+    },
+    {
+      "title": "暗黑医院",
+      "author": "知念实希人",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "黑榜",
+      "reason": "密室逃脱故事快餐化，情节非常无聊。",
+      "quote": "既快餐又无聊，两本都完全不推荐",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 44.838
+      },
+      "evidence": {
+        "page": 1,
+        "start": 239.75
+      }
+    },
+    {
+      "title": "玻璃塔谜案",
+      "author": "知念实希人",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "红榜",
+      "reason": "叙述和布局能力出色，暴风雪山庄致敬作意外精彩。",
+      "quote": "但是意外的精彩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 67.718
+      },
+      "evidence": {
+        "page": 1,
+        "start": 67.718
+      }
+    },
+    {
+      "title": "缝合人心的手",
+      "author": "知念实希人",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "红榜",
+      "reason": "医疗细节专业生动，节奏出色，故事感人，但没有推理。",
+      "quote": "这本书写的好好呀，写的超级好看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 111.334
+      },
+      "evidence": {
+        "page": 1,
+        "start": 111.334
+      }
+    },
+    {
+      "title": "寻回犬里奥的奇妙物语",
+      "author": "知念实希人",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "红榜",
+      "reason": "医院背景的治愈系短篇推理连作，传递爱与温柔。",
+      "quote": "传递爱和温柔的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 161.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 161.382
+      }
+    },
+    {
+      "title": "黑猫小夜曲",
+      "author": "知念实希人",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "红榜",
+      "reason": "医院背景的治愈系短篇推理连作，温柔动人。",
+      "quote": "传递爱和温柔的故事",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 161.382
+      },
+      "evidence": {
+        "page": 1,
+        "start": 161.382
+      }
+    },
+    {
+      "title": "抱住我崩溃的大脑",
+      "author": "知念实希人",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "黄榜",
+      "reason": "非常喜欢温柔治愈的纯爱故事，推理简单但解谜元素不少。",
+      "quote": "这本是我非常非常喜欢的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 176.198
+      }
+    },
+    {
+      "title": "无限的梦境",
+      "author": "知念实希人",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "黄榜",
+      "reason": "故事过长，仅法庭辩论部分精彩，但整体没有明显硬伤。",
+      "quote": "我个人是不太喜欢的，因为故事太长太长了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 202.15
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.15
+      }
+    }
+  ]
+}

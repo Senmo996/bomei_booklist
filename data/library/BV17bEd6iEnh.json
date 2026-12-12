@@ -1,0 +1,109 @@
+{
+  "bvid": "BV17bEd6iEnh",
+  "title": "干货测评：横扫海外推理榜单《翠鸟谋杀案》",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-06-10",
+  "pubdate": 1781096512,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 480,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "翠鸟谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "4.5分",
+      "reason": "系列最佳，书中书与主线紧密交织，结尾情怀加分。",
+      "quote": "我认为翠鸟是最好的",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 294.342
+      }
+    },
+    {
+      "title": "喜鹊谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "7分左右",
+      "reason": "书中书与主线关联太弱，阅读体验割裂。",
+      "quote": "它非常的割裂，我不喜欢这种感觉",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 0.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 294.342
+      }
+    },
+    {
+      "title": "猫头鹰谋杀案",
+      "author": "安东尼·霍洛维茨",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "7.8分左右",
+      "reason": "节奏和悬念明显提升，阅读流畅，是意外之喜。",
+      "quote": "但是没有想到就是意外之喜，我很喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 35.238
+      }
+    },
+    {
+      "title": "阿提库斯·庞德来断案",
+      "author": "艾伦·康威",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "《猫头鹰谋杀案》中的虚构小说，庞德系列第三作。",
+      "quote": "叫做阿提库斯庞德来断案这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 35.238
+      }
+    },
+    {
+      "title": "庞德的最后一案",
+      "author": "埃利奥特",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "《翠鸟谋杀案》中的虚构小说，庞德系列续作。",
+      "quote": "然后他写了一作叫做庞德的最后一案",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 35.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 35.238
+      }
+    }
+  ]
+}

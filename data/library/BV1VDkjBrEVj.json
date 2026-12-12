@@ -1,0 +1,112 @@
+{
+  "bvid": "BV1VDkjBrEVj",
+  "title": "叮咚～请查收这份冬日恐怖空调书单",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-01-20",
+  "pubdate": 1768910791,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 124,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "多出来的第六人",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "冬日恐怖书单首本，介绍暴风雪山庄式谜局。",
+      "quote": "暴风雪山庄模式的密室里，全员恶人的狼人杀开启了。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 6.918
+      },
+      "evidence": {
+        "page": 1,
+        "start": 19.654
+      }
+    },
+    {
+      "title": "忌物堂鬼谈",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "五则诅咒怪谈层层递进，恐怖感越来越强。",
+      "quote": "五则怪谈一重比一重还要吓人的恐怖。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 29.094
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.686
+      }
+    },
+    {
+      "title": "神乐坂怪谈",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "五个怪谈彼此关联，整体氛围极为诡谲。",
+      "quote": "极尽诡谲",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 51.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 78.502
+      }
+    },
+    {
+      "title": "恶种起源",
+      "author": "郑柚井",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "冬日恐怖书单第四本，介绍失忆与命案的故事。",
+      "quote": "第四本恶种起源一觉醒来",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 78.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 78.502
+      }
+    },
+    {
+      "title": "只剩你一个",
+      "author": "赖利·塞杰",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "哥特氛围带来沉浸式惊悚体验，叙述诡计出色。",
+      "quote": "沉浸式的惊悚体验，超绝的叙述轨迹",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 91.91
+      },
+      "evidence": {
+        "page": 1,
+        "start": 118.086
+      }
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "bvid": "BV1xwu566EHs",
+  "title": "7月推理小说月度复盘｜本月23本，国推扎堆",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-08-08",
+  "pubdate": 1786201222,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 532,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "如幽女怨怼之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "故事细腻婉转，第一代花魁的经历尤其动人。",
+      "quote": "故事写的细腻婉转，最好的无疑是第一部分",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 15.686
+      },
+      "evidence": {
+        "page": 1,
+        "start": 29.286
+      }
+    },
+    {
+      "title": "三探一案",
+      "author": "利奥·布鲁斯",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "古典本格幽默反套路，四重解答读来非常开心。",
+      "quote": "这本古典本格真的太太太有趣了，我私心特别喜欢",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 57.606
+      },
+      "evidence": {
+        "page": 1,
+        "start": 58.79
+      }
+    },
+    {
+      "title": "西乡钞",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "以遗憾为主题，多篇作品深得喜爱。",
+      "quote": "他写的太好太好了，全书最佳",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 105.222
+      },
+      "evidence": {
+        "page": 1,
+        "start": 105.222
+      }
+    },
+    {
+      "title": "樱草记",
+      "author": "罗秋茶",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月最惊喜，校园故事反转出色，第二篇稍弱。",
+      "quote": "本月最惊喜樱草记",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 128.038
+      },
+      "evidence": {
+        "page": 1,
+        "start": 128.038
+      }
+    },
+    {
+      "title": "代偿",
+      "author": "",
+      "category": "心理悬疑",
+      "uncertain": false,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "本月最失望，男主的窝囊和不作为令人气愤。",
+      "quote": "以后这种剧情建议作者留在心里不要写出来",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 143.846
+      },
+      "evidence": {
+        "page": 1,
+        "start": 157.734
+      }
+    },
+    {
+      "title": "推理作家的信条",
+      "author": "王稼骏",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "3.5星",
+      "reason": "初读王稼骏，行文流畅，表现好于预期。",
+      "quote": "这本书呢我可以打到1个3.5星",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 180.614
+      },
+      "evidence": {
+        "page": 1,
+        "start": 180.614
+      }
+    },
+    {
+      "title": "异常兔子路线亚失踪报告",
+      "author": "",
+      "category": "惊悚与恐怖",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "怪谈类作品，风格不合个人口味。",
+      "quote": "它不太是我的菜",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 194.886
+      },
+      "evidence": {
+        "page": 1,
+        "start": 194.886
+      }
+    },
+    {
+      "title": "贵族侦探",
+      "author": "麻耶雄嵩",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "喜欢《蝙蝠》的大胆设计，另外三篇中规中矩。",
+      "quote": "意外的喜欢蝙蝠这一篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 204.774
+      },
+      "evidence": {
+        "page": 1,
+        "start": 204.774
+      }
+    },
+    {
+      "title": "纯白如雪",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "谈及《贵族侦探》中的《春之声》时作类比。",
+      "quote": "我想说纯白如雪是把它平移过去了吗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 219.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 219.238
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记·滴骨杀人案",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "较第二季其他案件弱，但系列水准稳定，可以放心读。",
+      "quote": "水准都在及格线以上可以比较放心的看",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 219.238
+      },
+      "evidence": {
+        "page": 1,
+        "start": 233.126
+      }
+    },
+    {
+      "title": "宋慈洗冤笔记·梅花血案",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "比前一本更好看，部分剧情很有趣。",
+      "quote": "又比这一本低谷杀人案要好看一些",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 233.126
+      },
+      "evidence": {
+        "page": 1,
+        "start": 233.126
+      }
+    },
+    {
+      "title": "文学少女对数学少女",
+      "author": "陆秋槎",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "推理创作难度值得肯定，但门槛较高，整体失望。",
+      "quote": "这本书呢也是我本月比较失望的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 260.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 260.678
+      }
+    },
+    {
+      "title": "炼语禁忌",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为同类推理的优秀前作，门槛低且有顿悟感。",
+      "quote": "炼语禁技呢朱玉在前",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 266.502
+      },
+      "evidence": {
+        "page": 1,
+        "start": 266.502
+      }
+    },
+    {
+      "title": "女神",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "叙述性诡计出色，故事推动力强，令人急于读下去。",
+      "quote": "比我想的要好很多",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 299.782
+      },
+      "evidence": {
+        "page": 1,
+        "start": 301.638
+      }
+    },
+    {
+      "title": "花似往年",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "剧本杀套路较明显，但认可系列的戏剧与本格融合。",
+      "quote": "还是挺值得一看的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 317.254
+      },
+      "evidence": {
+        "page": 1,
+        "start": 347.942
+      }
+    },
+    {
+      "title": "此恨绵绵",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "系列四本中最优秀，情节紧凑，诡计巧妙。",
+      "quote": "整个四本中最优秀的完成度最高写的最好的一本",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 333.894
+      },
+      "evidence": {
+        "page": 1,
+        "start": 333.894
+      }
+    },
+    {
+      "title": "银河谢影",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "个人不太接受本书的诡计，但认可系列整体。",
+      "quote": "个人不是非常的接受",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 347.942
+      },
+      "evidence": {
+        "page": 1,
+        "start": 347.942
+      }
+    },
+    {
+      "title": "东京结合人间",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "开篇引发生理不适，诡计惊喜有限，整体中规中矩。",
+      "quote": "所以整体的观感下来就是中规中矩的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 364.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 375.27
+      }
+    },
+    {
+      "title": "它不存在",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "不推荐",
+      "rating": "",
+      "reason": "认为叙述性诡计质量太低，整体表现差。",
+      "quote": "这本书就是真的不咋行，这本的血鬼太水了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 390.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 390.662
+      }
+    },
+    {
+      "title": "属龙",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "认为比较适合影视化。",
+      "quote": "比较适合影视化的一个作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 396.934
+      },
+      "evidence": {
+        "page": 1,
+        "start": 396.934
+      }
+    },
+    {
+      "title": "黑猫侦探：阴影之间",
+      "author": "胡安·迪亚兹·卡纳莱斯、胡安霍·瓜尔尼多",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "不适应漫画阅读方式，读起来非常疲劳。",
+      "quote": "就是漫画不太适合我我看的好累",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 404.006
+      },
+      "evidence": {
+        "page": 1,
+        "start": 404.006
+      }
+    },
+    {
+      "title": "蓝色响尾蛇",
+      "author": "孙了红",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "智斗感强，女主兼具智慧与胆识，在民国推理中少见。",
+      "quote": "而且女主是很有智慧，很有胆识的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 437.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 437.83
+      }
+    },
+    {
+      "title": "隐蔽嫌疑人",
+      "author": "陈浩基",
+      "category": "社会派推理",
+      "uncertain": true,
+      "verdict": "个人不喜欢",
+      "rating": "",
+      "reason": "作品没有明显毛病，但社会派风格不合个人口味。",
+      "quote": "但是我不太吃这个风格的作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 452.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 452.198
+      }
+    },
+    {
+      "title": "网内人",
+      "author": "陈浩基",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "用于类比陈浩基另一部作品的风格。",
+      "quote": "跟网内人的感觉非常的相似",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 452.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 452.198
+      }
+    },
+    {
+      "title": "金色日环食",
+      "author": "松本清张",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "命运与无力感贯穿全书，多篇作品十分精彩。",
+      "quote": "这几篇都非常的精彩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 468.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 481.798
+      }
+    },
+    {
+      "title": "行人馆2",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "本月惊喜之一，尤其欣赏其中一篇的创意与三重解答。",
+      "quote": "我强烈的推荐一其中的一篇",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 489.67
+      },
+      "evidence": {
+        "page": 1,
+        "start": 489.67
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "bvid": "BV1UJ4m1H7Wm",
+  "title": "御手洗石冈拆CP，恐怖津山事件曝光！熊熊荐书第四期：龙卧亭事件！",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-04-27",
+  "pubdate": 1714151045,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 311,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "龙卧亭事件",
+      "author": "岛田庄司",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "津山事件的详尽记录与人性探讨远胜诡计，值得阅读。",
+      "quote": "为了看健身事件，这本书也是一定要看的。",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 272.07
+      }
+    },
+    {
+      "title": "龙卧亭事件：贝繁村谜团",
+      "author": "岛田庄司",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "上册猎奇案件密集，诡计解答仅属差强人意。",
+      "quote": "最后的解答呢？嗯怎么说可以算是差强人意吧。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 11.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 140.006
+      }
+    },
+    {
+      "title": "龙卧亭事件：隐秘的角落",
+      "author": "岛田庄司",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "完整记录津山事件，社会派内容使下册远胜上册。",
+      "quote": "这个下策是远远要比上册要好得多的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 11.142
+      },
+      "evidence": {
+        "page": 1,
+        "start": 163.974
+      }
+    },
+    {
+      "title": "八墓村",
+      "author": "横沟正史",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例提及曾取材于津山事件的作品。",
+      "quote": "包括像八木村",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 176.646
+      }
+    },
+    {
+      "title": "名侦探园庭更",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例提及曾涉及津山事件的作品，书名存疑。",
+      "quote": "名侦探园庭更",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 176.646
+      }
+    },
+    {
+      "title": "象之首",
+      "author": "白井智之",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "同期阅读时发现书中游戏与津山事件有关的彩蛋。",
+      "quote": "一起看到龙魔庭事件和僵尸手才发现了这个彩蛋。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 176.646
+      },
+      "evidence": {
+        "page": 1,
+        "start": 202.438
+      }
+    }
+  ]
+}

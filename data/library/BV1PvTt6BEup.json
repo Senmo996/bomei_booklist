@@ -1,0 +1,109 @@
+{
+  "bvid": "BV1PvTt6BEup",
+  "title": "法庭推理天花板：黄铜判决",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-07-04",
+  "pubdate": 1783102347,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 305,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "黄铜判决",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "法庭辩论全程精彩，情节高潮迭起，堪称法庭推理神作。",
+      "quote": "绝对的法庭推理神作，只有犹大之窗可以跟他分庭抗礼",
+      "method": "自动提取",
+      "mention": null,
+      "evidence": {
+        "page": 1,
+        "start": 290.342
+      }
+    },
+    {
+      "title": "犹大之窗",
+      "author": "约翰·狄克森·卡尔",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "认为是唯一能与《黄铜判决》分庭抗礼的法庭推理佳作。",
+      "quote": "法庭推理神作唯一可以跟他分庭抗礼的只有犹大之窗",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 0.326
+      },
+      "evidence": {
+        "page": 1,
+        "start": 0.326
+      }
+    },
+    {
+      "title": "混凝土里的金发女郎",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "最建议作为前置阅读，有助于理解人物关系，也容易购买。",
+      "quote": "我最建议的是混凝土里的金发女郎",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 36.07
+      },
+      "evidence": {
+        "page": 1,
+        "start": 36.07
+      }
+    },
+    {
+      "title": "黑色回声",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍作者首部作品及哈利·博斯系列首作时提及。",
+      "quote": "他的第一部作品，黑色回声就斩获了艾伦颇奖",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 51.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.654
+      }
+    },
+    {
+      "title": "林肯律师",
+      "author": "迈克尔·康奈利",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍迈克尔·哈勒系列首作及主角背景时提及。",
+      "quote": "如果你不想去看林肯律师的话",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 51.654
+      },
+      "evidence": {
+        "page": 1,
+        "start": 51.654
+      }
+    }
+  ]
+}

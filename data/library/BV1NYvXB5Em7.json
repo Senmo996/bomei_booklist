@@ -1,0 +1,477 @@
+{
+  "bvid": "BV1NYvXB5Em7",
+  "title": "2025年共读220本推理小说，年度书单请查收。",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2026-01-02",
+  "pubdate": 1767287334,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 585,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "结梗花",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "早期读过的经典老书，未列入本次年榜。",
+      "quote": "非常经典的老书结梗花呀",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 5.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 5.51
+      }
+    },
+    {
+      "title": "双曲线",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "早期读过的经典老书，未列入本次年榜。",
+      "quote": "结梗花呀、双曲线",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 5.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 5.51
+      }
+    },
+    {
+      "title": "毒巧克力命案",
+      "author": "安东尼·伯克莱",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "早期读过的经典老书，未列入本次年榜。",
+      "quote": "读巧克丽恋案，是我非常早期读的作品了",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 5.51
+      },
+      "evidence": {
+        "page": 1,
+        "start": 5.51
+      }
+    },
+    {
+      "title": "虚拟战争",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.0分",
+      "reason": "年度第十，游戏设定与不可能犯罪结合巧妙，博弈有趣。",
+      "quote": "设计的非常的巧妙，非常非常的推荐这个",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 24.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 24.198
+      },
+      "spoken_score": {
+        "score": 8.0,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV1NYvXB5Em7/?p=1&t=24",
+          "label": "00:24",
+          "bvid": "BV1NYvXB5Em7",
+          "date": "2026-01-02"
+        },
+        "method": "口播",
+        "quote": "雄熊评分8点0分"
+      }
+    },
+    {
+      "title": "全职高手",
+      "author": "蝴蝶蓝",
+      "category": "其他与待分",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "阅读游戏题材推理时产生重温该书的念头。",
+      "quote": "让我立刻想要重温全职高手",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 24.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 24.198
+      }
+    },
+    {
+      "title": "密室偏爱时代的谋杀事件",
+      "author": "鸭崎暖炉",
+      "category": "密室与诡计",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.2分",
+      "reason": "年度第九，九个密室创意丰富，但阅读流畅度一般。",
+      "quote": "每个密室可以说都是非常有想法的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 80.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 80.294
+      },
+      "spoken_score": {
+        "score": 8.2,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV1NYvXB5Em7/?p=1&t=80",
+          "label": "01:20",
+          "bvid": "BV1NYvXB5Em7",
+          "date": "2026-01-02"
+        },
+        "method": "口播",
+        "quote": "雄熊评分8点2分"
+      }
+    },
+    {
+      "title": "世界尽头最后的谋杀案",
+      "author": "斯图尔特·特顿",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.3分",
+      "reason": "年度第八，末日孤岛设定趣味十足，反乌托邦主题出彩。",
+      "quote": "强烈推荐喜欢来自新世界的小伙伴来看这本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 80.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 80.294
+      },
+      "spoken_score": {
+        "score": 8.3,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV1NYvXB5Em7/?p=1&t=80",
+          "label": "01:20",
+          "bvid": "BV1NYvXB5Em7",
+          "date": "2026-01-02"
+        },
+        "method": "口播",
+        "quote": "雄熊评分8点3分"
+      }
+    },
+    {
+      "title": "来自新世界",
+      "author": "贵志祐介",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "作为反乌托邦作品的推荐参照，并被视为神作标杆。",
+      "quote": "完全不输给来自新世界的神作",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 80.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 240.678
+      }
+    },
+    {
+      "title": "折断的龙骨",
+      "author": "米泽穗信",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.5分",
+      "reason": "年度第七，魔法与本格融合有趣，逻辑排除干净工整。",
+      "quote": "这本书也非常推荐给大家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 80.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 204.102
+      },
+      "spoken_score": {
+        "score": 8.5,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV1NYvXB5Em7/?p=1&t=80",
+          "label": "01:20",
+          "bvid": "BV1NYvXB5Em7",
+          "date": "2026-01-02"
+        },
+        "method": "口播",
+        "quote": "雄熊评分8点5分"
+      }
+    },
+    {
+      "title": "冰菓",
+      "author": "米泽穗信",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明米泽穗信尝试日常推理并获奖。",
+      "quote": "他尝试日常推理，他写宾果",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 80.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 80.294
+      }
+    },
+    {
+      "title": "黑牢城",
+      "author": "米泽穗信",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明米泽穗信尝试历史推理并获奖。",
+      "quote": "他尝试历史推理，他写黑老城",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 80.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 80.294
+      }
+    },
+    {
+      "title": "可燃物",
+      "author": "米泽穗信",
+      "category": "刑侦与犯罪",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "举例说明米泽穗信尝试警察推理并获奖。",
+      "quote": "他写可燃物他还是获奖",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 80.294
+      },
+      "evidence": {
+        "page": 1,
+        "start": 80.294
+      }
+    },
+    {
+      "title": "百年法",
+      "author": "山田宗树",
+      "category": "科幻与奇幻",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.5分",
+      "reason": "年度第六，永生议题深刻，长篇一气呵成，结尾感人。",
+      "quote": "这个书也是非常建议大家去读的",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 240.678
+      },
+      "evidence": {
+        "page": 1,
+        "start": 262.662
+      },
+      "spoken_score": {
+        "score": 8.5,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV1NYvXB5Em7/?p=1&t=240",
+          "label": "04:00",
+          "bvid": "BV1NYvXB5Em7",
+          "date": "2026-01-02"
+        },
+        "method": "口播",
+        "quote": "熊熊评分8点5分"
+      }
+    },
+    {
+      "title": "死刑今夜执行",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.8分",
+      "reason": "年度第五，多次重读仍有吸引力，短篇谜题与解答惊艳。",
+      "quote": "这本国产短片集完全不输国外一流的短片",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 262.662
+      },
+      "evidence": {
+        "page": 1,
+        "start": 336.71
+      },
+      "spoken_score": {
+        "score": 8.8,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV1NYvXB5Em7/?p=1&t=262",
+          "label": "04:22",
+          "bvid": "BV1NYvXB5Em7",
+          "date": "2026-01-02"
+        },
+        "method": "口播",
+        "quote": "雄熊评分8点8分"
+      }
+    },
+    {
+      "title": "作者不详",
+      "author": "三津田信三",
+      "category": "惊悚与恐怖",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "8.8分",
+      "reason": "年度第四，恐怖与推理结合出色，建议坚持读完整本。",
+      "quote": "请大家就是一定要读完",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 362.79
+      },
+      "evidence": {
+        "page": 1,
+        "start": 393.286
+      },
+      "spoken_score": {
+        "score": 8.8,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV1NYvXB5Em7/?p=1&t=362",
+          "label": "06:02",
+          "bvid": "BV1NYvXB5Em7",
+          "date": "2026-01-02"
+        },
+        "method": "口播",
+        "quote": "熊熊评分8点8分"
+      }
+    },
+    {
+      "title": "首无·作祟之物",
+      "author": "三津田信三",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "评价《作者不详》时，将其列为三津田信三作品中的首选。",
+      "quote": "这是我心中三三仅次于手吴的一本作品",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 393.286
+      },
+      "evidence": {
+        "page": 1,
+        "start": 393.286
+      }
+    },
+    {
+      "title": "炼金术师的消失",
+      "author": "绀野天龙",
+      "category": "设定系推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "9分",
+      "reason": "年度第三，世界观完善，双重解答精彩，虽有瑕疵仍惊艳。",
+      "quote": "今年我唯一跳起来的本格作品就是它",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 413.958
+      },
+      "evidence": {
+        "page": 1,
+        "start": 413.958
+      }
+    },
+    {
+      "title": "直捣蜂窝的女孩",
+      "author": "斯蒂格·拉森",
+      "category": "社会派推理",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "9.2分",
+      "reason": "年度第二，法庭辩论精彩，个人与群体利益的探讨深刻。",
+      "quote": "法庭辩论部分尤为精彩",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 479.078
+      },
+      "evidence": {
+        "page": 1,
+        "start": 479.078
+      },
+      "spoken_score": {
+        "score": 9.2,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV1NYvXB5Em7/?p=1&t=479",
+          "label": "07:59",
+          "bvid": "BV1NYvXB5Em7",
+          "date": "2026-01-02"
+        },
+        "method": "口播",
+        "quote": "生兽评分9点2分"
+      }
+    },
+    {
+      "title": "帷幕",
+      "author": "阿加莎·克里斯蒂",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "9.5分",
+      "reason": "年度第一，波洛与黑斯廷斯最后的携手追凶令人不舍。",
+      "quote": "这本书毫无疑问，是我今年读过最喜欢的一本书",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 521.766
+      },
+      "evidence": {
+        "page": 1,
+        "start": 557.446
+      },
+      "spoken_score": {
+        "score": 9.5,
+        "source": {
+          "url": "https://www.bilibili.com/video/BV1NYvXB5Em7/?p=1&t=521",
+          "label": "08:41",
+          "bvid": "BV1NYvXB5Em7",
+          "date": "2026-01-02"
+        },
+        "method": "口播",
+        "quote": "雄熊评分9点5分"
+      }
+    }
+  ]
+}

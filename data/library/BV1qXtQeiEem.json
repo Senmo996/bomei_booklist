@@ -1,0 +1,131 @@
+{
+  "bvid": "BV1qXtQeiEem",
+  "title": "绝了！不可错过的“历史”推理“新编”",
+  "mid": 207610257,
+  "up": "爱推理的博美熊",
+  "date": "2024-09-19",
+  "pubdate": 1726753736,
+  "pages": [
+    {
+      "page": 1,
+      "duration": 320,
+      "source": "SenseVoice"
+    }
+  ],
+  "items": [
+    {
+      "title": "谜托邦4：中国故事新编",
+      "author": "",
+      "category": "历史与古典",
+      "uncertain": false,
+      "verdict": "推荐",
+      "rating": "",
+      "reason": "历史与推理结合巧妙，部分篇目解答硬核，整体值得推荐。",
+      "quote": "呃，这本还是比较推荐的。",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 0.198
+      },
+      "evidence": {
+        "page": 1,
+        "start": 317.19
+      }
+    },
+    {
+      "title": "谜托邦1：中国女侦探",
+      "author": "",
+      "category": "本格解谜",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾谜托邦系列第一期。",
+      "quote": "第一期是中国女侦探",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 5.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 5.83
+      }
+    },
+    {
+      "title": "谜托邦2：我的日常推理",
+      "author": "",
+      "category": "日常与治愈",
+      "uncertain": false,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾谜托邦系列第二期。",
+      "quote": "第二期是我的日常推理",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 5.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 5.83
+      }
+    },
+    {
+      "title": "谜托邦3：设定系",
+      "author": "",
+      "category": "设定系推理",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾系列第三期，肯定其中一篇作品的成熟度。",
+      "quote": "然后第三期是设定系",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 5.83
+      },
+      "evidence": {
+        "page": 1,
+        "start": 5.83
+      }
+    },
+    {
+      "title": "无名之猫",
+      "author": "",
+      "category": "密室与诡计",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "回顾首次读到唐簧作品的合集。",
+      "quote": "我第一次看他就是在无名之猫里",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 54.342
+      },
+      "evidence": {
+        "page": 1,
+        "start": 54.342
+      }
+    },
+    {
+      "title": "积木花园",
+      "author": "",
+      "category": "其他与待分",
+      "uncertain": true,
+      "verdict": "未定",
+      "rating": "",
+      "reason": "介绍《求单季》作者时提及其另一部作品。",
+      "quote": "金木花园的那个作家",
+      "method": "自动提取",
+      "mention": {
+        "page": 1,
+        "start": 292.518
+      },
+      "evidence": {
+        "page": 1,
+        "start": 292.518
+      }
+    }
+  ]
+}
